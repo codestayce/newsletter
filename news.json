@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:55:21.352587+00:00",
+  "generated_at": "2026-11-29T23:38:28.568445+00:00",
   "sources_ok": 20,
   "sources_failed": [
     {
@@ -19,74 +19,397 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 77,
+  "item_count": 83,
   "items": [
     {
-      "id": "ea985fbdf139",
-      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
-      "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+      "id": "845006a01a25",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-11-29T22:28:22+00:00",
+      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags:…",
+      "tags": [
+        "sqlite-utils",
+        "sqlite"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "60e7dd75a350",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Kate Park",
+      "published": "2026-11-29T21:54:57+00:00",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "tags": [
+        "AI",
+        "Biotech & Health",
+        "smart ring",
+        "smart watch",
+        "wearable devices",
+        "xpanceo"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "1af241637b31",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "nettlin",
+      "published": "2026-11-29T21:46:02+00:00",
+      "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 192 # Comments: 99",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "bb44245f7f58",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
       "source": "The Verge",
       "source_id": "the_verge",
-      "author": "Allison Johnson",
-      "published": "2026-11-29T14:15:00+00:00",
-      "summary": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel…",
+      "author": "Terrence O’Brien",
+      "published": "2026-11-29T21:43:48+00:00",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different…",
+      "tags": [
+        "AI",
+        "News",
+        "Nvidia",
+        "Policy",
+        "Politics",
+        "Tech"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "4193f290e672",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anthony Ha",
+      "published": "2026-11-29T21:29:31+00:00",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "tags": [
+        "AI",
+        "Apps",
+        "Social",
+        "Anthropic",
+        "granola",
+        "Hinge"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ff996152710c",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Terrence O’Brien",
+      "published": "2026-11-29T21:01:01+00:00",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore…",
+      "tags": [
+        "Column",
+        "Entertainment",
+        "Music",
+        "Music Review"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "8617621803e4",
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anthony Ha",
+      "published": "2026-11-29T20:20:12+00:00",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "tags": [
+        "Media & Entertainment",
+        "Startups",
+        "beehiiv",
+        "Substack"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "4c24e2795f67",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Terrence O’Brien",
+      "published": "2026-11-29T20:02:26+00:00",
+      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has…",
+      "tags": [
+        "Gaming",
+        "News",
+        "Security",
+        "Tech"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "f4dfa73268ce",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anthony Ha",
+      "published": "2026-11-29T19:46:59+00:00",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "tags": [
+        "Government & Policy",
+        "Space",
+        "Elon Musk",
+        "iran",
+        "SpaceX",
+        "Starlink"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "bea0e4d116e3",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "amaccuish",
+      "published": "2026-11-29T18:35:02+00:00",
+      "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 585 # Comments: 285",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "00d9fb80f81b",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ryanedennis",
+      "published": "2026-11-29T18:28:11+00:00",
+      "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 177 # Comments: 78",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "eab4a7512fb4",
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "Jennifer Ouellette",
+      "published": "2026-11-29T18:23:27+00:00",
+      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+      "tags": [
+        "Culture",
+        "disney plus",
+        "entertainment",
+        "marvel studios",
+        "MCU Phase Six",
+        "reviews"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "0ce6e4ed119d",
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "Curiositry",
+      "published": "2026-11-29T18:03:47+00:00",
+      "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 101 # Comments: 36",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "0580bce6f16a",
+      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Antonio G. Di Benedetto",
+      "published": "2026-11-29T17:53:06+00:00",
+      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully,…",
       "tags": [
         "Black Friday",
         "Cyber Monday",
         "Deals",
         "Gadgets",
+        "Laptops",
         "Verge Shopping"
       ],
       "tier": "startup_news",
       "region": "global"
     },
     {
-      "id": "df7354f9899b",
-      "title": "Google account banned due to Gemini usage",
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "id": "e475c4a6d6e4",
+      "title": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "tarr11",
-      "published": "2026-11-29T14:01:07+00:00",
-      "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 114 # Comments: 62",
+      "author": "randycupertino",
+      "published": "2026-11-29T17:48:42+00:00",
+      "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 117 # Comments: 134",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
     {
-      "id": "7beda9169de5",
-      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
-      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+      "id": "1f2f32cb9397",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "basilgohar",
+      "published": "2026-11-29T17:26:09+00:00",
+      "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 166 # Comments: 78",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "f552c0df0073",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
       "source": "The Verge",
       "source_id": "the_verge",
-      "author": "Kallie Plagge",
-      "published": "2026-11-29T14:00:00+00:00",
-      "summary": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons…",
+      "author": "Antonio G. Di Benedetto",
+      "published": "2026-11-29T17:17:00+00:00",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand…",
       "tags": [
-        "Entertainment",
-        "Gaming",
-        "Report"
+        "Cyber Monday",
+        "Deals",
+        "Gadgets",
+        "Laptops",
+        "Tech",
+        "Verge Shopping"
       ],
       "tier": "startup_news",
       "region": "global"
     },
     {
-      "id": "91c213cb6646",
-      "title": "The AO3 outage that threw the fanfic world into chaos",
-      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Stevie Bonifield",
-      "published": "2026-11-29T13:00:00+00:00",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be…",
+      "id": "abb9f28457f6",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "hvp1621",
+      "published": "2026-11-29T17:12:02+00:00",
+      "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 178 # Comments: 66",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "943727133fe6",
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Kirsten Korosec",
+      "published": "2026-11-29T17:06:00+00:00",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
       "tags": [
-        "Column",
-        "Culture",
-        "Entertainment",
-        "Internet Culture",
-        "Security",
-        "Tech"
+        "Transportation",
+        "Uber",
+        "Waymo",
+        "nuro",
+        "techcrunch mobility"
       ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "9305a99875ae",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "madflojo",
+      "published": "2026-11-29T17:02:54+00:00",
+      "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 252 # Comments: 65",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "2fa5b8ed1ab2",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "DeepLogin",
+      "published": "2026-11-29T16:24:27+00:00",
+      "summary": "Article URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/ Comments URL: https://news.ycombinator.com/item?id=50689389 Points: 281 # Comments: 73",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "bd47087ce50d",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Jagmeet Singh",
+      "published": "2026-11-29T15:36:00+00:00",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "tags": [
+        "AI",
+        "Startups",
+        "Accel",
+        "rocket",
+        "Salesforce Ventures",
+        "vibe coding"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "4e779ae5351c",
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "robin_reala",
+      "published": "2026-11-29T13:02:00+00:00",
+      "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 327 # Comments: 113",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "d3e1deb2f1e0",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "frostbyte7",
+      "published": "2026-11-29T12:51:39+00:00",
+      "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 188 # Comments: 75",
+      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -150,7 +473,7 @@
       "source_id": "hacker_news",
       "author": "bloopernova",
       "published": "2026-11-29T10:46:31+00:00",
-      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 283 # Comments: 126",
+      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 578 # Comments: 291",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -169,14 +492,14 @@
       "region": "india"
     },
     {
-      "id": "14bc62cb7360",
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "id": "5beaf7e2b3dd",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "Alien1Being",
-      "published": "2026-11-29T08:41:43+00:00",
-      "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 322 # Comments: 249",
+      "author": "romania1",
+      "published": "2026-11-29T08:37:49+00:00",
+      "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 189 # Comments: 85",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -189,7 +512,7 @@
       "source_id": "hacker_news",
       "author": "peter_d_sherman",
       "published": "2026-11-29T06:58:25+00:00",
-      "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 152 # Comments: 47",
+      "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 226 # Comments: 59",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -222,7 +545,7 @@
       "source_id": "hacker_news",
       "author": "ChrisArchitect",
       "published": "2026-11-29T02:24:23+00:00",
-      "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 389 # Comments: 101",
+      "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 490 # Comments: 151",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -235,27 +558,8 @@
       "source_id": "hacker_news",
       "author": "xadz",
       "published": "2026-11-29T01:14:32+00:00",
-      "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 191 # Comments: 89",
+      "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 264 # Comments: 123",
       "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "638524bbdc1c",
-      "title": "Almost every great Black Friday deal is still available",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Cameron Faulkner",
-      "published": "2026-11-29T00:29:18+00:00",
-      "summary": "Editor’s note: Black Friday may be over, but we’ve already started pooling our favorite Cyber Monday discounts ahead of tomorrow. For an updated list of deals, check out our most recent guide. Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all…",
-      "tags": [
-        "Black Friday",
-        "Cyber Monday",
-        "Deals",
-        "Gadgets",
-        "Verge Shopping"
-      ],
       "tier": "startup_news",
       "region": "global"
     },
@@ -276,39 +580,6 @@
       "region": "india"
     },
     {
-      "id": "0b389e1aa504",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Anthony Ha",
-      "published": "2026-11-28T22:28:01+00:00",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "tags": [
-        "Government & Policy",
-        "Space",
-        "Elon Musk",
-        "iran",
-        "SpaceX",
-        "Starlink"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "7e44fa4e8d4d",
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "p2detar",
-      "published": "2026-11-28T22:12:15+00:00",
-      "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 370 # Comments: 178",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "7441c59b5063",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -321,68 +592,6 @@
         "AI",
         "Startups",
         "Anthropic"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "20aa1df59eca",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "eiiot",
-      "published": "2026-11-28T20:19:37+00:00",
-      "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like…",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "6441a4c6a0ca",
-      "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Victoria Song",
-      "published": "2026-11-28T20:15:00+00:00",
-      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber…",
-      "tags": [
-        "Black Friday",
-        "Cyber Monday",
-        "Deals",
-        "Gadgets",
-        "Verge Shopping"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "a13d283d3b40",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "tombakerbuilds",
-      "published": "2026-11-28T20:07:37+00:00",
-      "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 505 # Comments: 275",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "98a6d8c69368",
-      "title": "People are pissed about Shrek 5’s new look",
-      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Terrence O’Brien",
-      "published": "2026-11-28T20:04:57+00:00",
-      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended…",
-      "tags": [
-        "Entertainment",
-        "Film",
-        "News"
       ],
       "tier": "startup_news",
       "region": "global"
@@ -401,21 +610,15 @@
       "region": "global"
     },
     {
-      "id": "53a84ef5290a",
-      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Brad Bourque",
-      "published": "2026-11-28T19:15:00+00:00",
-      "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our…",
-      "tags": [
-        "Black Friday",
-        "Cyber Monday",
-        "Deals",
-        "Gadgets",
-        "Verge Shopping"
-      ],
+      "id": "83e9f74093b5",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "firloop",
+      "published": "2026-11-28T18:57:47+00:00",
+      "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 203 # Comments: 129",
+      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -478,19 +681,6 @@
       "region": "global"
     },
     {
-      "id": "bce64d4ac23d",
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "jvanderbot",
-      "published": "2026-11-28T17:12:25+00:00",
-      "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 252 # Comments: 101",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "70547830df95",
       "title": "This new sports app is designed specifically for women’s sports",
       "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
@@ -523,14 +713,14 @@
       "region": "india"
     },
     {
-      "id": "f222dfc6f0d8",
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "id": "5c1691e6efa8",
+      "title": "An exhaustive review of design tool hover areas",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "tosh",
-      "published": "2026-11-28T15:55:54+00:00",
-      "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 936 # Comments: 366",
+      "author": "bpierre",
+      "published": "2026-11-28T14:49:00+00:00",
+      "summary": "Article URL: https://tldraw.dev/blog/a-review-of-design-tool-hover-areas Comments URL: https://news.ycombinator.com/item?id=50678242 Points: 167 # Comments: 22",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -583,19 +773,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "6e1690b6807c",
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "DeepLogin",
-      "published": "2026-11-28T11:51:27+00:00",
-      "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1405 # Comments: 523",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "66cb00c10118",
@@ -950,6 +1127,19 @@
       "region": "india"
     },
     {
+      "id": "a00e3ae89c2f",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "v3gas",
+      "published": "2026-11-27T10:47:20+00:00",
+      "summary": "Article URL: https://healeycodes.com/the-math-behind-counter-strike-surfing Comments URL: https://news.ycombinator.com/item?id=50665337 Points: 259 # Comments: 41",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "3edcc9fc4d3c",
       "title": "FirstCry Halves Stake Sale To ₹150 Cr In Swara Baby IPO",
       "url": "https://inc42.com/buzz/firstcry-halves-stake-sale-to-%e2%82%b9150-cr-in-swara-baby-ipo/",
@@ -1064,6 +1254,19 @@
       "region": "global"
     },
     {
+      "id": "74cfcf430d66",
+      "title": "Depost AI",
+      "url": "https://www.producthunt.com/products/depost-ai",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "Aleksandar Blazhev",
+      "published": "2026-11-27T03:17:55+00:00",
+      "summary": "The LinkedIn AI agent that learns what works for your brand Discussion | Link",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "a628d534a141",
       "title": "datasette-mcp 0.4",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
@@ -1105,132 +1308,6 @@
       "summary": "",
       "tags": [],
       "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "95208cab7261",
-      "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-      "url": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
-      "source": "MarkTechPost",
-      "source_id": "marktechpost",
-      "author": "Michal Sutter",
-      "published": "2026-11-26T22:06:40+00:00",
-      "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on…",
-      "tags": [
-        "Agentic AI",
-        "AI Shorts",
-        "Applications",
-        "Artificial Intelligence",
-        "Context Engineering",
-        "Editors Pick"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "c881f1e71110",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Connie Loizos",
-      "published": "2026-11-26T20:03:54+00:00",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "tags": [
-        "AI"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "c772b97adf28",
-      "title": "Is Alice Huang a spy or not?",
-      "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Lucas Ropek",
-      "published": "2026-11-26T20:00:00+00:00",
-      "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-      "tags": [
-        "Hardware",
-        "Jensen Huang",
-        "Megaspeed",
-        "nvidia"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "2052fac71c2c",
-      "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-      "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Jonathan M. Gitlin",
-      "published": "2026-11-26T18:00:29+00:00",
-      "summary": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
-      "tags": [
-        "Cars",
-        "24 hours of le mans",
-        "Ford GT41"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "98bc69ca3f11",
-      "title": "A month with the iPhone Duo has changed how I use my phone",
-      "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Sarah Perez",
-      "published": "2026-11-26T17:00:00+00:00",
-      "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-      "tags": [
-        "Hardware",
-        "Gadgets",
-        "Apple",
-        "foldable smartphone",
-        "iPhone Duo"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "ec74e9ba2187",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Amanda Silberling",
-      "published": "2026-11-26T16:00:00+00:00",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "tags": [
-        "AI",
-        "Gaming",
-        "Anthropic",
-        "grand theft auto"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "069f94445fa0",
-      "title": "Quoting Jack Despain Zhou",
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-11-26T15:09:31+00:00",
-      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with…",
-      "tags": [
-        "ai-misuse",
-        "claude",
-        "generative-ai",
-        "ai",
-        "llms"
-      ],
-      "tier": "authors",
       "region": "global"
     }
   ]
