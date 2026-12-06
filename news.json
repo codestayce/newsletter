@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:44:42.460007+00:00",
+  "generated_at": "2026-12-06T05:28:18.601742+00:00",
   "sources_ok": 21,
   "sources_failed": [
     {
@@ -17,6 +17,121 @@
   ],
   "item_count": 120,
   "items": [
+    {
+      "id": "429cd98a382d",
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+      "source": "MarkTechPost",
+      "source_id": "marktechpost",
+      "author": "Asif Razzaq",
+      "published": "2026-12-06T04:15:25+00:00",
+      "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model…",
+      "tags": [
+        "Agentic AI",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "For Devs",
+        "Harness"
+      ],
+      "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "54ce6ece097e",
+      "title": "Health, security, AI: test your business creativity with Edition 261 of our weekly quiz!",
+      "url": "https://yourstory.com/2026/12/health-security-ai-business-creativity-entrepreneur-quiz",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-06T02:35:00+00:00",
+      "summary": "This insightful feature from YourStory tests and strengthens your business acumen! Here are 5 questions to kick off this 261st quiz. Ready?",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "134a9cd7bde4",
+      "title": "Passing The Baton: Top Founder And CEO Exits In 2026",
+      "url": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Gaurav Bagur",
+      "published": "2026-12-06T02:30:06+00:00",
+      "summary": "A host of high-profile departures reshaped India’s startup ecosystem this year. From Bengaluru to Gurugram, listed new-age tech companies, unicorns…",
+      "tags": [
+        "News",
+        "2026 In Review"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "25ccf90f4c6e",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "tosh",
+      "published": "2026-12-06T00:06:28+00:00",
+      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 199 # Comments: 66",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "34ef841fbb5f",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-12-05T23:57:34+00:00",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration…",
+      "tags": [
+        "sqlite",
+        "youtube",
+        "ai",
+        "datasette",
+        "generative-ai",
+        "llms"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "4067f4c7924d",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "oleksg",
+      "published": "2026-12-05T23:13:03+00:00",
+      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 105 # Comments: 32",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "a388511cbc44",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-12-05T23:12:52+00:00",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can…",
+      "tags": [
+        "llm",
+        "datasette",
+        "generative-ai",
+        "datasette-agent",
+        "ai",
+        "llms"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
     {
       "id": "a4b9dcbbca5b",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -44,7 +159,7 @@
       "source_id": "hacker_news",
       "author": "DeepLogin",
       "published": "2026-12-05T21:37:19+00:00",
-      "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 175 # Comments: 70",
+      "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 291 # Comments: 100",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -57,33 +172,20 @@
       "source_id": "hacker_news",
       "author": "starkparker",
       "published": "2026-12-05T21:31:51+00:00",
-      "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 103 # Comments: 11",
+      "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 239 # Comments: 47",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
     {
-      "id": "94cee7c0585c",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "id": "a5f16e9eb6a5",
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "gnabgib",
-      "published": "2026-12-05T21:20:56+00:00",
-      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 116 # Comments: 31",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "3cf354dfaac5",
-      "title": "Anthropic is not living up to its ideals",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "eatitraw",
-      "published": "2026-12-05T20:43:01+00:00",
-      "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 213 # Comments: 139",
+      "author": "christophetd",
+      "published": "2026-12-05T20:59:58+00:00",
+      "summary": "Article URL: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ Comments URL: https://news.ycombinator.com/item?id=50777765 Points: 146 # Comments: 114",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -147,6 +249,19 @@
       "region": "global"
     },
     {
+      "id": "0be79c41bea7",
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "brazukadev",
+      "published": "2026-12-05T19:30:07+00:00",
+      "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 178 # Comments: 135",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "063580fd709b",
       "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
       "url": "https://dreamstation.systems/personal/dkimdebian.html",
@@ -154,7 +269,7 @@
       "source_id": "hacker_news",
       "author": "robinpie",
       "published": "2026-12-05T19:12:56+00:00",
-      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 136 # Comments: 23",
+      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 193 # Comments: 32",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -203,7 +318,7 @@
       "source_id": "hacker_news",
       "author": "int08h",
       "published": "2026-12-05T17:37:21+00:00",
-      "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 175 # Comments: 88",
+      "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 270 # Comments: 146",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -216,7 +331,7 @@
       "source_id": "hacker_news",
       "author": "aghuang",
       "published": "2026-12-05T17:22:31+00:00",
-      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 789 # Comments: 595",
+      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1015 # Comments: 703",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -300,7 +415,7 @@
       "source_id": "hacker_news",
       "author": "doener",
       "published": "2026-12-05T15:38:36+00:00",
-      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 288 # Comments: 107",
+      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 361 # Comments: 127",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -368,7 +483,7 @@
       "source_id": "hacker_news",
       "author": "ksec",
       "published": "2026-12-05T13:19:55+00:00",
-      "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 212 # Comments: 202",
+      "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 249 # Comments: 224",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -388,19 +503,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "fde640dfb22c",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "tosh",
-      "published": "2026-12-05T13:06:08+00:00",
-      "summary": "Article URL: https://github.com/openai/mcpfs Comments URL: https://news.ycombinator.com/item?id=50773105 Points: 109 # Comments: 56",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "b2d58cafbbaf",
@@ -428,20 +530,7 @@
       "source_id": "hacker_news",
       "author": "throw0101d",
       "published": "2026-12-05T12:51:07+00:00",
-      "summary": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/https://www.undea... Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 506 # Comments: 261",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "7589b0b71e6e",
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "ersinesen",
-      "published": "2026-12-05T12:37:21+00:00",
-      "summary": "Article URL: https://www.vulncheck.com/blog/openemr-under-siege Comments URL: https://news.ycombinator.com/item?id=50772881 Points: 122 # Comments: 46",
+      "summary": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/https://www.undea... Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 585 # Comments: 294",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -494,6 +583,19 @@
       "region": "india"
     },
     {
+      "id": "3b87dde72459",
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "tornikeo",
+      "published": "2026-12-05T10:41:53+00:00",
+      "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 1106 # Comments: 460",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "b46d39066005",
       "title": "InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
       "url": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/",
@@ -523,19 +625,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "0994248539d0",
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "DeepLogin",
-      "published": "2026-12-05T06:44:19+00:00",
-      "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 787 # Comments: 417",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "c7f27c3cd858",
@@ -568,19 +657,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "25d5d3cfc24c",
-      "title": "FreeHand",
-      "url": "https://microsoft.github.io/FreeHand/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "jhack",
-      "published": "2026-12-05T05:29:40+00:00",
-      "summary": "Article URL: https://microsoft.github.io/FreeHand/ Comments URL: https://news.ycombinator.com/item?id=50770612 Points: 374 # Comments: 175",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "e8c39171b790",
@@ -996,6 +1072,19 @@
       ],
       "tier": "india",
       "region": "india"
+    },
+    {
+      "id": "2da3420f72a5",
+      "title": "Owls in Towels",
+      "url": "https://owlsintowels.org/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "jjgreen",
+      "published": "2026-12-04T14:55:21+00:00",
+      "summary": "Article URL: https://owlsintowels.org/ Comments URL: https://news.ycombinator.com/item?id=50761662 Points: 366 # Comments: 42",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
     },
     {
       "id": "aa0640808b57",
@@ -1488,21 +1577,6 @@
       "region": "india"
     },
     {
-      "id": "2a966b7b45ec",
-      "title": "InCred Sets ₹123-₹130 IPO Price Band, Eyes $1 Bn Valuation",
-      "url": "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Anjali Jain",
-      "published": "2026-12-04T04:20:54+00:00",
-      "summary": "InCred Holdings, the parent of lending unicorn InCred Finance, has fixed the price band for its IPO at ₹123-₹130 per…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "14d9b82614d5",
       "title": "Writer Mode",
       "url": "https://www.producthunt.com/products/writer-mode",
@@ -1817,6 +1891,19 @@
       "region": "global"
     },
     {
+      "id": "79453a7f8dc0",
+      "title": "Ripply Notes",
+      "url": "https://www.producthunt.com/products/ripply-notes",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "Raj Kumar Rawat",
+      "published": "2026-12-03T16:59:03+00:00",
+      "summary": "Sticky notes for your ChatGPT, Claude and Gemini chats Discussion | Link",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "1f066c7f9b5c",
       "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
       "url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
@@ -1863,78 +1950,6 @@
         "sponsored"
       ],
       "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "3c27f8e1cec7",
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "source": "MIT Technology Review (AI)",
-      "source_id": "mit_tech_review_ai",
-      "author": "MIT Technology Review Insights",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line…",
-      "tags": [
-        "Artificial intelligence",
-        "sponsored"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "cf4c73d79350",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "author": null,
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "tags": [],
-      "tier": "labs",
-      "region": "global"
-    },
-    {
-      "id": "62820b412c11",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI Blog",
-      "source_id": "google_ai",
-      "author": "Sarah Armstrong",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
-      "tags": [
-        "Gemini App",
-        "Gemini",
-        "AI"
-      ],
-      "tier": "labs",
-      "region": "global"
-    },
-    {
-      "id": "a73dbcfe3549",
-      "title": "7 Psychological reasons people stop chasing relationships",
-      "url": "https://yourstory.com/2026/12/7-psychological-reasons-people-stop-chasing-relationships",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-03T12:30:00+00:00",
-      "summary": "Understanding why people begin choosing emotional peace, self-respect and personal growth over the pursuit of romantic relationships.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "617011bc6c7b",
-      "title": "Daymoon",
-      "url": "https://www.producthunt.com/products/daymoon",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Ian",
-      "published": "2026-12-03T12:03:12+00:00",
-      "summary": "Can ChatGPT read your docs? Find out and fix what it can't Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
       "region": "global"
     }
   ]
