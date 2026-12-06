@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:05:00.610496+00:00",
+  "generated_at": "2026-12-06T23:50:34.662478+00:00",
   "sources_ok": 20,
   "sources_failed": [
     {
@@ -19,8 +19,286 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 120,
+  "item_count": 111,
   "items": [
+    {
+      "id": "7e6dd98f875f",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Jagmeet Singh",
+      "published": "2026-12-06T21:42:49+00:00",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "tags": [
+        "AI",
+        "Startups",
+        "vibe coding"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "8f1c82b2bf35",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-12-06T21:40:29+00:00",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In…",
+      "tags": [
+        "datasette",
+        "datasette-apps"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "57f715b73365",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anthony Ha",
+      "published": "2026-12-06T21:03:40+00:00",
+      "summary": "This was probably inevitable.",
+      "tags": [
+        "AI",
+        "Government & Policy",
+        "Media & Entertainment",
+        "nvidia",
+        "Jensen Huang"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ef90944f43a6",
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "vinni2",
+      "published": "2026-12-06T20:48:15+00:00",
+      "summary": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 150 # Comments: 55",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "2a38e38936a2",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anthony Ha",
+      "published": "2026-12-06T20:29:22+00:00",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "tags": [
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "9365393c5cb8",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "cdrnsf",
+      "published": "2026-12-06T20:21:36+00:00",
+      "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 333 # Comments: 190",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "7f70ff4c5990",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Terrence O’Brien",
+      "published": "2026-12-06T19:11:59+00:00",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman…",
+      "tags": [
+        "AI",
+        "Apple",
+        "Apple Rumors",
+        "News",
+        "Tech"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "501f1ae12dc5",
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "grittygrease",
+      "published": "2026-12-06T17:44:04+00:00",
+      "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 200 # Comments: 60",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "70323966a04f",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "Jennifer Ouellette",
+      "published": "2026-12-06T17:29:12+00:00",
+      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "tags": [
+        "Culture",
+        "entertainment",
+        "prime video",
+        "Trailers",
+        "vought rising"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "50fd1e7c83d7",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Kirsten Korosec",
+      "published": "2026-12-06T17:05:00+00:00",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "tags": [
+        "Transportation",
+        "hyundai",
+        "zoox",
+        "Motional",
+        "techcrunch mobility"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "fb3623615be2",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anthony Ha",
+      "published": "2026-12-06T16:32:36+00:00",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "tags": [
+        "AI",
+        "Media & Entertainment",
+        "Startups"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "9c24bf945c0b",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Terrence O’Brien",
+      "published": "2026-12-06T16:21:15+00:00",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for…",
+      "tags": [
+        "AI",
+        "Entertainment",
+        "Music",
+        "News",
+        "Streaming",
+        "YouTube"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "32ac7149eec0",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "thetrustworthy",
+      "published": "2026-12-06T16:20:37+00:00",
+      "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 374 # Comments: 66",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "f2d94beae2b6",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "iamjs",
+      "published": "2026-12-06T16:04:41+00:00",
+      "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 725 # Comments: 278",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "4c1cc20424b6",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Lauren Forristal",
+      "published": "2026-12-06T16:00:00+00:00",
+      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "tags": [
+        "Media & Entertainment",
+        "Apps",
+        "Spotify",
+        "Tinder",
+        "apple music",
+        "Waymo"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "3af165114c50",
+      "title": "Indian Startup IPO Tracker 2026",
+      "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Team Inc42",
+      "published": "2026-12-06T15:34:54+00:00",
+      "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+      "tags": [
+        "In-Depth",
+        "Listicle"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "186ec0b565b2",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "martin_hansen",
+      "published": "2026-12-06T14:28:54+00:00",
+      "summary": "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 227 # Comments: 162",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
     {
       "id": "56af0bd305ec",
       "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
@@ -55,6 +333,32 @@
       ],
       "tier": "india",
       "region": "india"
+    },
+    {
+      "id": "ee15c5b8f713",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "supermatt",
+      "published": "2026-12-06T13:36:11+00:00",
+      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 619 # Comments: 269",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "e7fba0029b55",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "potluri",
+      "published": "2026-12-06T12:32:50+00:00",
+      "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 488 # Comments: 401",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
     },
     {
       "id": "26d20a08ef93",
@@ -135,20 +439,7 @@
       "source_id": "hacker_news",
       "author": "lucamark",
       "published": "2026-12-06T07:53:47+00:00",
-      "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 192 # Comments: 97",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "d375934fcf93",
-      "title": "Minisign 2 Is Here",
-      "url": "https://00f.net/2026/12/04/minisign2/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "chmaynard",
-      "published": "2026-12-06T06:49:14+00:00",
-      "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 130 # Comments: 14",
+      "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 298 # Comments: 140",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -161,23 +452,10 @@
       "source_id": "yourstory",
       "author": null,
       "published": "2026-12-06T06:30:19+00:00",
-      "summary": "The companies set to go public include Gujarat Victory Forgings, InCred Holdings and Veritas Finance.",
+      "summary": "The companies set to launch their public issues include Gujarat Victory Forgings, InCred Holdings and Veritas Finance.",
       "tags": [],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "5995cf01a403",
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "weeha",
-      "published": "2026-12-06T05:37:18+00:00",
-      "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 290 # Comments: 77",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "f0fffa57881d",
@@ -216,19 +494,6 @@
       "region": "global"
     },
     {
-      "id": "6a7d365698bd",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "gmays",
-      "published": "2026-12-06T04:03:56+00:00",
-      "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 313 # Comments: 98",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "54ce6ece097e",
       "title": "Health, security, AI: test your business creativity with Edition 261 of our weekly quiz!",
       "url": "https://yourstory.com/2026/12/health-security-ai-business-creativity-entrepreneur-quiz",
@@ -258,45 +523,6 @@
       "region": "india"
     },
     {
-      "id": "27060206fb73",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "rexbee",
-      "published": "2026-12-06T02:14:12+00:00",
-      "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 246 # Comments: 95",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "302e7a56d79d",
-      "title": "Open Music Theory",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "gregsadetsky",
-      "published": "2026-12-06T02:03:12+00:00",
-      "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 209 # Comments: 61",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "5f6ffa6a47dc",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "hochmartinez",
-      "published": "2026-12-06T00:37:45+00:00",
-      "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 169 # Comments: 45",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "25ccf90f4c6e",
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -304,20 +530,20 @@
       "source_id": "hacker_news",
       "author": "tosh",
       "published": "2026-12-06T00:06:28+00:00",
-      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 420 # Comments: 138",
+      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 548 # Comments: 172",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
     {
       "id": "34ef841fbb5f",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "source": "Simon Willison's Weblog",
       "source_id": "simon_willison",
       "author": null,
       "published": "2026-12-05T23:57:34+00:00",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration…",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration…",
       "tags": [
         "sqlite",
         "youtube",
@@ -327,19 +553,6 @@
         "llms"
       ],
       "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "4067f4c7924d",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "oleksg",
-      "published": "2026-12-05T23:13:03+00:00",
-      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 264 # Comments: 98",
-      "tags": [],
-      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -378,19 +591,6 @@
         "Politics",
         "Tech"
       ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "fb214834e8cc",
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "starkparker",
-      "published": "2026-12-05T21:31:51+00:00",
-      "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 383 # Comments: 90",
-      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -466,32 +666,6 @@
       "region": "global"
     },
     {
-      "id": "0be79c41bea7",
-      "title": "The need for at least a third mobile OS option",
-      "url": "https://blog.ovalerio.net/archives/3359",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "brazukadev",
-      "published": "2026-12-05T19:30:07+00:00",
-      "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 351 # Comments: 286",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "063580fd709b",
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "robinpie",
-      "published": "2026-12-05T19:12:56+00:00",
-      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 226 # Comments: 37",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "7a276583ac01",
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -525,32 +699,6 @@
         "ai"
       ],
       "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "550b52825481",
-      "title": "Yes, P-256 is probably cooked",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "int08h",
-      "published": "2026-12-05T17:37:21+00:00",
-      "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 371 # Comments: 201",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "cf520d8e4c13",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "aghuang",
-      "published": "2026-12-05T17:22:31+00:00",
-      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1168 # Comments: 775",
-      "tags": [],
-      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -608,36 +756,6 @@
       "region": "global"
     },
     {
-      "id": "04684ecaef59",
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Brandon Widder",
-      "published": "2026-12-05T15:58:00+00:00",
-      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often…",
-      "tags": [
-        "Deals",
-        "Gadgets",
-        "Verge Shopping"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "5e0b8e738453",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "doener",
-      "published": "2026-12-05T15:38:36+00:00",
-      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 447 # Comments: 152",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "8118a457ff81",
       "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
       "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
@@ -661,8 +779,8 @@
       "id": "eb0fa7118555",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge",
-      "source_id": "the_verge",
+      "source": "The Verge — AI",
+      "source_id": "verge_ai",
       "author": "Nilay Patel",
       "published": "2026-12-05T15:00:00+00:00",
       "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent…",
@@ -674,7 +792,7 @@
         "Robot",
         "Tech"
       ],
-      "tier": "startup_news",
+      "tier": "ai_news",
       "region": "global"
     },
     {
@@ -707,24 +825,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "b2d58cafbbaf",
-      "title": "Solitaire is having a moment",
-      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Andrew Webster",
-      "published": "2026-12-05T13:00:00+00:00",
-      "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over…",
-      "tags": [
-        "Entertainment",
-        "Gaming",
-        "Report",
-        "Roundup"
-      ],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "92d205b93032",
@@ -787,6 +887,21 @@
       ],
       "tier": "india",
       "region": "india"
+    },
+    {
+      "id": "819f28e69b8a",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "author": null,
+      "published": "2026-12-05T09:00:00+00:00",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "tags": [
+        "Security"
+      ],
+      "tier": "labs",
+      "region": "global"
     },
     {
       "id": "bb33d7e7d1e3",
@@ -1251,26 +1366,6 @@
       "region": "india"
     },
     {
-      "id": "430e5c95b836",
-      "title": "Data centers and startups face big changes with new permitting bill",
-      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Tim De Chant",
-      "published": "2026-12-04T14:14:01+00:00",
-      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
-      "tags": [
-        "Climate",
-        "Government & Policy",
-        "data centers",
-        "geothermal",
-        "permitting",
-        "renewables"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "2e4e456e3eb3",
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
@@ -1300,23 +1395,6 @@
       "tags": [],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "0acf9cc3b8f6",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Aditya Mehta",
-      "published": "2026-12-04T13:00:00+00:00",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "tags": [
-        "AI",
-        "ai safety",
-        "OpenAI"
-      ],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "cf94e992cb8c",
@@ -1539,25 +1617,6 @@
       "region": "india"
     },
     {
-      "id": "9f49eb815d72",
-      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Anna Heim",
-      "published": "2026-12-04T08:50:43+00:00",
-      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
-      "tags": [
-        "Startups",
-        "Exclusive",
-        "Lithuania",
-        "startup hubs",
-        "Vilnius"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "62920c3b5bd5",
       "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
       "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
@@ -1634,21 +1693,6 @@
       "region": "india"
     },
     {
-      "id": "0c3d076e0138",
-      "title": "Inside Razorpay’s IPO: Major Shareholders, Stake Sales, And Leadership",
-      "url": "https://inc42.com/buzz/razorpay-files-udrhp-i-for-%e2%82%b92700-cr-ipo-tiger-global-to-sell-11-45-cr-shares/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Anne Florentyna",
-      "published": "2026-12-04T07:34:19+00:00",
-      "summary": "Fintech major Razorpay has filed its updated draft red herring prospectus (UDRHP-I) for its proposed initial public offering (IPO), comprising…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "4718d6bfd82e",
       "title": "Molmo 3",
       "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
@@ -1704,75 +1748,6 @@
       "published": "2026-12-04T02:05:02+00:00",
       "summary": "A calm, accessible workspace for writing, research & AI Discussion | Link",
       "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "a080ae5ee1c8",
-      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "froh",
-      "published": "2026-12-04T01:36:36+00:00",
-      "summary": "Article URL: https://www.youtube.com/watch?v=-1AajkwngqM Comments URL: https://news.ycombinator.com/item?id=50755200 Points: 150 # Comments: 44",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "b75540e1ccf4",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Connie Loizos",
-      "published": "2026-12-04T00:38:56+00:00",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "tags": [
-        "Fundraising",
-        "Startups",
-        "Venture",
-        "In Brief",
-        "t.rowe price"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "98d7e4733e76",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Rebecca Bellan",
-      "published": "2026-12-04T00:35:52+00:00",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "tags": [
-        "AI",
-        "Enterprise",
-        "Government & Policy",
-        "AI chips",
-        "Jensen Huang",
-        "nvidia"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "043c60839e64",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Tim Fernholz",
-      "published": "2026-12-04T00:14:12+00:00",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "tags": [
-        "AI",
-        "Jensen Huang",
-        "nvidia"
-      ],
       "tier": "startup_news",
       "region": "global"
     },
@@ -1833,117 +1808,6 @@
         "datasette"
       ],
       "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "815258062677",
-      "title": "Silicon Valley, is this your king?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Elizabeth Lopatto",
-      "published": "2026-12-03T23:15:00+00:00",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I…",
-      "tags": [
-        "AI",
-        "Analysis",
-        "Nvidia",
-        "Policy",
-        "Politics",
-        "Report"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "a65897d85f12",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Yael Grauer",
-      "published": "2026-12-03T22:59:14+00:00",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of…",
-      "tags": [
-        "AI",
-        "Security",
-        "Tech"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "1e92f47ed2c3",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Kyle Orland",
-      "published": "2026-12-03T21:38:30+00:00",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "tags": [
-        "AI",
-        "Amazon",
-        "safety",
-        "Toys"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "4dd266da4eda",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Justine Calma",
-      "published": "2026-12-03T20:22:46+00:00",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate…",
-      "tags": [
-        "AI",
-        "Energy",
-        "Environment",
-        "OpenAI",
-        "Policy",
-        "Science"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "5f7e4623a482",
-      "title": "datasette-graphql 3.1a0",
-      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-03T19:04:57+00:00",
-      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie…",
-      "tags": [
-        "datasette",
-        "graphql"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "e4a60f519768",
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Jay Peters",
-      "published": "2026-12-03T18:00:00+00:00",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that…",
-      "tags": [
-        "AI",
-        "Entertainment",
-        "Gaming",
-        "Google",
-        "News",
-        "Tech"
-      ],
-      "tier": "ai_news",
       "region": "global"
     }
   ]
