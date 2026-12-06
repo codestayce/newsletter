@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-06T05:28:18.601742+00:00",
-  "sources_ok": 21,
+  "generated_at": "2026-12-06T15:05:00.610496+00:00",
+  "sources_ok": 20,
   "sources_failed": [
+    {
+      "source": "Import AI — Jack Clark",
+      "error": "HTTP 403"
+    },
     {
       "source": "Ben's Bites — Ben Tossell",
       "error": "HTTP 404"
@@ -17,6 +21,180 @@
   ],
   "item_count": 120,
   "items": [
+    {
+      "id": "56af0bd305ec",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Antonio G. Di Benedetto",
+      "published": "2026-12-06T14:00:00+00:00",
+      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time…",
+      "tags": [
+        "Gadgets",
+        "Laptop Reviews",
+        "Laptops",
+        "Linux",
+        "Microsoft",
+        "Reviews"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "b8c3c174a45a",
+      "title": "Fibe Joins Year-End IPO Rush, Issue To Open On December 10",
+      "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Vinaykumar Rai",
+      "published": "2026-12-06T13:58:59+00:00",
+      "summary": "Lending tech startup Fibe, formerly known as EarlySalary, will open its IPO on Thursday (December 10), adding to a busy…",
+      "tags": [
+        "News"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "26d20a08ef93",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "Kyle Orland",
+      "published": "2026-12-06T12:15:42+00:00",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "tags": [
+        "Gaming",
+        "Indie games",
+        "Indie gaming",
+        "next fest",
+        "Steam"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "7adc98af431d",
+      "title": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
+      "url": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-06T11:49:23+00:00",
+      "summary": "The enterprise value is about 9 times the Rs 3,000 crore EBITDA the company expects to deliver in the current financial year, and about 10 times the Rs 2,594 crore EBITDA it reported for FY26, sources told PTI.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "c20a67c749e8",
+      "title": "Design, music, sustainability: Arteries of Life festival kicks off in Bengaluru",
+      "url": "https://yourstory.com/2026/12/design-music-sustainability-arteries-life-echoes-earth-festival-photography",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-06T09:00:35+00:00",
+      "summary": "In this photo essay, we feature highlights from the current edition of the Echoes of Earth music festival series, along with founder insights.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "a303810bdf5d",
+      "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
+      "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-06T08:39:43+00:00",
+      "summary": "Brainbees Solutions Ltd, the parent company of FirstCry, has reduced the initial public offering (IPO) size of its subsidiary Swara Baby Products to Rs 631.69 crore from the proposed Rs 800 crore after the issue received 66 per cent subscription on the final day.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "ccf970ab9448",
+      "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
+      "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-06T08:34:14+00:00",
+      "summary": "The investment will double its cargo-handling capacity and strengthen its presence in the strategically important Mumbai harbour region.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "98cd7671b794",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "lucamark",
+      "published": "2026-12-06T07:53:47+00:00",
+      "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 192 # Comments: 97",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "d375934fcf93",
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "chmaynard",
+      "published": "2026-12-06T06:49:14+00:00",
+      "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 130 # Comments: 14",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "37a9d6150e08",
+      "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
+      "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-06T06:30:19+00:00",
+      "summary": "The companies set to go public include Gujarat Victory Forgings, InCred Holdings and Veritas Finance.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "5995cf01a403",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "weeha",
+      "published": "2026-12-06T05:37:18+00:00",
+      "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 290 # Comments: 77",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "f0fffa57881d",
+      "title": "Rocket Crash: Reality Check For India’s AI Dream",
+      "url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Debarghya Sil",
+      "published": "2026-12-06T05:30:08+00:00",
+      "summary": "Five months is a long time in the world of AI. Long enough to build a product, acquire a million…",
+      "tags": [
+        "In-Depth",
+        "The Outline"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
     {
       "id": "429cd98a382d",
       "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
@@ -35,6 +213,19 @@
         "Harness"
       ],
       "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "6a7d365698bd",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "gmays",
+      "published": "2026-12-06T04:03:56+00:00",
+      "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 313 # Comments: 98",
+      "tags": [],
+      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -67,6 +258,45 @@
       "region": "india"
     },
     {
+      "id": "27060206fb73",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "rexbee",
+      "published": "2026-12-06T02:14:12+00:00",
+      "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 246 # Comments: 95",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "302e7a56d79d",
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "gregsadetsky",
+      "published": "2026-12-06T02:03:12+00:00",
+      "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 209 # Comments: 61",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "5f6ffa6a47dc",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "hochmartinez",
+      "published": "2026-12-06T00:37:45+00:00",
+      "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 169 # Comments: 45",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "25ccf90f4c6e",
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -74,7 +304,7 @@
       "source_id": "hacker_news",
       "author": "tosh",
       "published": "2026-12-06T00:06:28+00:00",
-      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 199 # Comments: 66",
+      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 420 # Comments: 138",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -107,7 +337,7 @@
       "source_id": "hacker_news",
       "author": "oleksg",
       "published": "2026-12-05T23:13:03+00:00",
-      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 105 # Comments: 32",
+      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 264 # Comments: 98",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -152,19 +382,6 @@
       "region": "global"
     },
     {
-      "id": "8507463ce734",
-      "title": "RSS Still Works",
-      "url": "https://toolbox.rss.here.now/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "DeepLogin",
-      "published": "2026-12-05T21:37:19+00:00",
-      "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 291 # Comments: 100",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "fb214834e8cc",
       "title": "OpenBridge, a modern standard for industrial UIs",
       "url": "https://www.openbridge.no",
@@ -172,20 +389,20 @@
       "source_id": "hacker_news",
       "author": "starkparker",
       "published": "2026-12-05T21:31:51+00:00",
-      "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 239 # Comments: 47",
+      "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 383 # Comments: 90",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
     {
-      "id": "a5f16e9eb6a5",
-      "title": "Cryptography rumors are getting more specific",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "christophetd",
-      "published": "2026-12-05T20:59:58+00:00",
-      "summary": "Article URL: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ Comments URL: https://news.ycombinator.com/item?id=50777765 Points: 146 # Comments: 114",
+      "id": "57804761a2e4",
+      "title": "Spyfolio",
+      "url": "https://www.producthunt.com/products/spyfolio",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "Yash Panpaliya",
+      "published": "2026-12-05T21:10:38+00:00",
+      "summary": "SaaS competitor analysis with 48-hour email updates Discussion | Link",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -256,7 +473,7 @@
       "source_id": "hacker_news",
       "author": "brazukadev",
       "published": "2026-12-05T19:30:07+00:00",
-      "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 178 # Comments: 135",
+      "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 351 # Comments: 286",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -269,7 +486,7 @@
       "source_id": "hacker_news",
       "author": "robinpie",
       "published": "2026-12-05T19:12:56+00:00",
-      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 193 # Comments: 32",
+      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 226 # Comments: 37",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -318,7 +535,7 @@
       "source_id": "hacker_news",
       "author": "int08h",
       "published": "2026-12-05T17:37:21+00:00",
-      "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 270 # Comments: 146",
+      "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 371 # Comments: 201",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -331,7 +548,7 @@
       "source_id": "hacker_news",
       "author": "aghuang",
       "published": "2026-12-05T17:22:31+00:00",
-      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1015 # Comments: 703",
+      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1168 # Comments: 775",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -415,7 +632,7 @@
       "source_id": "hacker_news",
       "author": "doener",
       "published": "2026-12-05T15:38:36+00:00",
-      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 361 # Comments: 127",
+      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 447 # Comments: 152",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -476,19 +693,6 @@
       "region": "india"
     },
     {
-      "id": "0ff6fe705a29",
-      "title": "Why not rewrite ESLint in Rust?",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "ksec",
-      "published": "2026-12-05T13:19:55+00:00",
-      "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 249 # Comments: 224",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "7678bea5dff2",
       "title": "Indian Soonicorn Tracker: List Of India’s Unicorns Of Tomorrow",
       "url": "https://inc42.com/features/indian-soonicorn-tracker-list-of-indias-unicorns-of-tomorrow/",
@@ -519,19 +723,6 @@
         "Report",
         "Roundup"
       ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "6fb3a0fe553a",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "throw0101d",
-      "published": "2026-12-05T12:51:07+00:00",
-      "summary": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/https://www.undea... Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 585 # Comments: 294",
-      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -581,19 +772,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "3b87dde72459",
-      "title": "Your Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "tornikeo",
-      "published": "2026-12-05T10:41:53+00:00",
-      "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 1106 # Comments: 460",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "b46d39066005",
@@ -759,23 +937,6 @@
         "datasette-lite"
       ],
       "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "f6df927a6afb",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Sean Hollister",
-      "published": "2026-12-04T23:32:35+00:00",
-      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027,…",
-      "tags": [
-        "News",
-        "Smart Home",
-        "Tech"
-      ],
-      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -1074,19 +1235,6 @@
       "region": "india"
     },
     {
-      "id": "2da3420f72a5",
-      "title": "Owls in Towels",
-      "url": "https://owlsintowels.org/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "jjgreen",
-      "published": "2026-12-04T14:55:21+00:00",
-      "summary": "Article URL: https://owlsintowels.org/ Comments URL: https://news.ycombinator.com/item?id=50761662 Points: 366 # Comments: 42",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "aa0640808b57",
       "title": "Razorpay Eyes International, Consumer Business Expansion After Core B2B Turns Profitable",
       "url": "https://inc42.com/buzz/razorpay-eyes-international-consumer-business-expansion-after-core-b2b-turns-profitable/",
@@ -1350,6 +1498,19 @@
       "region": "india"
     },
     {
+      "id": "0a579779366c",
+      "title": "PandaProbe",
+      "url": "https://www.producthunt.com/products/pandaprobe",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "Kate Ramakaieva",
+      "published": "2026-12-04T09:02:33+00:00",
+      "summary": "Help your agents make fewer mistakes. Discussion | Link",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "34bfd4159aed",
       "title": "One Rule, Many Roads: CAFE-III and the Race Between EVs, Hybrids and Efficient Engines",
       "url": "https://yourstory.com/2026/12/one-rule-many-roads-cafe-iii-and-the-race-between-evs-hybrids-and-efficient-engines",
@@ -1488,47 +1649,6 @@
       "region": "india"
     },
     {
-      "id": "07baae0a6d92",
-      "title": "Is Indian edtech doing some soul-searching?",
-      "url": "https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-04T07:16:37+00:00",
-      "summary": "India’s established edtech companies are looking beyond enrolment growth. From AI and international expansion to acquisitions and institutional partnerships, their bets could determine what the industry’s next phase looks like.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "b3abbd68b553",
-      "title": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
-      "url": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Anjali Jain",
-      "published": "2026-12-04T07:13:59+00:00",
-      "summary": "FMCG major ITC is in advanced talks to acquire premium tea and wellness brand Vahdam India at a valuation of…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "6c360dae4c76",
-      "title": "DevSparks Delhi 2026: Meet technology leaders from Zoho, NVIDIA, IBM, and more",
-      "url": "https://yourstory.com/2026/12/devsparks-delhi-2026-meet-technology-leaders-from-zoho-intel-nvidia-ibm",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-04T06:44:58+00:00",
-      "summary": "YourStory’s developer summit will bring together technology leaders, AI practitioners, and developers to discuss agentic AI, code modernisation, cloud infrastructure, cybersecurity, and the future of software development.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "4718d6bfd82e",
       "title": "Molmo 3",
       "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
@@ -1562,19 +1682,17 @@
       "region": "global"
     },
     {
-      "id": "ae1ff88bee26",
-      "title": "SUK-M Bags Funding To Develop Nuclear Power For Industrial Users",
-      "url": "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Palak Sharma",
-      "published": "2026-12-04T04:48:44+00:00",
-      "summary": "India’s ambition to generate electricity from its thorium resources dates back to Homi J Bhabha’s three-stage nuclear programme. But turning…",
-      "tags": [
-        "Startup Stories"
-      ],
-      "tier": "india",
-      "region": "india"
+      "id": "20c543c9e6a0",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://www.producthunt.com/products/qwen3",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "Zac Zuo",
+      "published": "2026-12-04T04:34:02+00:00",
+      "summary": "The first open-weight Qwen4 model built for local setups Discussion | Link",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
     },
     {
       "id": "14d9b82614d5",
@@ -1590,14 +1708,14 @@
       "region": "global"
     },
     {
-      "id": "f8dd60bbf206",
-      "title": "MiniMax M4",
-      "url": "https://www.producthunt.com/products/minimax",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Zac Zuo",
-      "published": "2026-12-04T01:07:34+00:00",
-      "summary": "Scaling intelligence under compute constraints Discussion | Link",
+      "id": "a080ae5ee1c8",
+      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "froh",
+      "published": "2026-12-04T01:36:36+00:00",
+      "summary": "Article URL: https://www.youtube.com/watch?v=-1AajkwngqM Comments URL: https://news.ycombinator.com/item?id=50755200 Points: 150 # Comments: 44",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -1824,130 +1942,6 @@
         "Google",
         "News",
         "Tech"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "36c7f1e7a273",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog",
-      "source_id": "google_ai",
-      "author": "Daniel Kyme",
-      "published": "2026-12-03T18:00:00+00:00",
-      "summary": "Mid-conversation instruction and tool changes preview",
-      "tags": [
-        "Developer tools",
-        "AI"
-      ],
-      "tier": "labs",
-      "region": "global"
-    },
-    {
-      "id": "b1e5d3c08758",
-      "title": "MAI Transcribe 2.5",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Rohan Chaubey",
-      "published": "2026-12-03T17:21:40+00:00",
-      "summary": "Speech-to-text for 65 languages at $0.10 per audio hour Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "8a663291f2a4",
-      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
-      "source": "The Pragmatic Engineer — Gergely Orosz",
-      "source_id": "pragmatic_engineer",
-      "author": "Gergely Orosz",
-      "published": "2026-12-03T17:20:57+00:00",
-      "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
-      "tags": [],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "42823a19708e",
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI Blog",
-      "source_id": "google_ai",
-      "author": "News from Google Team",
-      "published": "2026-12-03T17:00:00+00:00",
-      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-      "tags": [
-        "AI",
-        "Google DeepMind",
-        "Gemini models",
-        "Gemini App",
-        "Global Network",
-        "Google Labs"
-      ],
-      "tier": "labs",
-      "region": "global"
-    },
-    {
-      "id": "79453a7f8dc0",
-      "title": "Ripply Notes",
-      "url": "https://www.producthunt.com/products/ripply-notes",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Raj Kumar Rawat",
-      "published": "2026-12-03T16:59:03+00:00",
-      "summary": "Sticky notes for your ChatGPT, Claude and Gemini chats Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "1f066c7f9b5c",
-      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
-      "url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
-      "source": "MarkTechPost",
-      "source_id": "marktechpost",
-      "author": "Asif Razzaq",
-      "published": "2026-12-03T16:11:33+00:00",
-      "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost .",
-      "tags": [
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications",
-        "Artificial Intelligence",
-        "Editors Pick"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "c794660dc50f",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face Blog",
-      "source_id": "huggingface",
-      "author": null,
-      "published": "2026-12-03T15:55:32+00:00",
-      "summary": "",
-      "tags": [],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "1b35d1ca0f3f",
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "source": "MIT Technology Review (AI)",
-      "source_id": "mit_tech_review_ai",
-      "author": "MIT Technology Review Insights",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users…",
-      "tags": [
-        "Artificial intelligence",
-        "sponsored"
       ],
       "tier": "ai_news",
       "region": "global"
