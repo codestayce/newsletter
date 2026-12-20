@@ -1,11 +1,7 @@
 {
-  "generated_at": "2026-12-20T16:42:24.767089+00:00",
-  "sources_ok": 20,
+  "generated_at": "2026-12-20T21:00:32.940372+00:00",
+  "sources_ok": 21,
   "sources_failed": [
-    {
-      "source": "Import AI — Jack Clark",
-      "error": "HTTP 403"
-    },
     {
       "source": "Ben's Bites — Ben Tossell",
       "error": "HTTP 404"
@@ -21,6 +17,67 @@
   ],
   "item_count": 120,
   "items": [
+    {
+      "id": "dc955f0de454",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "anigbrowl",
+      "published": "2026-12-20T18:22:56+00:00",
+      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 162 # Comments: 34",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ca4e49265755",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anthony Ha",
+      "published": "2026-12-20T17:26:34+00:00",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "tags": [
+        "AI",
+        "Media & Entertainment",
+        "ai safety",
+        "Saturday night live"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "5732bfd55e86",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Kirsten Korosec",
+      "published": "2026-12-20T17:05:00+00:00",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "tags": [
+        "Transportation",
+        "techcrunch mobility",
+        "kodiak ai"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "d461bb90fb0f",
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "giuliomagnifico",
+      "published": "2026-12-20T16:57:50+00:00",
+      "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 124 # Comments: 52",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
     {
       "id": "42f62d9a9131",
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
@@ -59,6 +116,45 @@
       "region": "global"
     },
     {
+      "id": "ea9b65c77c6b",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "csomar",
+      "published": "2026-12-20T15:06:01+00:00",
+      "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023:…",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "5ddac8598547",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "JiachengMiao25",
+      "published": "2026-12-20T14:40:15+00:00",
+      "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 115 # Comments: 10",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "8bb62a1bcd12",
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "Mahdiii",
+      "published": "2026-12-20T14:12:38+00:00",
+      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL:…",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "293a93e68933",
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
@@ -66,7 +162,7 @@
       "source_id": "hacker_news",
       "author": "ashbreaker",
       "published": "2026-12-20T12:37:23+00:00",
-      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 863 # Comments: 383",
+      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1255 # Comments: 531",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -79,7 +175,7 @@
       "source_id": "ars_technica",
       "author": "Shuang-Ye Wu, The Conversation",
       "published": "2026-12-20T12:05:36+00:00",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "tags": [
         "Science",
         "climate adaptation",
@@ -130,20 +226,7 @@
       "source_id": "hacker_news",
       "author": "ferfumarma",
       "published": "2026-12-20T11:13:15+00:00",
-      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 374 # Comments: 202",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "446ec20471af",
-      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "vrganj",
-      "published": "2026-12-20T10:44:11+00:00",
-      "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 230 # Comments: 132",
+      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 551 # Comments: 290",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -156,7 +239,7 @@
       "source_id": "hacker_news",
       "author": "qwertox",
       "published": "2026-12-20T10:20:00+00:00",
-      "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 118 # Comments: 8",
+      "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 173 # Comments: 29",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -195,7 +278,7 @@
       "source_id": "hacker_news",
       "author": "colinmcd",
       "published": "2026-12-20T07:48:49+00:00",
-      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 380 # Comments: 98",
+      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 480 # Comments: 118",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -286,7 +369,7 @@
       "source_id": "hacker_news",
       "author": "aghuang",
       "published": "2026-12-20T00:59:15+00:00",
-      "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 337 # Comments: 259",
+      "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 366 # Comments: 274",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -338,19 +421,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "7bbd39d1de25",
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "lukasschwab",
-      "published": "2026-12-19T22:47:07+00:00",
-      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 916 # Comments: 409",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "4f6bc478807e",
@@ -513,19 +583,6 @@
       "region": "india"
     },
     {
-      "id": "ecc163d6792a",
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "taubek",
-      "published": "2026-12-19T15:15:45+00:00",
-      "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 438 # Comments: 394",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "e0308b7202db",
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -546,27 +603,14 @@
       "region": "global"
     },
     {
-      "id": "5d2209092211",
-      "title": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "id": "1d0a8c27c10a",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "mwcampbell",
-      "published": "2026-12-19T14:10:05+00:00",
-      "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 464 # Comments: 59",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "c8674f293dc3",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "fauigerzigerk",
-      "published": "2026-12-19T14:06:24+00:00",
-      "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2740 # Comments: 892",
+      "author": "moyer",
+      "published": "2026-12-19T14:15:53+00:00",
+      "summary": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 103 # Comments: 12",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -858,19 +902,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "1197e15ce849",
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "thunderbong",
-      "published": "2026-12-19T03:48:35+00:00",
-      "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 406 # Comments: 216",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "15a2a48c135f",
@@ -1202,19 +1233,6 @@
       "region": "global"
     },
     {
-      "id": "abcc08cba2d1",
-      "title": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "cookmeplox",
-      "published": "2026-12-18T18:47:10+00:00",
-      "summary": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 343 # Comments: 112",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "d610cb0932f9",
       "title": "2026.51: Widgets and Workbenches",
       "url": "https://stratechery.com/2026/widgets-and-workbenches/",
@@ -1404,6 +1422,19 @@
       "region": "global"
     },
     {
+      "id": "a219fa2fe888",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ModelForge",
+      "published": "2026-12-18T14:51:24+00:00",
+      "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 199 # Comments: 16",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "af308dd2e69d",
       "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
       "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
@@ -1453,19 +1484,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "218b595a5d7b",
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "url": "https://github.com/jordanful/supergif",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "jordanf",
-      "published": "2026-12-18T13:13:40+00:00",
-      "summary": "Article URL: https://github.com/jordanful/supergif Comments URL: https://news.ycombinator.com/item?id=50950997 Points: 129 # Comments: 33",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "7e95224e1d95",
@@ -1697,6 +1715,19 @@
       "region": "global"
     },
     {
+      "id": "db7b75381643",
+      "title": "Spitball",
+      "url": "https://www.producthunt.com/products/spitball",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "nathan gonzalez",
+      "published": "2026-12-18T05:07:35+00:00",
+      "summary": "Turn team brainstorms into working prototypes Discussion | Link",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "e86c773126ef",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -1804,7 +1835,7 @@
       "source_id": "hacker_news",
       "author": "cauliflower99",
       "published": "2026-12-18T00:31:00+00:00",
-      "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 175 # Comments: 71",
+      "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 259 # Comments: 97",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -1911,42 +1942,6 @@
       "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "tags": [],
       "tier": "labs",
-      "region": "global"
-    },
-    {
-      "id": "e36f0f7013ab",
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-17T22:32:19+00:00",
-      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would…",
-      "tags": [
-        "gpt",
-        "vibe-coding",
-        "tools",
-        "geospatial",
-        "ai",
-        "llms"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "65e6816bf0c9",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Amanda Silberling",
-      "published": "2026-12-17T22:16:36+00:00",
-      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "tags": [
-        "AI",
-        "Grok"
-      ],
-      "tier": "startup_news",
       "region": "global"
     }
   ]
