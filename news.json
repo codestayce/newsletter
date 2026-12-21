@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-20T21:00:32.940372+00:00",
-  "sources_ok": 21,
+  "generated_at": "2026-12-21T03:41:49.784633+00:00",
+  "sources_ok": 20,
   "sources_failed": [
+    {
+      "source": "Import AI — Jack Clark",
+      "error": "HTTP 403"
+    },
     {
       "source": "Ben's Bites — Ben Tossell",
       "error": "HTTP 404"
@@ -15,8 +19,229 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 120,
+  "item_count": 112,
   "items": [
+    {
+      "id": "fb4445da20f4",
+      "title": "Own your intelligence: Nvidia’s Megh Makwana on why developers should build on open models",
+      "url": "https://yourstory.com/2026/12/nvidia-open-source-ai-models-developers-devsparks-delhi",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-21T02:45:00+00:00",
+      "summary": "At DevSparks Delhi 2026, Nvidia’s Megh Makwana explained why owning data, models, and serving infrastructure can help developers differentiate their products.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "c505a6816135",
+      "title": "MapmyIndia is building maps that fix themselves and opening them to developers",
+      "url": "https://yourstory.com/2026/12/devsparks-delhi-mapmyindia-living-map-ai-geospatial-data",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-21T02:30:00+00:00",
+      "summary": "At DevSparks Delhi 2026, MapmyIndia's Sapna Ahuja explained how AI and live sensor data keep maps current, and how developers can build on them via APIs.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "a7b4b6878ad8",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Richard Lawler",
+      "published": "2026-12-21T02:03:04+00:00",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\"…",
+      "tags": [
+        "AI",
+        "News",
+        "OpenAI"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "0e648f164d47",
+      "title": "SpiceJet suitor seeks Rs 3,000 Cr from govt; How a CA built a fitness community of 24,000",
+      "url": "https://yourstory.com/2026/12/december-deals-keep-capital-flowing-three-decades-of-mind-body-fitness",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-21T02:00:00+00:00",
+      "summary": "The third week of December saw a total fundraise of $368 million from 30 deals, with investor bets across consumer brands, healthtech, defencetech, spacetech and hardware.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "583964678885",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "pcvarmint",
+      "published": "2026-12-21T01:30:52+00:00",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 144 # Comments: 28",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "b5bc40303c4e",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Jagmeet Singh",
+      "published": "2026-12-21T01:00:00+00:00",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "tags": [
+        "AI",
+        "Apps",
+        "Social",
+        "Astrology",
+        "dating",
+        "Tinder"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "708d1046f034",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "g42gregory",
+      "published": "2026-12-21T00:50:08+00:00",
+      "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 223 # Comments: 137",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "eac6358bcb59",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "zanek",
+      "published": "2026-12-21T00:41:17+00:00",
+      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 200 # Comments: 54",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "8b0ff53b9201",
+      "title": "Lending Tech Startups Tap Public Markets, But Will Investors Buy In?",
+      "url": "https://inc42.com/features/lending-tech-startups-tap-public-markets-but-will-investors-buy-in/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Gargi Sarkar",
+      "published": "2026-12-21T00:30:29+00:00",
+      "summary": "Digital lending has found new momentum in India, thanks largely to a number of new public listings and their ability…",
+      "tags": [
+        "In-Depth",
+        "Inc42 Markets"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "35e85e644809",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "v_e_r_n_e",
+      "published": "2026-12-20T23:50:36+00:00",
+      "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 389 # Comments: 199",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "3d5e55a53af5",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "p-s-v",
+      "published": "2026-12-20T23:18:37+00:00",
+      "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 143 # Comments: 81",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "d1d09a2cb41d",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-12-20T22:50:17+00:00",
+      "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an…",
+      "tags": [
+        "youtube",
+        "datasette",
+        "web-components",
+        "datasette-lite"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "bb3ff95e9434",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anthony Ha",
+      "published": "2026-12-20T21:48:42+00:00",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "tags": [
+        "AI",
+        "Media & Entertainment"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "bf6839663c61",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anthony Ha",
+      "published": "2026-12-20T21:05:06+00:00",
+      "summary": "The House could take up the bill on Monday.",
+      "tags": [
+        "AI",
+        "Government & Policy",
+        "elizabeth warren"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "a0e914825c36",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "sdko",
+      "published": "2026-12-20T19:52:05+00:00",
+      "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 548 # Comments: 167",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
     {
       "id": "dc955f0de454",
       "title": "3FS: High Performance Distributed Filesystem",
@@ -25,7 +250,33 @@
       "source_id": "hacker_news",
       "author": "anigbrowl",
       "published": "2026-12-20T18:22:56+00:00",
-      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 162 # Comments: 34",
+      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 264 # Comments: 54",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "bc8a75898d9a",
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "todsacerdoti",
+      "published": "2026-12-20T18:11:16+00:00",
+      "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 166 # Comments: 19",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "2efcd35deea7",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "kordlessagain",
+      "published": "2026-12-20T17:54:24+00:00",
+      "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 119 # Comments: 19",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -62,19 +313,6 @@
         "techcrunch mobility",
         "kodiak ai"
       ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "d461bb90fb0f",
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "giuliomagnifico",
-      "published": "2026-12-20T16:57:50+00:00",
-      "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 124 # Comments: 52",
-      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -129,32 +367,6 @@
       "region": "global"
     },
     {
-      "id": "5ddac8598547",
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "url": "https://github.com/hitxueliang/cancel-without-pain",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "JiachengMiao25",
-      "published": "2026-12-20T14:40:15+00:00",
-      "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 115 # Comments: 10",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "8bb62a1bcd12",
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "Mahdiii",
-      "published": "2026-12-20T14:12:38+00:00",
-      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL:…",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "293a93e68933",
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
@@ -162,7 +374,7 @@
       "source_id": "hacker_news",
       "author": "ashbreaker",
       "published": "2026-12-20T12:37:23+00:00",
-      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1255 # Comments: 531",
+      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1435 # Comments: 607",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -219,19 +431,6 @@
       "region": "global"
     },
     {
-      "id": "fb54b814ab50",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "ferfumarma",
-      "published": "2026-12-20T11:13:15+00:00",
-      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 551 # Comments: 290",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "f5c9e3aaa1cd",
       "title": "40C3 – Schedule Calendar",
       "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
@@ -239,7 +438,7 @@
       "source_id": "hacker_news",
       "author": "qwertox",
       "published": "2026-12-20T10:20:00+00:00",
-      "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 173 # Comments: 29",
+      "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 229 # Comments: 42",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -269,19 +468,6 @@
       "tags": [],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "6d89e8592c1d",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "colinmcd",
-      "published": "2026-12-20T07:48:49+00:00",
-      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 480 # Comments: 118",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "d73e765c0a7a",
@@ -360,19 +546,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "3148487d40a9",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "aghuang",
-      "published": "2026-12-20T00:59:15+00:00",
-      "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 366 # Comments: 274",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "b34e890b7dde",
@@ -554,19 +727,6 @@
       "region": "global"
     },
     {
-      "id": "dbac23fc743d",
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "f6v",
-      "published": "2026-12-19T18:29:30+00:00",
-      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For…",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "744abe5ed1d2",
       "title": "New-Age Tech Stocks Add $3.2 Bn In M-Cap This Week, Ather And Honasa Hit Fresh Highs",
       "url": "https://inc42.com/buzz/new-age-tech-stocks-add-3-2-bn-in-m-cap-this-week-ather-and-honasa-hit-fresh-highs/",
@@ -603,19 +763,6 @@
       "region": "global"
     },
     {
-      "id": "1d0a8c27c10a",
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "moyer",
-      "published": "2026-12-19T14:15:53+00:00",
-      "summary": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 103 # Comments: 12",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "7b0b00907489",
       "title": "Of course AI can’t make GTA VI",
       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -638,8 +785,8 @@
       "id": "f42bfa7457a7",
       "title": "Our favorite Installer things of 2026",
       "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge",
-      "source_id": "the_verge",
+      "source": "The Verge — AI",
+      "source_id": "verge_ai",
       "author": "David Pierce",
       "published": "2026-12-19T13:00:00+00:00",
       "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers…",
@@ -649,7 +796,7 @@
         "Installer",
         "Tech"
       ],
-      "tier": "startup_news",
+      "tier": "ai_news",
       "region": "global"
     },
     {
@@ -949,19 +1096,6 @@
       ],
       "tier": "startup_news",
       "region": "global"
-    },
-    {
-      "id": "3fafed0e9da7",
-      "title": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr",
-      "url": "https://yourstory.com/2026/12/truecaller-to-acquire-taskgenie-blume-ventures-closes-fund-v-at-rs-2400-cr",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-19T02:00:00+00:00",
-      "summary": "Caller ID and spam-blocking app Truecaller has agreed to buy TaskGenie, the Bengaluru-based company behind AI call agent hiRobin. In other news, Blume Ventures, an early-stage venture capital firm, eyes bets across deeptech, AI infrastructure, consumer & SMB, and fintech.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
     },
     {
       "id": "ebe9ae635939",
@@ -1345,24 +1479,6 @@
       "region": "global"
     },
     {
-      "id": "d714817ae2f9",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Ivan Mehta",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "tags": [
-        "AI",
-        "ChatGPT",
-        "gemini",
-        "OpenAI"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "6bce76f2428a",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -1378,19 +1494,6 @@
       ],
       "tier": "labs",
       "region": "global"
-    },
-    {
-      "id": "e4d7d1379133",
-      "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
-      "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-18T15:44:24+00:00",
-      "summary": "The third week of December saw a total fundraise of $368 million from 30 deals, with investor bets across consumer brands, healthtech, defencetech, spacetech and hardware.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
     },
     {
       "id": "acb691f532d0",
@@ -1429,7 +1532,7 @@
       "source_id": "hacker_news",
       "author": "ModelForge",
       "published": "2026-12-18T14:51:24+00:00",
-      "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 199 # Comments: 16",
+      "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 372 # Comments: 48",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -1567,21 +1670,6 @@
       "tags": [
         "News",
         "Exclusive"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "0912103203ec",
-      "title": "[Update] Atomberg Shares Skyrocket Over 40% Above IPO Price On Listing Day",
-      "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Shrishti Bisht",
-      "published": "2026-12-18T11:32:33+00:00",
-      "summary": "Update | December 18, 17:00 IST Shares of Atomberg continued to surge further after making a bumper listing earlier today.…",
-      "tags": [
-        "News"
       ],
       "tier": "india",
       "region": "india"
@@ -1738,210 +1826,6 @@
       "summary": "",
       "tags": [],
       "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "eb4bee44a595",
-      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
-      "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
-      "source": "MarkTechPost",
-      "source_id": "marktechpost",
-      "author": "Asif Razzaq",
-      "published": "2026-12-18T02:26:21+00:00",
-      "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot…",
-      "tags": [
-        "Agentic AI",
-        "AI Agents",
-        "Editors Pick",
-        "Enterprise AI",
-        "For Devs",
-        "Harness"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "2da4bde09f2c",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Justine Calma",
-      "published": "2026-12-18T02:01:55+00:00",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of…",
-      "tags": [
-        "AI",
-        "Energy",
-        "Environment",
-        "Meta",
-        "Science",
-        "Tech"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "34127d6aefbd",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Connie Loizos",
-      "published": "2026-12-18T01:32:25+00:00",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "tags": [
-        "AI",
-        "Mira Murati",
-        "Thinking Machines Lab"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "c58dc2e61b8f",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Jagmeet Singh",
-      "published": "2026-12-18T01:02:00+00:00",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "tags": [
-        "AI",
-        "Startups",
-        "deep tech"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "52fb0e10685b",
-      "title": "tinytoken",
-      "url": "https://www.producthunt.com/products/tinytoken",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Junu Yang",
-      "published": "2026-12-18T00:45:21+00:00",
-      "summary": "Track AI agent usage & resume chats from your Mac menu bar Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "e12789285a7c",
-      "title": "We Still Need to Memorise",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "cauliflower99",
-      "published": "2026-12-18T00:31:00+00:00",
-      "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 259 # Comments: 97",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "bd65a0cba885",
-      "title": "Quoting Gilad Edelman",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-18T00:27:27+00:00",
-      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world…",
-      "tags": [
-        "ai-ethics",
-        "ai",
-        "llms",
-        "writing",
-        "ai-misuse",
-        "generative-ai"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "170f5dac73d3",
-      "title": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
-      "url": "https://tldr.tech/ai/2026-12-18",
-      "source": "TLDR AI",
-      "source_id": "tldr_ai",
-      "author": "TLDR",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "",
-      "tags": [
-        "Tech"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "2bce7c1a0227",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face Blog",
-      "source_id": "huggingface",
-      "author": null,
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "82e2ef08ecd1",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "author": null,
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "tags": [],
-      "tier": "labs",
-      "region": "global"
-    },
-    {
-      "id": "d0c14dbf5a76",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "author": null,
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "tags": [
-        "Startup"
-      ],
-      "tier": "labs",
-      "region": "global"
-    },
-    {
-      "id": "73dd2a7b8870",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "author": null,
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "tags": [
-        "Product"
-      ],
-      "tier": "labs",
-      "region": "global"
-    },
-    {
-      "id": "d89c0cd582d7",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "author": null,
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "tags": [],
-      "tier": "labs",
       "region": "global"
     }
   ]
