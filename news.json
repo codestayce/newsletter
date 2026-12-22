@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-21T23:58:49.591621+00:00",
-  "sources_ok": 21,
+  "generated_at": "2026-12-22T06:00:30.822263+00:00",
+  "sources_ok": 20,
   "sources_failed": [
+    {
+      "source": "Import AI — Jack Clark",
+      "error": "HTTP 403"
+    },
     {
       "source": "Ben's Bites — Ben Tossell",
       "error": "HTTP 404"
@@ -15,25 +19,215 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 111,
+  "item_count": 120,
   "items": [
+    {
+      "id": "5f141eca5e04",
+      "title": "Acko files draft papers for IPO with Rs 1,250 Cr fresh issue",
+      "url": "https://yourstory.com/2026/12/acko-files-draft-papers-for-ipo-with-rs-1250-crore-fresh-issue",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-22T04:43:52+00:00",
+      "summary": "Lightspeed Venture Partners will sell up to 43.36 lakh shares in the OFS, followed by Intact Ventures with 37.50 lakh shares and Amazon with 30.66 lakh shares.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "fcf7c198c93b",
+      "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
+      "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Anjali Jain",
+      "published": "2026-12-22T04:32:41+00:00",
+      "summary": "Insurtech startup Acko has filed its DRHP with SEBI to raise up to ₹1,250 Cr through a fresh issue of…",
+      "tags": [
+        "News"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "14e96960a6f5",
+      "title": "KKR, Accel, A91: Inside The Biggest Startup IPO Paydays Of 2026",
+      "url": "https://inc42.com/features/kkr-accel-a91-inside-the-biggest-startup-ipo-paydays-of-2026/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Palak Sharma",
+      "published": "2026-12-22T04:30:22+00:00",
+      "summary": "A startup investment is often a bet on a future that can take years to arrive. For investors in a…",
+      "tags": [
+        "In-Depth",
+        "2026 In Review"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "dabee13d6878",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "Lockal",
+      "published": "2026-12-22T03:33:41+00:00",
+      "summary": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 204 # Comments: 48",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "b2936e91bde1",
+      "title": "Indian AI’s 2027 Frontier, Flash AI To Shut Down & More",
+      "url": "https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Team Inc42",
+      "published": "2026-12-22T02:31:58+00:00",
+      "summary": "Indian AI’s 2027 Frontier The AI hype cycle is giving way to hard realities. Moving into 2027, the AI race…",
+      "tags": [
+        "News",
+        "Inc42 Daily Brief"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "beabcd4d735e",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "epsteingpt",
+      "published": "2026-12-22T02:25:42+00:00",
+      "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 163 # Comments: 22",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "73ecc1a3f729",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "0xbadcafebee",
+      "published": "2026-12-22T02:18:16+00:00",
+      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 320 # Comments: 134",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "cbf4bdeb4754",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "tocariimaa",
+      "published": "2026-12-22T02:10:43+00:00",
+      "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 358 # Comments: 84",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "37db83df2afa",
+      "title": "Why CSR is the missing piece in India’s deeptech story; 4 in 10 surveyed Indian households faced financial fraud",
+      "url": "https://yourstory.com/2026/12/why-csr-missing-piece-indias-deeptech-story4-10-surveyed-indian-households-faced-financial-fraud",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-22T02:00:00+00:00",
+      "summary": "About two-thirds of the deeptech startups in Bharat Ke Innovators are based outside Bengaluru, Delhi NCR and Mumbai. However, roughly half of all Indian deeptech funding since 2015 has gone to Bengaluru alone.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
     {
       "id": "7f261ffd7950",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "acossta",
+      "published": "2026-12-22T00:09:39+00:00",
+      "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 259 # Comments: 47",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "cc61d6e21455",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
       "source": "Simon Willison's Weblog",
       "source_id": "simon_willison",
       "author": null,
-      "published": "2026-12-21T23:47:39+00:00",
-      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free…",
+      "published": "2026-12-21T23:59:32+00:00",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the…",
       "tags": [
-        "ai",
-        "generative-ai",
-        "llms",
         "anthropic",
         "claude",
-        "pelican-riding-a-bicycle"
+        "artificial-analysis",
+        "llm-pricing",
+        "generative-ai",
+        "ai"
       ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "89df51f99ff6",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "yearoftherabbit",
+      "published": "2026-12-21T23:59:00+00:00",
+      "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 331 # Comments: 72",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ccc439177718",
+      "title": "Apple Container (2025)",
+      "url": "https://github.com/apple/container",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "based2",
+      "published": "2026-12-21T23:42:42+00:00",
+      "summary": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 175 # Comments: 32",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "93b81fb35a5e",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ubutler",
+      "published": "2026-12-21T23:34:20+00:00",
+      "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1452 # Comments: 450",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "2bc4f3e01458",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "source": "Ahead of AI — Sebastian Raschka",
+      "source_id": "ahead_of_ai",
+      "author": "Sebastian Raschka, PhD",
+      "published": "2026-12-21T23:10:40+00:00",
+      "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+      "tags": [],
       "tier": "authors",
       "region": "global"
     },
@@ -55,6 +249,19 @@
         "Tech"
       ],
       "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "2a8327019bf9",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "source": "Ahead of AI — Sebastian Raschka",
+      "source_id": "ahead_of_ai",
+      "author": "Sebastian Raschka, PhD",
+      "published": "2026-12-21T22:53:28+00:00",
+      "summary": "Hi, I’m Sebastian Raschka.",
+      "tags": [],
+      "tier": "authors",
       "region": "global"
     },
     {
@@ -88,7 +295,8 @@
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "tags": [
         "AI",
-        "TC"
+        "Microsoft",
+        "Satya Nadella"
       ],
       "tier": "startup_news",
       "region": "global"
@@ -141,8 +349,8 @@
       "published": "2026-12-21T21:41:00+00:00",
       "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
       "tags": [
-        "TC",
-        "Venture"
+        "Venture",
+        "In Brief"
       ],
       "tier": "startup_news",
       "region": "global"
@@ -201,19 +409,6 @@
       "region": "global"
     },
     {
-      "id": "1640dd6c015c",
-      "title": "Starship Flight 16",
-      "url": "https://www.spacex.com/launches/starship-flight-16",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "runningmike",
-      "published": "2026-12-21T21:10:34+00:00",
-      "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 185 # Comments: 64",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "3a7e46b4e59b",
       "title": "When AI can outthink us, what still makes humans special?",
       "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
@@ -233,27 +428,27 @@
       "region": "global"
     },
     {
-      "id": "5003a250dfc2",
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "url": "https://www.cgd.pt/",
+      "id": "5b4a6bc07f51",
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "url": "https://support.apple.com/en-us/150285",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "pranshuchittora",
-      "published": "2026-12-21T20:57:27+00:00",
-      "summary": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 151 # Comments: 67",
+      "author": "screenact-app",
+      "published": "2026-12-21T20:56:46+00:00",
+      "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 148 # Comments: 83",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
     {
-      "id": "35bdac8c8cb8",
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "url": "https://www.jonat.li/writing/share-your-traces",
+      "id": "ee0624683589",
+      "title": "GNM – Google's new open-source 3D digital human head engine",
+      "url": "https://google.github.io/GNM/",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "davidyli",
-      "published": "2026-12-21T20:45:25+00:00",
-      "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 437 # Comments: 116",
+      "author": "unitpriceindex",
+      "published": "2026-12-21T20:41:55+00:00",
+      "summary": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 103 # Comments: 16",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -320,7 +515,7 @@
       "source_id": "hacker_news",
       "author": "MonLiH",
       "published": "2026-12-21T19:52:37+00:00",
-      "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 259 # Comments: 33",
+      "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 601 # Comments: 231",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -333,7 +528,7 @@
       "source_id": "hacker_news",
       "author": "_hmj",
       "published": "2026-12-21T19:36:02+00:00",
-      "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 856 # Comments: 980",
+      "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1094 # Comments: 1236",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -393,6 +588,19 @@
       "region": "global"
     },
     {
+      "id": "eea8360e369a",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "antimora",
+      "published": "2026-12-21T19:10:16+00:00",
+      "summary": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 151 # Comments: 91",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "9fc23ffe2d5d",
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
@@ -407,6 +615,32 @@
         "Anthropic",
         "Report"
       ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "db3041f91433",
+      "title": "Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ndr",
+      "published": "2026-12-21T18:24:44+00:00",
+      "summary": "https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 174 # Comments: 54",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "f2def05e1908",
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "benbreen",
+      "published": "2026-12-21T18:23:27+00:00",
+      "summary": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 130 # Comments: 47",
+      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -465,7 +699,7 @@
       "source_id": "hacker_news",
       "author": "xnx",
       "published": "2026-12-21T17:48:14+00:00",
-      "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 325 # Comments: 115",
+      "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 436 # Comments: 148",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -508,7 +742,7 @@
       "source_id": "hacker_news",
       "author": "warthog",
       "published": "2026-12-21T17:05:56+00:00",
-      "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 635 # Comments: 188",
+      "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 758 # Comments: 216",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -574,7 +808,7 @@
       "source_id": "hacker_news",
       "author": "acossta",
       "published": "2026-12-21T15:50:02+00:00",
-      "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 252 # Comments: 83",
+      "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 298 # Comments: 89",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -655,19 +889,6 @@
       "region": "global"
     },
     {
-      "id": "5556a66f5e0e",
-      "title": "A protein-folding expert would like a word with mathematicians",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "ourmandave",
-      "published": "2026-12-21T14:31:34+00:00",
-      "summary": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 206 # Comments: 127",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "31d61dcb39c4",
       "title": "Darktable 5.8",
       "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
@@ -675,7 +896,7 @@
       "source_id": "hacker_news",
       "author": "xiaoyu2006",
       "published": "2026-12-21T14:25:54+00:00",
-      "summary": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 256 # Comments: 63",
+      "summary": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 295 # Comments: 71",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -714,19 +935,6 @@
       "region": "global"
     },
     {
-      "id": "161319e6b534",
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "chaos_emergent",
-      "published": "2026-12-21T13:56:21+00:00",
-      "summary": "Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 315 # Comments: 147",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "3e0889333bfa",
       "title": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
       "url": "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/",
@@ -741,19 +949,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "43904163df8b",
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "frostbyte7",
-      "published": "2026-12-21T12:54:46+00:00",
-      "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 304 # Comments: 117",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "96a6151d301f",
@@ -853,19 +1048,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "dc72f6f5cde0",
-      "title": "Working on Servo and improving the web platform for everyone",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "robin_reala",
-      "published": "2026-12-21T09:47:28+00:00",
-      "summary": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 413 # Comments: 129",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "d3cde17feaeb",
@@ -982,6 +1164,21 @@
       ],
       "tier": "india",
       "region": "india"
+    },
+    {
+      "id": "161319e6b534",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "author": null,
+      "published": "2026-12-21T06:00:00+00:00",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "tags": [
+        "Science"
+      ],
+      "tier": "labs",
+      "region": "global"
     },
     {
       "id": "45dfc6931823",
@@ -1195,6 +1392,21 @@
       "region": "global"
     },
     {
+      "id": "1c9692f31592",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "author": null,
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "tags": [
+        "Startup"
+      ],
+      "tier": "labs",
+      "region": "global"
+    },
+    {
       "id": "996a2b0ffaad",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -1384,19 +1596,6 @@
       "region": "global"
     },
     {
-      "id": "0f79dfe1c811",
-      "title": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
-      "url": "https://yourstory.com/2026/12/dpiit-updates-loan-guarantee-scheme-for-startups-keeps-rs-20-crore-cap",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-20T12:00:37+00:00",
-      "summary": "DPIIT has revised its startup credit guarantee scheme, retaining coverage of up to Rs 20 crore per borrower to make debt funding more accessible.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "78227ba9ce8c",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -1413,19 +1612,6 @@
       ],
       "tier": "ai_news",
       "region": "global"
-    },
-    {
-      "id": "8d5b67e61778",
-      "title": "Andhra Pradesh to build India's largest electronics components plant",
-      "url": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-20T10:09:17+00:00",
-      "summary": "Andhra Pradesh’s Rs 1,076 crore PCB facility at Naidupeta is set to create 1,100 jobs, with commercial production expected to begin in April 2027.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
     },
     {
       "id": "d73e765c0a7a",
@@ -1706,19 +1892,6 @@
       "region": "global"
     },
     {
-      "id": "2c0895affed9",
-      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-      "source": "Ahead of AI — Sebastian Raschka",
-      "source_id": "ahead_of_ai",
-      "author": "Sebastian Raschka, PhD",
-      "published": "2026-12-19T12:51:30+00:00",
-      "summary": "December 2026 LLM Research Roundup",
-      "tags": [],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
       "id": "52117e3d6a73",
       "title": "Trump aims to cement lax methane rules for oil and gas",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
@@ -1738,37 +1911,6 @@
       "region": "global"
     },
     {
-      "id": "8d64ce1280ee",
-      "title": "India’s 2026 Unicorn Story: A Tale Of Unequal Fortunes",
-      "url": "https://inc42.com/features/indias-2026-unicorn-story-a-tale-of-unequal-fortunes/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Meha Agarwal",
-      "published": "2026-12-19T10:56:03+00:00",
-      "summary": "In 2026, Astrotalk used its profits to buy back shares from employees, turning the company into a unicorn in the…",
-      "tags": [
-        "In-Depth",
-        "2026 In Review"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "3e2807773ea9",
-      "title": "NCLT Dismisses Paytm’s Insolvency Plea Against WinZO",
-      "url": "https://inc42.com/buzz/nclt-dismisses-paytms-insolvency-plea-against-winzo/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Team Inc42",
-      "published": "2026-12-19T10:40:43+00:00",
-      "summary": "The New Delhi bench of the National Company Law Tribunal (NCLT) has dismissed an insolvency petition filed by Paytm parent…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "d8be6013fbf5",
       "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
       "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
@@ -1784,26 +1926,6 @@
         "Applications",
         "Artificial Intelligence",
         "Editors Pick"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "ebe9ae635939",
-      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
-      "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
-      "source": "MarkTechPost",
-      "source_id": "marktechpost",
-      "author": "Asif Razzaq",
-      "published": "2026-12-19T01:33:27+00:00",
-      "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model…",
-      "tags": [
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications",
-        "Artificial Intelligence",
-        "Audio Language Model"
       ],
       "tier": "ai_news",
       "region": "global"
