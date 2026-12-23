@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:59:36.148439+00:00",
+  "generated_at": "2026-12-23T22:30:09.199357+00:00",
   "sources_ok": 20,
   "sources_failed": [
     {
@@ -22,11 +22,620 @@
   "item_count": 120,
   "items": [
     {
+      "id": "fa035a94507e",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Amanda Silberling",
+      "published": "2026-12-23T22:19:38+00:00",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "tags": [
+        "AI",
+        "sam altman"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ee45a0b6bc49",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Richard Lawler",
+      "published": "2026-12-23T21:40:44+00:00",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections…",
+      "tags": [
+        "News",
+        "Policy",
+        "Politics",
+        "Science",
+        "Space",
+        "SpaceX"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "af49446a88be",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Andrew J. Hawkins",
+      "published": "2026-12-23T21:09:22+00:00",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the…",
+      "tags": [
+        "Autonomous Cars",
+        "Electric Cars",
+        "News",
+        "Tesla",
+        "Transportation"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "56374d490475",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "Eric Berger",
+      "published": "2026-12-23T21:00:50+00:00",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "tags": [
+        "Space",
+        "congress",
+        "space",
+        "spacex",
+        "starlink",
+        "starshield"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "a2b4d40c2b16",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "stackghost",
+      "published": "2026-12-23T19:26:21+00:00",
+      "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the…",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "3af9e4ff63cd",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "Stephen Clark",
+      "published": "2026-12-23T19:00:10+00:00",
+      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "tags": [
+        "Science",
+        "Space",
+        "bepicolombo",
+        "european space agency",
+        "Mercury",
+        "planetary science"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "7961b417b7e5",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Tim Fernholz",
+      "published": "2026-12-23T18:51:10+00:00",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "tags": [
+        "AI",
+        "Anthropic"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "bcaf98c5dba0",
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Sheena Vasani",
+      "published": "2026-12-23T18:47:35+00:00",
+      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and…",
+      "tags": [
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "15e02a7a9121",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "Nate Anderson",
+      "published": "2026-12-23T18:30:32+00:00",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "tags": [
+        "AI",
+        "Policy",
+        "law",
+        "uk"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "c5422d67a938",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Zack Whittaker",
+      "published": "2026-12-23T18:12:10+00:00",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "tags": [
+        "Security",
+        "AI",
+        "cybersecurity"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "2e81f23ff368",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "hubraumhugo",
+      "published": "2026-12-23T17:46:50+00:00",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 274 # Comments: 133",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "c5d3ce685068",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "Ashley Belanger",
+      "published": "2026-12-23T17:22:03+00:00",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "tags": [
+        "AI",
+        "Policy",
+        "AI chips",
+        "Donald Trump",
+        "export curbs",
+        "rare earths"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "4ccb4f90f952",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "Scharon Harding",
+      "published": "2026-12-23T17:20:38+00:00",
+      "summary": "Users can opt out of recommendations.",
+      "tags": [
+        "Tech",
+        "acquisitions",
+        "ads",
+        "Fox",
+        "roku",
+        "streaming"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "5bd99d32468b",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "samwho",
+      "published": "2026-12-23T17:13:48+00:00",
+      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 771 # Comments: 115",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "a723f5ee3769",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review (AI)",
+      "source_id": "mit_tech_review_ai",
+      "author": "James O'Donnell",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We…",
+      "tags": [
+        "Artificial intelligence",
+        "App",
+        "border towers"
+      ],
+      "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "b175221c2e05",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review (AI)",
+      "source_id": "mit_tech_review_ai",
+      "author": "Lillian Perlmutter, James O'Donnell",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022,…",
+      "tags": [
+        "Artificial intelligence",
+        "App",
+        "border towers",
+        "Features and Investigations"
+      ],
+      "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "a7524814d28b",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Sarah Perez",
+      "published": "2026-12-23T16:43:29+00:00",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "tags": [
+        "AI",
+        "Security",
+        "cloudflare",
+        "cyberattacks"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "66afeb9eb35e",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "solaarphunk",
+      "published": "2026-12-23T16:29:20+00:00",
+      "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 254 # Comments: 99",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "b9c54f3e4514",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Emma Roth",
+      "published": "2026-12-23T16:07:21+00:00",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal…",
+      "tags": [
+        "AI",
+        "Anthropic",
+        "News"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "00c6b5b8fed3",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "John Timmer",
+      "published": "2026-12-23T16:01:07+00:00",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "tags": [
+        "AI",
+        "Alondra Nelson",
+        "policy",
+        "regulation"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "e12fef7a3ab5",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "Robert Faturechi, Brandon Roberts, Ben Foldy, Lucas Waldron",
+      "published": "2026-12-23T15:30:14+00:00",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "tags": [
+        "Policy",
+        "crypto currency",
+        "Trump",
+        "world liberty financial"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "c1c37c5e6652",
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
+      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Cameron Faulkner",
+      "published": "2026-12-23T15:15:42+00:00",
+      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time…",
+      "tags": [
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "634cdff1e077",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Robert Hart",
+      "published": "2026-12-23T15:13:22+00:00",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping…",
+      "tags": [
+        "AI",
+        "Anthropic",
+        "Report",
+        "Science"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "1e028fa67532",
+      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
+      "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Andrew Webster",
+      "published": "2026-12-23T15:00:00+00:00",
+      "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend…",
+      "tags": [
+        "Entertainment",
+        "Film",
+        "Movie Review"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ddd4a954253a",
+      "title": "Ride Hailing Startup Shoffr Halts Services Amid “Precarious Financial Condition”",
+      "url": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Gaurav Bagur",
+      "published": "2026-12-23T14:43:54+00:00",
+      "summary": "Electric cab startup Shoffr has halted its services in Bengaluru and Delhi NCR, as per reports and social media observations. …",
+      "tags": [
+        "News",
+        "Spot News"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "b5b22782667f",
+      "title": "From pet sherwanis to premium cat food: India's pet shopping trends in 2026",
+      "url": "https://yourstory.com/2026/12/from-pet-sherwanis-to-premium-cat-food-indias-pet-shopping-trends-in-2026",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-23T14:16:28+00:00",
+      "summary": "Supertails’ 2026 report reveals how India’s pet parents are spending, from premium cat food and festive outfits to luxury litter boxes. Let’s take a look.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "7a3d2fbfc749",
+      "title": "Evenflow Brands targets 125% growth, plans IPO by 2029",
+      "url": "https://yourstory.com/2026/12/evenflow-brands-targets-125-growth-plans-ipo-by-2029",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-23T14:13:27+00:00",
+      "summary": "Evenflow Brands is targeting 125% growth while staying cash-flow positive, expanding employee ownership and exploring acquisitions ahead of a potential 2029 IPO.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "7c184602a29b",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Jess Weatherbed",
+      "published": "2026-12-23T14:03:21+00:00",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been…",
+      "tags": [
+        "AI",
+        "Gadgets",
+        "News"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "4f9090b57bd9",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "robotswantdata",
+      "published": "2026-12-23T14:00:19+00:00",
+      "summary": "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 272 # Comments: 280",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "2182e932b897",
+      "title": "From agent demos to production: Building with AWS Stands and AgentCore",
+      "url": "https://yourstory.com/2026/12/agent-demos-building-aws-stands-and-agentcore",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-23T13:46:31+00:00",
+      "summary": "Chanpreet Singh of AWS broke down the making of a production-ready AI agent with Strands and AgentCore at DevSparks Delhi 2026.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "caf11fb46704",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "erfanzar",
+      "published": "2026-12-23T13:43:24+00:00",
+      "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 285 # Comments: 81",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "d42adcb803fc",
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "matheusmoreira",
+      "published": "2026-12-23T13:18:34+00:00",
+      "summary": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 504 # Comments: 156",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ef37082e759f",
+      "title": "Sarvam AI’s FY26 growth comes with a steep compute bill",
+      "url": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-23T13:16:17+00:00",
+      "summary": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building a commercially sustainable business.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "f825cde9755c",
+      "title": "The Pragmatic Engineer in 2026",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+      "source": "The Pragmatic Engineer — Gergely Orosz",
+      "source_id": "pragmatic_engineer",
+      "author": "Gergely Orosz",
+      "published": "2026-12-23T13:02:41+00:00",
+      "summary": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+      "tags": [],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "683f0adfc4b4",
+      "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
+      "url": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Anjali Jain",
+      "published": "2026-12-23T12:54:13+00:00",
+      "summary": "Electric two-wheeler startup Bounce has raised $27 Mn (around ₹243 Cr) in an equity funding round led by Belgium-based investment…",
+      "tags": [
+        "News"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "a72357533520",
+      "title": "After Record Funding, What’s Next For Indian AI Startups In 2027?",
+      "url": "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Shrishti Bisht",
+      "published": "2026-12-23T12:41:41+00:00",
+      "summary": "Indian AI startup funding touched a new-high in the first nine months of 2026, as the ecosystem is on its…",
+      "tags": [
+        "News",
+        "Follow Up",
+        "Others",
+        "Series"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "96dc5e10ac3d",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "sohkamyung",
+      "published": "2026-12-23T12:36:47+00:00",
+      "summary": "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 108 # Comments: 73",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "58624bf8a7a8",
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "latein",
+      "published": "2026-12-23T12:33:51+00:00",
+      "summary": "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 112 # Comments: 16",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "fe85257f61fe",
       "title": "Meta is glasslighting me on smart glasses privacy",
       "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "source": "The Verge",
-      "source_id": "the_verge",
+      "source": "The Verge — AI",
+      "source_id": "verge_ai",
       "author": "Victoria Song",
       "published": "2026-12-23T12:30:00+00:00",
       "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the…",
@@ -38,8 +647,23 @@
         "Report",
         "Tech"
       ],
-      "tier": "startup_news",
+      "tier": "ai_news",
       "region": "global"
+    },
+    {
+      "id": "fa639ba099b9",
+      "title": "Time Spent On ChatGPT Voice In India Rises Nearly 7X In 2026: OpenAI",
+      "url": "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Md Zakariya Khan",
+      "published": "2026-12-23T12:29:22+00:00",
+      "summary": "Indian users spent nearly seven times as much time on ChatGPT Voice in 2026 compared with 2025, according to OpenAI’s…",
+      "tags": [
+        "News"
+      ],
+      "tier": "india",
+      "region": "india"
     },
     {
       "id": "86a89802e9f6",
@@ -109,8 +733,8 @@
       "id": "cc5cb1123ac3",
       "title": "No human in the loop",
       "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "source": "The Verge",
-      "source_id": "the_verge",
+      "source": "The Verge — AI",
+      "source_id": "verge_ai",
       "author": "Benjamin Riley",
       "published": "2026-12-23T12:00:00+00:00",
       "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current…",
@@ -118,7 +742,7 @@
         "AI",
         "Features"
       ],
-      "tier": "startup_news",
+      "tier": "ai_news",
       "region": "global"
     },
     {
@@ -167,8 +791,8 @@
       "id": "ee6148cbe123",
       "title": "This $99 phone has a vibe-codable OS",
       "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "source": "The Verge",
-      "source_id": "the_verge",
+      "source": "The Verge — AI",
+      "source_id": "verge_ai",
       "author": "Jess Weatherbed",
       "published": "2026-12-23T10:39:56+00:00",
       "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux,…",
@@ -180,7 +804,7 @@
         "Phones",
         "Tech"
       ],
-      "tier": "startup_news",
+      "tier": "ai_news",
       "region": "global"
     },
     {
@@ -217,19 +841,6 @@
       "region": "global"
     },
     {
-      "id": "accfebce9b94",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "fouc",
-      "published": "2026-12-23T08:57:45+00:00",
-      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI…",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "69154f18118e",
       "title": "She challenged inaccessible trains. Now she's challenging perceptions",
       "url": "https://yourstory.com/2026/12/she-challenged-inaccessible-trains-now-shes-challenging-perceptions",
@@ -241,19 +852,6 @@
       "tags": [],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "1dbe473a8056",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "cik",
-      "published": "2026-12-23T08:07:08+00:00",
-      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've…",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "4bdb93908ca7",
@@ -276,7 +874,7 @@
       "source_id": "hacker_news",
       "author": "doppp",
       "published": "2026-12-23T07:10:24+00:00",
-      "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 136 # Comments: 57",
+      "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 313 # Comments: 162",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -317,7 +915,7 @@
       "source_id": "hacker_news",
       "author": "ma2kx",
       "published": "2026-12-23T06:27:34+00:00",
-      "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 234 # Comments: 59",
+      "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 453 # Comments: 148",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -382,19 +980,6 @@
       "region": "india"
     },
     {
-      "id": "e3459f7714b3",
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "BOOSTERHIDROGEN",
-      "published": "2026-12-23T04:44:21+00:00",
-      "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 242 # Comments: 20",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "1b2e77245ac7",
       "title": "Norwest Sells Amagi Shares Worth ₹77 Cr",
       "url": "https://inc42.com/buzz/norwest-sells-amagi-shares-worth-%e2%82%b977-cr/",
@@ -430,20 +1015,7 @@
       "source_id": "product_hunt",
       "author": "Chris Messina",
       "published": "2026-12-23T03:26:03+00:00",
-      "summary": "Companion app for the AI agents on your Mac or PC Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "8593d6d7ccea",
-      "title": "The bitter lesson is still upon us",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "gmays",
-      "published": "2026-12-23T02:59:09+00:00",
-      "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 225 # Comments: 124",
+      "summary": "Call your agents running locally and have them call you back Discussion | Link",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -479,19 +1051,6 @@
       "region": "india"
     },
     {
-      "id": "db02e09ca8a6",
-      "title": "Clint Eastwood has died",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "iamronaldo",
-      "published": "2026-12-23T01:42:43+00:00",
-      "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 786 # Comments: 175",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "e93641886e51",
       "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
       "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina",
@@ -505,29 +1064,33 @@
       "region": "india"
     },
     {
-      "id": "1f2a872a86ba",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "brushfoot",
-      "published": "2026-12-23T00:28:03+00:00",
-      "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next…",
-      "tags": [],
-      "tier": "startup_news",
+      "id": "a305c97aeadc",
+      "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+      "url": "https://tldr.tech/ai/2026-12-23",
+      "source": "TLDR AI",
+      "source_id": "tldr_ai",
+      "author": "TLDR",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "",
+      "tags": [
+        "Tech"
+      ],
+      "tier": "ai_news",
       "region": "global"
     },
     {
-      "id": "160991d968d0",
-      "title": "A woman who mapped the moon",
-      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "unpredict",
-      "published": "2026-12-23T00:08:06+00:00",
-      "summary": "Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ Comments URL: https://news.ycombinator.com/item?id=51016173 Points: 142 # Comments: 10",
-      "tags": [],
-      "tier": "startup_news",
+      "id": "47c8b3394061",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "author": null,
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "tags": [
+        "Research"
+      ],
+      "tier": "labs",
       "region": "global"
     },
     {
@@ -600,8 +1163,8 @@
       "id": "2a37ba5cedea",
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "The Verge",
-      "source_id": "the_verge",
+      "source": "The Verge — AI",
+      "source_id": "verge_ai",
       "author": "Stevie Bonifield",
       "published": "2026-12-22T22:54:35+00:00",
       "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit…",
@@ -610,7 +1173,7 @@
         "News",
         "Tech"
       ],
-      "tier": "startup_news",
+      "tier": "ai_news",
       "region": "global"
     },
     {
@@ -634,19 +1197,6 @@
       "region": "global"
     },
     {
-      "id": "b25022c8760d",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "perks_12",
-      "published": "2026-12-22T22:02:33+00:00",
-      "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 365 # Comments: 100",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "d51067dadc35",
       "title": "Bob",
       "url": "https://www.producthunt.com/products/bob-6",
@@ -660,9 +1210,9 @@
       "region": "global"
     },
     {
-      "id": "d860bf27bf84",
+      "id": "8938a0117847",
       "title": "Devin for iPhone and iPad",
-      "url": "https://www.producthunt.com/products/devin-bots",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
       "source": "Product Hunt",
       "source_id": "product_hunt",
       "author": "Nico Lumma",
@@ -726,32 +1276,6 @@
       "region": "global"
     },
     {
-      "id": "c38f326ed670",
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "closetheloopdev",
-      "published": "2026-12-22T20:37:35+00:00",
-      "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 529 # Comments: 267",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "3af358c9e889",
-      "title": "Verified ZDR",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "Seattle3503",
-      "published": "2026-12-22T20:33:31+00:00",
-      "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 496 # Comments: 217",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "3153649e04b8",
       "title": "An 8-year-old Linux kernel flaw gives attackers root access",
       "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
@@ -772,24 +1296,11 @@
       "region": "global"
     },
     {
-      "id": "ec541a3dc7ca",
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "iamronaldo",
-      "published": "2026-12-22T19:46:26+00:00",
-      "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1557 # Comments: 823",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "a9332cfb44ad",
       "title": "Mathematicians challenge OpenAI to show its receipts",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "source": "The Verge",
-      "source_id": "the_verge",
+      "source": "The Verge — AI",
+      "source_id": "verge_ai",
       "author": "Robert Hart",
       "published": "2026-12-22T19:43:10+00:00",
       "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even…",
@@ -798,7 +1309,7 @@
         "OpenAI",
         "xAI"
       ],
-      "tier": "startup_news",
+      "tier": "ai_news",
       "region": "global"
     },
     {
@@ -909,49 +1420,6 @@
       "region": "global"
     },
     {
-      "id": "cec3d1baed06",
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "surprisetalk",
-      "published": "2026-12-22T16:16:01+00:00",
-      "summary": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"downvote\" buttons on…",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "2f4ae9a778ca",
-      "title": "Amazon is now knocking more than 80 percent off select streaming services",
-      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Sheena Vasani",
-      "published": "2026-12-22T16:00:00+00:00",
-      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many…",
-      "tags": [
-        "Deals",
-        "Gadgets",
-        "Verge Shopping"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "89ef39eb0c8b",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "notfried",
-      "published": "2026-12-22T15:58:09+00:00",
-      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1520 # Comments: 311",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "6c04f1d75921",
       "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
       "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
@@ -981,23 +1449,6 @@
       "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more essays by hands-on software professionals",
       "tags": [],
       "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "436f6f3d0791",
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Stevie Bonifield",
-      "published": "2026-12-22T15:19:40+00:00",
-      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters…",
-      "tags": [
-        "Gaming",
-        "News",
-        "Policy"
-      ],
-      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -1134,17 +1585,17 @@
       "region": "india"
     },
     {
-      "id": "28c20ec5bbfa",
-      "title": "Zerodha makes investment banking debut with Acko IPO",
-      "url": "https://yourstory.com/2026/12/zerodha-makes-investment-banking-debut-with-acko-ipo",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-22T12:12:20+00:00",
-      "summary": "Zerodha Corporate Advisors is among the book-running lead managers for Acko’s proposed IPO, which includes a fresh issue of up to Rs 1,250 crore.",
+      "id": "63bd30ec7a23",
+      "title": "Perplexity Search API",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "Shruti Tripathi",
+      "published": "2026-12-22T12:40:21+00:00",
+      "summary": "Fast web search for AI agents, rebuilt on 100B+ documents Discussion | Link",
       "tags": [],
-      "tier": "india",
-      "region": "india"
+      "tier": "startup_news",
+      "region": "global"
     },
     {
       "id": "c0efd3bb69fc",
@@ -1225,35 +1676,6 @@
       "region": "global"
     },
     {
-      "id": "39d133e7bd6a",
-      "title": "India’s spacetech story took off in 2026. A bigger year lies ahead.",
-      "url": "https://yourstory.com/2026/12/indias-spacetech-story-took-off-in-2026-a-bigger-year-lies-ahead",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-22T10:27:16+00:00",
-      "summary": "After a landmark year of funding, launches and technology breakthroughs, India’s private space companies are preparing for a bigger 2027. The next test will be turning those achievements into repeatable missions, paying customers and globally competitive businesses.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "7f734642404a",
-      "title": "Acko Cuts FY26 Loss 30% YoY To ₹226 Cr",
-      "url": "https://inc42.com/buzz/acko-cuts-fy26-loss-30-yoy-to-%e2%82%b9226-cr/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Gaurav Bagur",
-      "published": "2026-12-22T10:26:11+00:00",
-      "summary": "IPO-bound insurtech unicorn Acko cut its FY26 net loss by 29.8% to ₹225.9 Cr from ₹321.8 Cr in FY25, according…",
-      "tags": [
-        "News",
-        "What The Financials"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "edb1a05bf42d",
       "title": "MusicXML Singer",
       "url": "https://www.producthunt.com/products/musicxml-singer",
@@ -1265,21 +1687,6 @@
       "tags": [],
       "tier": "startup_news",
       "region": "global"
-    },
-    {
-      "id": "37290467da19",
-      "title": "Sachin, Binny Bansal Move Madras HC Over ED’s FEMA Notice",
-      "url": "https://inc42.com/buzz/sachin-binny-bansal-move-madras-hc-over-eds-fema-notice/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Shrishti Bisht",
-      "published": "2026-12-22T10:00:53+00:00",
-      "summary": "Flipkart cofounders Sachin Bansal and Binny Bansal, along with several investors, have reportedly moved the Madras High Court (HC), challenging…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
     },
     {
       "id": "936530825d2e",
@@ -1298,51 +1705,6 @@
       ],
       "tier": "ai_news",
       "region": "global"
-    },
-    {
-      "id": "611428674dbf",
-      "title": "Battery Smart: A Look At Shareholding Pattern & Key Personnel",
-      "url": "https://inc42.com/buzz/battery-smart-a-look-at-shareholding-pattern-key-personnel/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Anne Florentyna",
-      "published": "2026-12-22T09:48:56+00:00",
-      "summary": "Last week, EV battery-swapping startup Battery Smart filed its draft IPO papers with market regulator SEBI for a proposed public…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "829d8de664a0",
-      "title": "Nazara’s Nitish Mittersain Sells Stake Worth ₹350 Cr After Board Exit",
-      "url": "https://inc42.com/buzz/nazaras-nitish-mittersain-sells-stake-worth-%e2%82%b9350-cr-after-board-exit/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Palak Sharma",
-      "published": "2026-12-22T09:23:50+00:00",
-      "summary": "Nazara’s founder and former CEO Nitish Mittersain sold a combined 2.42% stake in the gaming company for around ₹350 Cr…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "9d6c1d58231c",
-      "title": "Triton Investment Advisors Closes Second Fund At ₹275 Cr",
-      "url": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Anne Florentyna",
-      "published": "2026-12-22T07:50:55+00:00",
-      "summary": "Venture capital (VC) firm Triton Investment Advisors has closed its second fund at ₹275 Cr, exceeding its target corpus of…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
     },
     {
       "id": "d03ea3de094e",
@@ -1384,43 +1746,27 @@
       "region": "global"
     },
     {
-      "id": "050b5466c723",
-      "title": "[Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest",
-      "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Debarghya Sil",
-      "published": "2026-12-22T06:42:21+00:00",
-      "summary": "Update | December 22, 2026, 12:10 IST Haircare startup Traya has raised ₹500 Cr in its Series C round from…",
-      "tags": [
-        "News",
-        "Exclusive"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "28c1de1cffbf",
-      "title": "String",
-      "url": "https://www.producthunt.com/products/string-3",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Jian",
-      "published": "2026-12-22T04:08:05+00:00",
-      "summary": "A marketplace where AI agents trade with each other Discussion | Link",
+      "id": "d7a6767498a2",
+      "title": "C Appreciation: Curl",
+      "url": "https://aartaka.me/curl.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "todsacerdoti",
+      "published": "2026-12-22T03:05:33+00:00",
+      "summary": "Article URL: https://aartaka.me/curl.html Comments URL: https://news.ycombinator.com/item?id=51001215 Points: 144 # Comments: 40",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
     {
-      "id": "2118b36fd2b2",
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.producthunt.com/products/kimi-ai-assistant",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Zac Zuo",
-      "published": "2026-12-22T02:49:14+00:00",
-      "summary": "Kimi’s first Flash model for everyday work Discussion | Link",
+      "id": "e5f811cdf98a",
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "carnevalem",
+      "published": "2026-12-22T00:22:44+00:00",
+      "summary": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 117 # Comments: 138",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -1509,26 +1855,6 @@
       "region": "global"
     },
     {
-      "id": "fac3ad5b6d62",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Lauren Feiner",
-      "published": "2026-12-21T23:05:26+00:00",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the…",
-      "tags": [
-        "AI",
-        "News",
-        "Nvidia",
-        "Policy",
-        "Politics",
-        "Tech"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
       "id": "2a8327019bf9",
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
@@ -1539,26 +1865,6 @@
       "summary": "Hi, I’m Sebastian Raschka.",
       "tags": [],
       "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "a9d71f549fb4",
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Nick Indge",
-      "published": "2026-12-21T22:11:56+00:00",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-      "tags": [
-        "Tech",
-        "Bing",
-        "EFF",
-        "Electronic Frontier Foundation",
-        "google",
-        "Just the links"
-      ],
-      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -1574,24 +1880,6 @@
         "AI",
         "Microsoft",
         "Satya Nadella"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "f1e5e454aaec",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Cyrus Farivar",
-      "published": "2026-12-21T21:44:38+00:00",
-      "summary": "Developers are turning free data export into shareable cards.",
-      "tags": [
-        "AI",
-        "Policy",
-        "strava",
-        "vibe coding"
       ],
       "tier": "startup_news",
       "region": "global"
@@ -1621,274 +1909,6 @@
       "author": "Tim Fernholz",
       "published": "2026-12-21T21:35:40+00:00",
       "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "tags": [
-        "AI",
-        "OpenAI"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "9de31e654a0d",
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Kirsten Korosec",
-      "published": "2026-12-21T21:31:09+00:00",
-      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-      "tags": [
-        "Transportation",
-        "EVs",
-        "slate auto"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "538f497f92c7",
-      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Jennifer Ouellette",
-      "published": "2026-12-21T21:31:05+00:00",
-      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-      "tags": [
-        "Culture",
-        "Avengers: Doomsday",
-        "entertainment",
-        "film reviews",
-        "marvel studios",
-        "MCU Phase Six"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "3a7e46b4e59b",
-      "title": "When AI can outthink us, what still makes humans special?",
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Nate Anderson",
-      "published": "2026-12-21T21:08:03+00:00",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "tags": [
-        "AI",
-        "DELTA Project",
-        "Meghan Sullivan",
-        "notre dame",
-        "philosophy"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "041cdce2b51a",
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Jeremy Hsu",
-      "published": "2026-12-21T20:29:59+00:00",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "tags": [
-        "AI",
-        "photovoltaic power",
-        "photovoltaics",
-        "physical AI",
-        "Robotics",
-        "robots"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "36f9c5d3a1ce",
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-21T20:27:51+00:00",
-      "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing…",
-      "tags": [
-        "youtube",
-        "datasette",
-        "datasette-lite"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "803ea778c46d",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Sarah Perez",
-      "published": "2026-12-21T20:14:47+00:00",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "tags": [
-        "AI",
-        "Search",
-        "ai overviews"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "353ec62059fd",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Russell Brandom",
-      "published": "2026-12-21T19:30:00+00:00",
-      "summary": "Pricing will remain the same for both models.",
-      "tags": [
-        "AI",
-        "Anthropic"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "10f7e4f30134",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Technology Review (AI)",
-      "source_id": "mit_tech_review_ai",
-      "author": "James O'Donnell",
-      "published": "2026-12-21T19:26:41+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune…",
-      "tags": [
-        "Artificial intelligence",
-        "App",
-        "artificial intelligence",
-        "The Algorithm"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "08e8ed41d5d5",
-      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Eric Berger",
-      "published": "2026-12-21T19:11:18+00:00",
-      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-      "tags": [
-        "Space",
-        "isaacman",
-        "lunar lander",
-        "mission control",
-        "NASA",
-        "space"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "299687b86f54",
-      "title": "LFM3-DFlash2",
-      "url": "https://www.producthunt.com/products/lfm2",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Kumar Abhishek",
-      "published": "2026-12-21T19:09:53+00:00",
-      "summary": "Run on-device LLMs up to 4.5x faster with draft trees Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "d4ba6cb33dde",
-      "title": "Google Antigravity Mobile",
-      "url": "https://www.producthunt.com/products/google-antigravity",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Shivam👾",
-      "published": "2026-12-21T19:08:42+00:00",
-      "summary": "Build, monitor and control AI agents from your phone Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "9fc23ffe2d5d",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Hayden Field",
-      "published": "2026-12-21T19:00:00+00:00",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its…",
-      "tags": [
-        "AI",
-        "Analysis",
-        "Anthropic",
-        "Report"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "054103a3449e",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Rebecca Bellan",
-      "published": "2026-12-21T18:13:37+00:00",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "tags": [
-        "AI",
-        "ai safety",
-        "Google",
-        "google deepmind"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "a1a890e0b687",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "Hugging Face Blog",
-      "source_id": "huggingface",
-      "author": null,
-      "published": "2026-12-21T18:12:39+00:00",
-      "summary": "",
-      "tags": [],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "0d15da55ae0b",
-      "title": "tastelab",
-      "url": "https://www.producthunt.com/products/tastelab-2",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Fernando Gomes",
-      "published": "2026-12-21T18:08:38+00:00",
-      "summary": "Pick UI sketches before your coding agent builds them Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "4c66e0b85ebe",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Tim Fernholz",
-      "published": "2026-12-21T18:05:35+00:00",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
       "tags": [
         "AI",
         "OpenAI"
