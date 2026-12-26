@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:18:42.873997+00:00",
+  "generated_at": "2026-12-26T21:18:11.965035+00:00",
   "sources_ok": 20,
   "sources_failed": [
     {
@@ -19,8 +19,238 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 109,
+  "item_count": 90,
   "items": [
+    {
+      "id": "0b45e3586a88",
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anthony Ha",
+      "published": "2026-12-26T20:56:38+00:00",
+      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "tags": [
+        "Media & Entertainment",
+        "Social"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "fc0b80cb7d7c",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anthony Ha",
+      "published": "2026-12-26T18:25:12+00:00",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "tags": [
+        "AI",
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "01cafe60f4e5",
+      "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+      "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Anjali Jain",
+      "published": "2026-12-26T17:48:00+00:00",
+      "summary": "With AI in the loop, the market opportunity to build solutions for enterprises is expected to significantly outweigh the opportunity…",
+      "tags": [
+        "In-Depth"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "cba9a4f4f7ff",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "shakermaker83",
+      "published": "2026-12-26T17:23:59+00:00",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 117 #…",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "8fa88aba7f82",
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "pacarvalho",
+      "published": "2026-12-26T16:42:17+00:00",
+      "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”,…",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "a9af9ae6594c",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ksec",
+      "published": "2026-12-26T16:19:19+00:00",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 541 # Comments: 220",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "771e6c0b0161",
+      "title": "Global Blackboard service outage due to security incident",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "dwm",
+      "published": "2026-12-26T16:09:16+00:00",
+      "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 102 # Comments: 38",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "55f67c03b1d6",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Julie Bort",
+      "published": "2026-12-26T16:00:00+00:00",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "tags": [
+        "Startups",
+        "Startup Battlefield 200"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "63b6c2c61896",
+      "title": "Startup Profitability: Who Turned The Corner In 2026?",
+      "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Meha Agarwal",
+      "published": "2026-12-26T15:42:44+00:00",
+      "summary": "For years, Paytm and Meesho were among the best-known faces of India’s cash-burning startup economy. Both poured billions of investor…",
+      "tags": [
+        "In-Depth",
+        "2026 In Review"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "55b0486606ad",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "Betelbuddy",
+      "published": "2026-12-26T15:33:02+00:00",
+      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 406 # Comments: 190",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "2dd5cb59a388",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "Bluestein",
+      "published": "2026-12-26T15:29:30+00:00",
+      "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 192 # Comments: 118",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "5fb781c5e6ac",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Julie Bort",
+      "published": "2026-12-26T15:00:00+00:00",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "tags": [
+        "Startups",
+        "Startup Battlefield 200"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "c0e7367c6d10",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "JohnHammersley",
+      "published": "2026-12-26T14:51:39+00:00",
+      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 159 # Comments: 192",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "21b7aca2df56",
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ilumanty",
+      "published": "2026-12-26T14:04:54+00:00",
+      "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 143 #…",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "b9becafbf723",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "kunnbb",
+      "published": "2026-12-26T13:08:10+00:00",
+      "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 281 # Comments: 139",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "66cb00c10118",
+      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+      "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Akshit Pushkarna",
+      "published": "2026-12-26T12:11:59+00:00",
+      "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
+      "tags": [
+        "In-Depth",
+        "Listicle"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
     {
       "id": "940c8448ce21",
       "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
@@ -42,6 +272,21 @@
       "region": "global"
     },
     {
+      "id": "e65a4c277687",
+      "title": "D2CX Converge Lucknow: Founders Unpack Customer Obsession, Channel Bets And The Road To ₹100 Cr",
+      "url": "https://inc42.com/startups/d2cx-converge-lucknow-founders-unpack-customer-obsession-channel-bets-and-the-road-to-%e2%82%b9100-cr/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Inc42 BrandLabs",
+      "published": "2026-12-26T11:30:56+00:00",
+      "summary": "When Inc42’s D2CX Converge arrived in Lucknow on December 9, in partnership with Shadowfax, the conversations reflected a city where…",
+      "tags": [
+        "Startup Stories"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
       "id": "161f3c47fa7b",
       "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
       "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
@@ -59,6 +304,19 @@
         "Artificial Intelligence"
       ],
       "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "3b758437e174",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "tuct",
+      "published": "2026-12-26T10:26:18+00:00",
+      "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 205 # Comments: 62",
+      "tags": [],
+      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -118,6 +376,32 @@
       "tags": [],
       "tier": "india",
       "region": "india"
+    },
+    {
+      "id": "d7a12fe7d65c",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "surprisetalk",
+      "published": "2026-12-26T06:21:09+00:00",
+      "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 150 # Comments: 171",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "af8d9a3bc99e",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "geox",
+      "published": "2026-12-26T06:07:48+00:00",
+      "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 108 # Comments: 16",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
     },
     {
       "id": "dd8a7e0f9141",
@@ -182,6 +466,19 @@
       "region": "india"
     },
     {
+      "id": "fb15889a611c",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "geox",
+      "published": "2026-12-26T00:31:37+00:00",
+      "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 169 # Comments: 27",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "9511fc155b2f",
       "title": "A look back at the European unicorns of 2026",
       "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
@@ -220,66 +517,14 @@
       "region": "global"
     },
     {
-      "id": "c95cdd6caf15",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "id": "e44bb5a5b96e",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "crab2",
-      "published": "2026-12-25T23:17:07+00:00",
-      "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 216 # Comments: 133",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "1f76b7fe38f6",
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "sohkamyung",
-      "published": "2026-12-25T22:34:07+00:00",
-      "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 112 # Comments: 35",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "1387d9fdd946",
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "czottmann",
-      "published": "2026-12-25T21:29:57+00:00",
-      "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 514 # Comments: 454",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "e06f5204c3ed",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "aiNohY6g",
-      "published": "2026-12-25T20:26:59+00:00",
-      "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 191 # Comments: 114",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "f620fcba7fd7",
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "azhenley",
-      "published": "2026-12-25T20:05:39+00:00",
-      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 161 # Comments: 95",
+      "author": "theanonymousone",
+      "published": "2026-12-25T20:55:43+00:00",
+      "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 121 # Comments: 55",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -293,84 +538,6 @@
       "author": "Shivam👾",
       "published": "2026-12-25T19:48:52+00:00",
       "summary": "Give AI coding agents the power of Google Stitch Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "fd7b70cb2cba",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "tosh",
-      "published": "2026-12-25T18:32:19+00:00",
-      "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 189 # Comments: 23",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "9d43953e1118",
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "azhenley",
-      "published": "2026-12-25T18:26:27+00:00",
-      "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 212 # Comments: 99",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "32346b4cda59",
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "theanonymousone",
-      "published": "2026-12-25T18:01:56+00:00",
-      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1211 # Comments: 422",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "679d2d2898ab",
-      "title": "World's largest telescope dome perform its first half-turn",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "Tomte",
-      "published": "2026-12-25T17:57:49+00:00",
-      "summary": "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 134 # Comments: 62",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "710bca1c3b2d",
-      "title": "Leonard Bernstein – What is a Melody? [video]",
-      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "thunderbong",
-      "published": "2026-12-25T17:44:51+00:00",
-      "summary": "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 134 # Comments: 16",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "bb1b0b527350",
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "ntnsndr",
-      "published": "2026-12-25T15:49:54+00:00",
-      "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 384 # Comments: 130",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -391,19 +558,6 @@
       "region": "global"
     },
     {
-      "id": "4f2ac1f04158",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "dmitriisn",
-      "published": "2026-12-25T15:34:21+00:00",
-      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt…",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "b430cf6fb8d0",
       "title": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
       "url": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/",
@@ -417,32 +571,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "e91572269f90",
-      "title": "Post-Millennium Problem 1",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "lokicik",
-      "published": "2026-12-25T14:11:51+00:00",
-      "summary": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/ Comments URL: https://news.ycombinator.com/item?id=51049767 Points: 155 # Comments: 64",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "576d73184ea2",
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "tosh",
-      "published": "2026-12-25T13:35:44+00:00",
-      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 678 # Comments: 209",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "42593736e0da",
@@ -571,16 +699,18 @@
       "region": "india"
     },
     {
-      "id": "cdae5f3da266",
-      "title": "C-Portify: USB-B to USB-C conversion kit",
-      "url": "https://github.com/1c3d1v3r/C-Portify",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "CTOSian",
-      "published": "2026-12-25T09:12:35+00:00",
-      "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 229 # Comments: 72",
-      "tags": [],
-      "tier": "startup_news",
+      "id": "e1d75e375dd7",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-12-25T08:57:27+00:00",
+      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+      "tags": [
+        "datasette"
+      ],
+      "tier": "authors",
       "region": "global"
     },
     {
@@ -636,19 +766,6 @@
       "tags": [],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "580329bef06d",
-      "title": "A proposal for a new KDE design system",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "luyu_wu",
-      "published": "2026-12-25T04:38:21+00:00",
-      "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 250 # Comments: 123",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "4c376c3c80e5",
@@ -972,36 +1089,6 @@
       "region": "india"
     },
     {
-      "id": "7efd86ac329b",
-      "title": "A Look At IPO-Bound Acko’s Board Room & Captable",
-      "url": "https://inc42.com/buzz/a-look-at-ipo-bound-ackos-board-room-captable/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Shweta Shukla",
-      "published": "2026-12-24T13:49:25+00:00",
-      "summary": "Acko became the latest unicorn to join the long list of Indian startups making a beeline to the bourses. As…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "3ab638b0f009",
-      "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
-      "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Anne Florentyna",
-      "published": "2026-12-24T13:46:56+00:00",
-      "summary": "Adding to the ongoing trend of cyberattacks swarming India’s banking ecosystem, now CSB Bank has disclosed unauthorised transactions in certain…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "e7ebe7d26d66",
       "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
@@ -1031,22 +1118,6 @@
       "published": "2026-12-24T13:26:42+00:00",
       "summary": "Tamil Nadu has sanctioned funding to 13 spacetech startups, backing indigenous technologies across launch systems, satellites, propulsion and geospatial intelligence.",
       "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "ddd4a954253a",
-      "title": "[Update] Ride-Hailing Startup Shoffr Shuts Shop",
-      "url": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Gaurav Bagur",
-      "published": "2026-12-24T13:21:54+00:00",
-      "summary": "Update | December 24, 18:51 IST Ride-hailing startup Shoffr has ceased operations, its cofounder and CEO Vikas Bardia said in…",
-      "tags": [
-        "News",
-        "Spot News"
-      ],
       "tier": "india",
       "region": "india"
     },
@@ -1153,8 +1224,8 @@
       "id": "1d5c685be1a2",
       "title": "The night sky is not your server farm",
       "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source": "The Verge",
-      "source_id": "the_verge",
+      "source": "The Verge — AI",
+      "source_id": "verge_ai",
       "author": "Georgina Torbet",
       "published": "2026-12-24T12:00:00+00:00",
       "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what…",
@@ -1165,7 +1236,7 @@
         "Space",
         "SpaceX"
       ],
-      "tier": "startup_news",
+      "tier": "ai_news",
       "region": "global"
     },
     {
@@ -1335,391 +1406,6 @@
         "sam altman"
       ],
       "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "56374d490475",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Eric Berger",
-      "published": "2026-12-23T21:00:50+00:00",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "tags": [
-        "Space",
-        "congress",
-        "space",
-        "spacex",
-        "starlink",
-        "starshield"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "debce992689f",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "jorispeeters",
-      "published": "2026-12-23T19:17:45+00:00",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1951 # Comments: 702",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "3af9e4ff63cd",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Stephen Clark",
-      "published": "2026-12-23T19:00:10+00:00",
-      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-      "tags": [
-        "Science",
-        "Space",
-        "bepicolombo",
-        "european space agency",
-        "Mercury",
-        "planetary science"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "7961b417b7e5",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Tim Fernholz",
-      "published": "2026-12-23T18:51:10+00:00",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "tags": [
-        "AI",
-        "Anthropic"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "15e02a7a9121",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Nate Anderson",
-      "published": "2026-12-23T18:30:32+00:00",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "tags": [
-        "AI",
-        "Policy",
-        "law",
-        "uk"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "15276cfb9bea",
-      "title": "n8n Werk",
-      "url": "https://www.producthunt.com/products/n8n-io",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Nico Lumma",
-      "published": "2026-12-23T18:21:45+00:00",
-      "summary": "Run coding agents and bots in one open-source workspace Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "4e3d10048300",
-      "title": "Railway Express",
-      "url": "https://www.producthunt.com/products/railway-2",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Nico Lumma",
-      "published": "2026-12-23T18:20:09+00:00",
-      "summary": "Give every coding agent its own copy of your cloud stack Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "c5422d67a938",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Zack Whittaker",
-      "published": "2026-12-23T18:12:10+00:00",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "tags": [
-        "AI",
-        "Security",
-        "cybersecurity",
-        "In Brief",
-        "palo alto networks"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "4ba27ae3086c",
-      "title": "21st",
-      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Serafim",
-      "published": "2026-12-23T17:39:21+00:00",
-      "summary": "Teach your coding agent your design taste Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "c5d3ce685068",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Ashley Belanger",
-      "published": "2026-12-23T17:22:03+00:00",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "tags": [
-        "AI",
-        "Policy",
-        "AI chips",
-        "Donald Trump",
-        "export curbs",
-        "rare earths"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "4ccb4f90f952",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Scharon Harding",
-      "published": "2026-12-23T17:20:38+00:00",
-      "summary": "Users can opt out of recommendations.",
-      "tags": [
-        "Tech",
-        "acquisitions",
-        "ads",
-        "Fox",
-        "roku",
-        "streaming"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "5bd99d32468b",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "samwho",
-      "published": "2026-12-23T17:13:48+00:00",
-      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1461 # Comments: 168",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "a723f5ee3769",
-      "title": "See the data behind our investigation of deaths at the border",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "source": "MIT Technology Review (AI)",
-      "source_id": "mit_tech_review_ai",
-      "author": "James O'Donnell",
-      "published": "2026-12-23T17:00:00+00:00",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We…",
-      "tags": [
-        "Artificial intelligence",
-        "App",
-        "border towers"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "b175221c2e05",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Technology Review (AI)",
-      "source_id": "mit_tech_review_ai",
-      "author": "Lillian Perlmutter, James O'Donnell",
-      "published": "2026-12-23T17:00:00+00:00",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022,…",
-      "tags": [
-        "Artificial intelligence",
-        "App",
-        "border towers",
-        "Features and Investigations"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "ecfa65be2efa",
-      "title": "Loglane",
-      "url": "https://www.producthunt.com/products/polylane",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "fmerian",
-      "published": "2026-12-23T16:50:35+00:00",
-      "summary": "Free Open Source observability for you and your agents Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "a7524814d28b",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Sarah Perez",
-      "published": "2026-12-23T16:43:29+00:00",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "tags": [
-        "AI",
-        "Security",
-        "cloudflare",
-        "cyberattacks"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "b9c54f3e4514",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Emma Roth",
-      "published": "2026-12-23T16:07:21+00:00",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal…",
-      "tags": [
-        "AI",
-        "Anthropic",
-        "News"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "00c6b5b8fed3",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "John Timmer",
-      "published": "2026-12-23T16:01:07+00:00",
-      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "tags": [
-        "AI",
-        "Alondra Nelson",
-        "policy",
-        "regulation"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "e12fef7a3ab5",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Robert Faturechi, Brandon Roberts, Ben Foldy, Lucas Waldron",
-      "published": "2026-12-23T15:30:14+00:00",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "tags": [
-        "Policy",
-        "crypto currency",
-        "Trump",
-        "world liberty financial"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "634cdff1e077",
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Robert Hart",
-      "published": "2026-12-23T15:13:22+00:00",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping…",
-      "tags": [
-        "AI",
-        "Anthropic",
-        "Report",
-        "Science"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "7c184602a29b",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Jess Weatherbed",
-      "published": "2026-12-23T14:03:21+00:00",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been…",
-      "tags": [
-        "AI",
-        "Gadgets",
-        "News"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "f825cde9755c",
-      "title": "The Pragmatic Engineer in 2026",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
-      "source": "The Pragmatic Engineer — Gergely Orosz",
-      "source_id": "pragmatic_engineer",
-      "author": "Gergely Orosz",
-      "published": "2026-12-23T13:02:41+00:00",
-      "summary": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
-      "tags": [],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "fe85257f61fe",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Victoria Song",
-      "published": "2026-12-23T12:30:00+00:00",
-      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the…",
-      "tags": [
-        "AI",
-        "Gadgets",
-        "Meta",
-        "Privacy",
-        "Report",
-        "Tech"
-      ],
-      "tier": "ai_news",
       "region": "global"
     }
   ]
