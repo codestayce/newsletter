@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:23:46.615945+00:00",
+  "generated_at": "2026-12-26T04:17:18.137423+00:00",
   "sources_ok": 20,
   "sources_failed": [
     {
@@ -19,17 +19,159 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 107,
+  "item_count": 106,
   "items": [
     {
-      "id": "df397f7f5b0a",
-      "title": "Jev 1.16",
-      "url": "https://typesafe.ai/blog/jev-1-16",
+      "id": "362ee8c2f955",
+      "title": "What happens behind closed doors in venture capital? Four founders and four VCs reflect on 2026",
+      "url": "https://yourstory.com/2026/12/what-happens-behind-closed-doors-venture-capital-four-founders-four-vcs-reflect-2026",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-26T03:05:00+00:00",
+      "summary": "In this 2026 Roundtable of Startups & VCs, Co-founders from Mygate, Tracxn, Hitwicket and Basil questioned all four Prime partners, Sanjay Swamy, Amit Somani, Shripati Acharya and Brij Bhushan about all things investments and company building.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "f7dc465c5f28",
+      "title": "Immersion and scale: NMACC exhibition provokes visitors to re-think artistic experiences",
+      "url": "https://yourstory.com/2026/12/immersion-scale-nmacc-exhibition-art-photography",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-26T02:40:00+00:00",
+      "summary": "In this photo essay from the Nita Mukesh Ambani Cultural Centre in Mumbai, we showcase artistic highlights from the ongoing exhibition.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "9511fc155b2f",
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Anna Heim",
+      "published": "2026-12-25T23:45:00+00:00",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "tags": [
+        "Fundraising",
+        "Startups",
+        "evergreens",
+        "unicorns"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "c29ce0efef08",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Rebecca Bellan",
+      "published": "2026-12-25T23:25:29+00:00",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "tags": [
+        "AI",
+        "Government & Policy",
+        "ai safety",
+        "Anthropic",
+        "google deepmind",
+        "OpenAI"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "c95cdd6caf15",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "solatic",
-      "published": "2026-12-25T19:15:02+00:00",
-      "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 102 # Comments: 59",
+      "author": "crab2",
+      "published": "2026-12-25T23:17:07+00:00",
+      "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 124 # Comments: 68",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "e06f5204c3ed",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "aiNohY6g",
+      "published": "2026-12-25T20:26:59+00:00",
+      "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 139 # Comments: 71",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "f620fcba7fd7",
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "azhenley",
+      "published": "2026-12-25T20:05:39+00:00",
+      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 117 # Comments: 65",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ed76c0b96ecd",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "enraged_camel",
+      "published": "2026-12-25T19:58:31+00:00",
+      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 260 # Comments: 146",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "2b362ec4f711",
+      "title": "Hy4.1 Flash",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "tosh",
+      "published": "2026-12-25T19:50:33+00:00",
+      "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 130 # Comments: 36",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "fd7b70cb2cba",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "tosh",
+      "published": "2026-12-25T18:32:19+00:00",
+      "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 136 # Comments: 12",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "9d43953e1118",
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "azhenley",
+      "published": "2026-12-25T18:26:27+00:00",
+      "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 149 # Comments: 78",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -42,20 +184,7 @@
       "source_id": "hacker_news",
       "author": "theanonymousone",
       "published": "2026-12-25T18:01:56+00:00",
-      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 438 # Comments: 148",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "577c38c99564",
-      "title": "Ask HN: Christmas HN Edition?",
-      "url": "https://news.ycombinator.com/item?id=51050983",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "hmokiguess",
-      "published": "2026-12-25T16:21:43+00:00",
-      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 121 # Comments: 49",
+      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 833 # Comments: 280",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -68,7 +197,7 @@
       "source_id": "hacker_news",
       "author": "ntnsndr",
       "published": "2026-12-25T15:49:54+00:00",
-      "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 227 # Comments: 90",
+      "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 312 # Comments: 111",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -109,7 +238,7 @@
       "source_id": "hacker_news",
       "author": "aendruk",
       "published": "2026-12-25T14:59:10+00:00",
-      "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 458 # Comments: 360",
+      "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 539 # Comments: 428",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -130,27 +259,14 @@
       "region": "india"
     },
     {
-      "id": "abd38badb614",
-      "title": "Coinbase Hack – $80M+ Stolen",
-      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "id": "e91572269f90",
+      "title": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "frostbyte64",
-      "published": "2026-12-25T14:24:43+00:00",
-      "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 258 # Comments: 77",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "62eea42033cc",
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "vegetable",
-      "published": "2026-12-25T14:05:26+00:00",
-      "summary": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 101 # Comments: 36",
+      "author": "lokicik",
+      "published": "2026-12-25T14:11:51+00:00",
+      "summary": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/ Comments URL: https://news.ycombinator.com/item?id=51049767 Points: 119 # Comments: 50",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -163,7 +279,7 @@
       "source_id": "hacker_news",
       "author": "tosh",
       "published": "2026-12-25T13:35:44+00:00",
-      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 532 # Comments: 178",
+      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 598 # Comments: 196",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -282,6 +398,19 @@
       "region": "india"
     },
     {
+      "id": "cdae5f3da266",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "CTOSian",
+      "published": "2026-12-25T09:12:35+00:00",
+      "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 161 # Comments: 32",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "7ee4ea6b0b61",
       "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
       "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
@@ -334,6 +463,19 @@
       "tags": [],
       "tier": "india",
       "region": "india"
+    },
+    {
+      "id": "580329bef06d",
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "luyu_wu",
+      "published": "2026-12-25T04:38:21+00:00",
+      "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 129 # Comments: 74",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
     },
     {
       "id": "2b1ce640f5c0",
@@ -980,32 +1122,6 @@
       "region": "global"
     },
     {
-      "id": "165439e4ac58",
-      "title": "AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India",
-      "url": "https://yourstory.com/2026/12/2026-review-major-trends-driving-the-gcc-boom-in-india",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-24T09:58:25+00:00",
-      "summary": "The rapid growth of GCCs in India reflects the rising confidence among global enterprises in the country’s ability to own and deliver business-critical functions, beyond the traditional advantages of cost efficiency and talent availability. Global capability centres (GCCs) have…",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "4b19f83d3e33",
-      "title": "Startup news and updates: daily roundup (December 24, 2026)",
-      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-24T08:12:55+00:00",
-      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Thursday, December 24, 2026.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "33e0cc39564c",
       "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
       "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
@@ -1573,150 +1689,6 @@
         "ai"
       ],
       "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "046e3d39e3a9",
-      "title": "Osaurus for iPhone and iPad",
-      "url": "https://www.producthunt.com/products/osaurus",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Chris Messina",
-      "published": "2026-12-23T03:26:03+00:00",
-      "summary": "Call your agents running locally and have them call you back Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "a305c97aeadc",
-      "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
-      "url": "https://tldr.tech/ai/2026-12-23",
-      "source": "TLDR AI",
-      "source_id": "tldr_ai",
-      "author": "TLDR",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "",
-      "tags": [
-        "Tech"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "47c8b3394061",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "author": null,
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "tags": [
-        "Research"
-      ],
-      "tier": "labs",
-      "region": "global"
-    },
-    {
-      "id": "11af01232ac1",
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "author": null,
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "tags": [
-        "Safety and Alignment"
-      ],
-      "tier": "labs",
-      "region": "global"
-    },
-    {
-      "id": "90ff70746455",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-22T23:58:27+00:00",
-      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then…",
-      "tags": [
-        "youtube",
-        "datasette",
-        "alex-garcia",
-        "opentelemetry"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "2b54b79156e8",
-      "title": "datasette-export-database 0.3a3",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-22T23:57:20+00:00",
-      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
-      "tags": [],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "8301f0fa3472",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-22T23:53:09+00:00",
-      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-      "tags": [
-        "llm",
-        "anthropic",
-        "claude"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "0528f9c21a41",
-      "title": "asgi-gzip 0.4",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-22T23:49:26+00:00",
-      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large…",
-      "tags": [
-        "starlette",
-        "gzip",
-        "asgi",
-        "pyodide"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "13f241aff3d8",
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Stephen Clark",
-      "published": "2026-12-22T22:30:19+00:00",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-      "tags": [
-        "Space",
-        "Elon Musk",
-        "NASA",
-        "reusable rocket",
-        "spacex",
-        "Starbase"
-      ],
-      "tier": "startup_news",
       "region": "global"
     }
   ]
