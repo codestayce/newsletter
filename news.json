@@ -1,11 +1,7 @@
 {
-  "generated_at": "2026-12-27T03:57:06.548421+00:00",
-  "sources_ok": 20,
+  "generated_at": "2026-12-27T12:33:03.278937+00:00",
+  "sources_ok": 21,
   "sources_failed": [
-    {
-      "source": "Import AI — Jack Clark",
-      "error": "HTTP 403"
-    },
     {
       "source": "Ben's Bites — Ben Tossell",
       "error": "HTTP 404"
@@ -19,8 +15,283 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 84,
+  "item_count": 88,
   "items": [
+    {
+      "id": "bf6d0556b0b0",
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Andrew J. Hawkins",
+      "published": "2026-12-27T12:00:00+00:00",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the…",
+      "tags": [
+        "Books",
+        "Electric Cars",
+        "Entertainment",
+        "Policy",
+        "Transportation"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "865e9b7a1706",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-12-27T11:54:04+00:00",
+      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices…",
+      "tags": [
+        "armin-ronacher",
+        "open-source",
+        "ai",
+        "generative-ai",
+        "llms",
+        "coding-agents"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "82afe1310ced",
+      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+      "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+      "source": "MarkTechPost",
+      "source_id": "marktechpost",
+      "author": "Michal Sutter",
+      "published": "2026-12-27T10:47:20+00:00",
+      "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers. The post Meet Superintelligence…",
+      "tags": [
+        "Agentic AI",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI"
+      ],
+      "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "b17efb562508",
+      "title": "(Weekly funding roundup Dec 19-26) VC inflow Indian startup dip on lower number of deals",
+      "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-27T10:23:16+00:00",
+      "summary": "Venture capital funding into Indian startups dipped this week due to lower number of transactions though investors showed strong interest in B2C startups.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "577c5aa62caf",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-12-27T10:05:56+00:00",
+      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a…",
+      "tags": [
+        "technical-debt",
+        "hacker-news",
+        "coding-agents"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "79d1cc686840",
+      "title": "India records 8% economic growth in 2026: PM Modi",
+      "url": "https://yourstory.com/2026/12/india-records-8-economic-growth-highest-agricultural-output-in-2026-pm-modi",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-27T09:58:48+00:00",
+      "summary": "The prime minister said the country's economy has moved forward at a rate of nearly 8% and the agricultural sector delivered an \"outstanding performance\".",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "07e7a65cc523",
+      "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+      "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Shraddha Goled",
+      "published": "2026-12-27T09:30:30+00:00",
+      "summary": "The problem with CCTV is not recording what happens. It’s finding what you are looking for. CCTV cameras in offices…",
+      "tags": [
+        "In-Depth",
+        "Follow Up"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "d7bbb5154d79",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "DeepLogin",
+      "published": "2026-12-27T09:16:39+00:00",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 145 # Comments: 97",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "a2291ba5d76d",
+      "title": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
+      "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-27T08:36:41+00:00",
+      "summary": "Expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "fb952fa776ce",
+      "title": "AI-driven cyberattacks cut across sectors in 2026",
+      "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-27T08:19:48+00:00",
+      "summary": "Cybersecurity incidents dealt with by CERT-In stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "b87a3d2adaf4",
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ksec",
+      "published": "2026-12-27T06:48:48+00:00",
+      "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 160 # Comments: 33",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "b8b2d778a34e",
+      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+      "source": "MarkTechPost",
+      "source_id": "marktechpost",
+      "author": "Asif Razzaq",
+      "published": "2026-12-27T06:28:19+00:00",
+      "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared…",
+      "tags": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Tool",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick"
+      ],
+      "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "5a105ccb1bb1",
+      "title": "BoM cyber fraud: Couple arrested in Pune; cash, bank cards seized",
+      "url": "https://yourstory.com/2026/12/bom-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-27T05:49:30+00:00",
+      "summary": "According to police, cyber fraudsters allegedly siphoned off Rs 92.54 crore from the Bank of Maharashtra by tampering with its 'maker-checker' system and the OTP facility to gain unauthorised access to corporate customers’ accounts.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "8ff0e2cc2de2",
+      "title": "Meet Orion: A New Superhuman Optimization Software",
+      "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+      "source": "MarkTechPost",
+      "source_id": "marktechpost",
+      "author": "Michal Sutter",
+      "published": "2026-12-27T05:43:54+00:00",
+      "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on…",
+      "tags": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Deep Learning"
+      ],
+      "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "160b869c00c4",
+      "title": "OSAI Defense",
+      "url": "https://osaidefense.org/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "simonpure",
+      "published": "2026-12-27T04:16:32+00:00",
+      "summary": "Article URL: https://osaidefense.org/ Comments URL: https://news.ycombinator.com/item?id=51070257 Points: 148 # Comments: 35",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "c15c34ef0fca",
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "droidjj",
+      "published": "2026-12-27T03:57:34+00:00",
+      "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 105 # Comments: 24",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "6e499354eb9d",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "gmays",
+      "published": "2026-12-27T03:47:52+00:00",
+      "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 113 # Comments: 146",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "53708810b2b8",
+      "title": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "kepano",
+      "published": "2026-12-26T21:54:54+00:00",
+      "summary": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 172 # Comments: 96",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
     {
       "id": "91b43cc492d4",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -47,7 +318,7 @@
       "source_id": "hacker_news",
       "author": "dguard",
       "published": "2026-12-26T21:18:28+00:00",
-      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 136 # Comments: 28",
+      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 178 # Comments: 42",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -76,7 +347,33 @@
       "source_id": "hacker_news",
       "author": "rdmuser",
       "published": "2026-12-26T20:44:20+00:00",
-      "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 142 # Comments: 41",
+      "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 201 # Comments: 60",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "e2180f204ad3",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ndr",
+      "published": "2026-12-26T20:01:22+00:00",
+      "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 372 # Comments: 30",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "92b0e7ee9318",
+      "title": "Learning Loop Lab",
+      "url": "https://www.producthunt.com/products/learning-loop-lab",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "Nguyen Anh Duc",
+      "published": "2026-12-26T18:28:51+00:00",
+      "summary": "AI with moving diagrams Discussion | Link",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -122,7 +419,7 @@
       "source_id": "hacker_news",
       "author": "acossta",
       "published": "2026-12-26T17:35:31+00:00",
-      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 158 # Comments: 75",
+      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 205 # Comments: 85",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -135,7 +432,7 @@
       "source_id": "hacker_news",
       "author": "ksec",
       "published": "2026-12-26T16:19:19+00:00",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 844 # Comments: 357",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1072 # Comments: 416",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -196,20 +493,7 @@
       "source_id": "hacker_news",
       "author": "JohnHammersley",
       "published": "2026-12-26T14:51:39+00:00",
-      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 305 # Comments: 338",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "b9becafbf723",
-      "title": "Simpler, Faster, Alternative to Nix",
-      "url": "https://namios.dev/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "kunnbb",
-      "published": "2026-12-26T13:08:10+00:00",
-      "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 339 # Comments: 173",
+      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 412 # Comments: 416",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -286,32 +570,6 @@
       "region": "global"
     },
     {
-      "id": "45ae5d725954",
-      "title": "London's facial recognition cameras blur the lines between security and privacy",
-      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "cisc",
-      "published": "2026-12-26T11:10:31+00:00",
-      "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 144 # Comments: 160",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "3b758437e174",
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "tuct",
-      "published": "2026-12-26T10:26:18+00:00",
-      "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 232 # Comments: 64",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "9a1b31261a70",
       "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
       "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/",
@@ -325,6 +583,32 @@
       ],
       "tier": "india",
       "region": "india"
+    },
+    {
+      "id": "d5c14f38b105",
+      "title": "T3 Code v0.1.18",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "Nico Lumma",
+      "published": "2026-12-26T08:41:55+00:00",
+      "summary": "Run all your coding agents from one open source app Discussion | Link",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "5041ae18fb24",
+      "title": "ElevenLabs Voice Design v4",
+      "url": "https://www.producthunt.com/products/elevenlabs-academy",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "Shivam👾",
+      "published": "2026-12-26T08:17:42+00:00",
+      "summary": "Create realistic AI voices from a simple text description Discussion | Link",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
     },
     {
       "id": "fa36a7fd729a",
@@ -377,7 +661,7 @@
       "source_id": "hacker_news",
       "author": "geox",
       "published": "2026-12-26T06:07:48+00:00",
-      "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 188 # Comments: 49",
+      "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 236 # Comments: 71",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -452,7 +736,7 @@
       "source_id": "hacker_news",
       "author": "geox",
       "published": "2026-12-26T00:31:37+00:00",
-      "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 273 # Comments: 65",
+      "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 329 # Comments: 77",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -503,7 +787,7 @@
       "source_id": "hacker_news",
       "author": "theanonymousone",
       "published": "2026-12-25T20:55:43+00:00",
-      "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 243 # Comments: 104",
+      "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 324 # Comments: 136",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -517,32 +801,6 @@
       "author": "Shivam👾",
       "published": "2026-12-25T19:48:52+00:00",
       "summary": "Give AI coding agents the power of Google Stitch Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "66f3f3417b83",
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "layer8",
-      "published": "2026-12-25T19:23:56+00:00",
-      "summary": "Article URL: https://cosyai.org/cooperative-self-hosting/ Comments URL: https://news.ycombinator.com/item?id=51052870 Points: 130 # Comments: 38",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "8ce81b11be1a",
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "url": "https://github.com/bazelbuild/bazel/issues/32824",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "ejboy",
-      "published": "2026-12-25T19:02:26+00:00",
-      "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 157 # Comments: 26",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -974,22 +1232,6 @@
       "region": "global"
     },
     {
-      "id": "2018f0593f9e",
-      "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
-      "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Gaurav Bagur",
-      "published": "2026-12-24T15:28:40+00:00",
-      "summary": "The Ministry of Electronics and Information Technology (MeitY) has flagged potential liability gaps around AI agents that can initiate payments,…",
-      "tags": [
-        "News",
-        "Spot News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "055c68fda532",
       "title": "How Envoura is building a recycling business beyond textiles",
       "url": "https://yourstory.com/2026/12/how-envoura-is-building-a-recycling-business-beyond-textiles",
@@ -1099,32 +1341,6 @@
       "region": "global"
     },
     {
-      "id": "37e06c017273",
-      "title": "Tamil Nadu backs 13 spacetech startups in first phase of fund",
-      "url": "https://yourstory.com/2026/12/tamil-nadu-backs-13-spacetech-startups-in-first-phase-of-fund",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-24T13:26:42+00:00",
-      "summary": "Tamil Nadu has sanctioned funding to 13 spacetech startups, backing indigenous technologies across launch systems, satellites, propulsion and geospatial intelligence.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "bf281c90403b",
-      "title": "Credit score and phone could shape car insurance price at Acko",
-      "url": "https://yourstory.com/2026/12/your-credit-score-and-phone-could-shape-your-car-insurance-price-at-acko",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-24T13:19:31+00:00",
-      "summary": "Acko's draft IPO papers show that it prices motor insurance using not only vehicle details but also credit history, app usage, traffic fines and even how price-sensitive a customer is.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "bf20d7d60999",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
@@ -1142,178 +1358,6 @@
         "Tech"
       ],
       "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "ca61937e8649",
-      "title": "Government urges balance between ecommerce boom and buyer protection",
-      "url": "https://yourstory.com/2026/12/govt-urges-balance-between-ecommerce-boom-buyer-protection",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-24T12:55:42+00:00",
-      "summary": "Food and Consumer Affairs Minister Pralhad Joshi said rising incomes had made consumer protection more pressing, citing a World Bank report that he said showed 500 million people had come out of poverty.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "7692195a3a97",
-      "title": "Government begins consultations on online safety for citizens: IT Minister",
-      "url": "https://yourstory.com/2026/12/government-begins-consultations-online-safety-citizens-it-minister",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-24T12:49:59+00:00",
-      "summary": "The minister listed five groups affected by online harms: children, women, senior citizens, the young generation, and startups and entrepreneurs.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "72b1df6fc9d1",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Dominic Preston",
-      "published": "2026-12-24T12:34:55+00:00",
-      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the…",
-      "tags": [
-        "Gadgets",
-        "Law",
-        "Meta",
-        "News",
-        "Policy",
-        "Tech"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "bda34e61d88e",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Stephen Clark",
-      "published": "2026-12-24T12:00:10+00:00",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "tags": [
-        "Features",
-        "Space",
-        "2026",
-        "Commercial space",
-        "launch",
-        "moon"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "1d5c685be1a2",
-      "title": "The night sky is not your server farm",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Georgina Torbet",
-      "published": "2026-12-24T12:00:00+00:00",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what…",
-      "tags": [
-        "AI",
-        "Report",
-        "Science",
-        "Space",
-        "SpaceX"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "6cf65b4ea4cd",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Dominic Preston",
-      "published": "2026-12-24T10:50:37+00:00",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even…",
-      "tags": [
-        "AI",
-        "News",
-        "OpenAI"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "eddc298fb3bf",
-      "title": "Sound Generation in ChatGPT and Codex",
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Shivam👾",
-      "published": "2026-12-24T10:32:34+00:00",
-      "summary": "Generate realistic sound for games, videos and animations Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "1b4114ac26e3",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Technology Review (AI)",
-      "source_id": "mit_tech_review_ai",
-      "author": "Lee Vinsel",
-      "published": "2026-12-24T10:00:00+00:00",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a…",
-      "tags": [
-        "Artificial intelligence",
-        "App",
-        "artificial intelligence"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "33e0cc39564c",
-      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
-      "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-      "source": "MarkTechPost",
-      "source_id": "marktechpost",
-      "author": "Asif Razzaq",
-      "published": "2026-12-24T06:45:15+00:00",
-      "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50…",
-      "tags": [
-        "Agentic AI",
-        "AI Agents",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications",
-        "Artificial Intelligence"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "d0a3204a699b",
-      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
-      "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
-      "source": "MarkTechPost",
-      "source_id": "marktechpost",
-      "author": "Asif Razzaq",
-      "published": "2026-12-24T06:13:54+00:00",
-      "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7%…",
-      "tags": [
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications",
-        "Artificial Intelligence",
-        "Editors Pick"
-      ],
-      "tier": "ai_news",
       "region": "global"
     }
   ]
