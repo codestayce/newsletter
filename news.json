@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:24:39.180224+00:00",
+  "generated_at": "2026-12-28T15:25:10.397330+00:00",
   "sources_ok": 20,
   "sources_failed": [
     {
@@ -19,8 +19,486 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 76,
+  "item_count": 91,
   "items": [
+    {
+      "id": "f6634ed47098",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Emma Roth",
+      "published": "2026-12-28T15:13:10+00:00",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do…",
+      "tags": [
+        "AI",
+        "News",
+        "Policy",
+        "Politics"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "a3c99c54e5d5",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "John Timmer",
+      "published": "2026-12-28T15:13:05+00:00",
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "tags": [
+        "Science",
+        "cybersecurity",
+        "hacking",
+        "infosec",
+        "Nature",
+        "Scientific publishing"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "66a5ce85d38f",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Julie Bort",
+      "published": "2026-12-28T15:00:00+00:00",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "tags": [
+        "Startups",
+        "Startup Battlefield 200"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "11430f49cb6a",
+      "title": "[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action",
+      "url": "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Gaurav Bagur",
+      "published": "2026-12-28T14:18:34+00:00",
+      "summary": "Update | December 28, 20:00 IST The Ministry of Electronics and Information Technology (MeitY) has reportedly raised concerns with Meta…",
+      "tags": [
+        "News",
+        "Series",
+        "Spot News"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "2dbe5444e0b3",
+      "title": "OpenSSH 10.7 Released",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "hellcow",
+      "published": "2026-12-28T13:41:43+00:00",
+      "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 176 # Comments: 23",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "c31255950974",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "Dan Goodin",
+      "published": "2026-12-28T13:00:38+00:00",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "tags": [
+        "AI",
+        "Biz & IT",
+        "Security",
+        "exploits",
+        "security",
+        "vulnerabilities"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "e6b5d5e5b0b6",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Allison Johnson",
+      "published": "2026-12-28T13:00:00+00:00",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is…",
+      "tags": [
+        "AI",
+        "Tech"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "3afe6d22ea6d",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "djbonka",
+      "published": "2026-12-28T12:39:41+00:00",
+      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 175 # Comments: 92",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "af92250ba4bc",
+      "title": "KleeNest Raises $2.4 Mn To Expand Homecare Portfolio",
+      "url": "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Shweta Shukla",
+      "published": "2026-12-28T12:39:12+00:00",
+      "summary": "Gurugram-based startup KleeNest, which sells home and fabric care products, has raised $2.4 Mn (about ₹26 Cr) in a seed…",
+      "tags": [
+        "News"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "b5ded3646b57",
+      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "helsinkiandrew",
+      "published": "2026-12-28T12:36:17+00:00",
+      "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 346 # Comments: 82",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "24fdd34f544a",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Gaby Del Valle",
+      "published": "2026-12-28T12:30:00+00:00",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being…",
+      "tags": [
+        "AI",
+        "Analysis",
+        "Report",
+        "Tech"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "8668bec43bb4",
+      "title": "2027 Startup Hiring Reset: From Headcount To Skill Count",
+      "url": "https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Meha Agarwal",
+      "published": "2026-12-28T12:05:12+00:00",
+      "summary": "India’s startup ecosystem enters 2027 with a curious paradox. According to Inc42 data, 54% of startup founders deployed AI to…",
+      "tags": [
+        "In-Depth",
+        "Indian Tech Outlook 2027"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "0ac49262defc",
+      "title": "Startup news and updates: daily roundup (December 28, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-28-2026",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-28T12:00:47+00:00",
+      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Monday, December 28, 2026.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "3dfda18894a1",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Dominic Preston",
+      "published": "2026-12-28T12:00:00+00:00",
+      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware:…",
+      "tags": [
+        "Accessory Reviews",
+        "Gadgets",
+        "Google",
+        "Google Pixel",
+        "Reviews",
+        "Tech"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ef23ce7c6b88",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Robert Hart",
+      "published": "2026-12-28T12:00:00+00:00",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to…",
+      "tags": [
+        "AI",
+        "Tech"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "04d60ef07a54",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "agos",
+      "published": "2026-12-28T11:09:37+00:00",
+      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 176 # Comments: 57",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "57dfde052218",
+      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "hannob",
+      "published": "2026-12-28T11:07:42+00:00",
+      "summary": "Article URL: https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html Comments URL: https://news.ycombinator.com/item?id=51085553 Points: 124 # Comments: 8",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "8c631c8e7bd1",
+      "title": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "Fraterkes",
+      "published": "2026-12-28T10:49:57+00:00",
+      "summary": "Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 314 # Comments: 282",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "45e43d86287e",
+      "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+      "source": "MarkTechPost",
+      "source_id": "marktechpost",
+      "author": "Asif Razzaq",
+      "published": "2026-12-28T09:55:58+00:00",
+      "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model? How It Works, Best…",
+      "tags": [
+        "Agentic AI",
+        "AI Agents",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Decision Models"
+      ],
+      "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "0b51817ac1fc",
+      "title": "UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem",
+      "url": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Md Zakariya Khan",
+      "published": "2026-12-28T09:38:36+00:00",
+      "summary": "Bengaluru-based defence technology startup UNMANND has raised $5 Mn (₹46.5 Cr) in a seed funding round led by Accel, with…",
+      "tags": [
+        "News"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "41fb3ce93915",
+      "title": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "paraiuspau",
+      "published": "2026-12-28T09:21:31+00:00",
+      "summary": "Article URL: https://www.nethack.org/common/index.html Comments URL: https://news.ycombinator.com/item?id=51084462 Points: 117 # Comments: 32",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "194a6d88da5a",
+      "title": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
+      "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Shweta Shukla",
+      "published": "2026-12-28T09:13:59+00:00",
+      "summary": "Complaints against digital lending apps grew exponentially during the ongoing fiscal year with the RBI Sachet portal receiving 8,936 complaints…",
+      "tags": [
+        "News"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "69a4868a3a48",
+      "title": "Govt accords highest priority to cybersecurity, be it financial, other sectors: IT Secretary",
+      "url": "https://yourstory.com/2026/12/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-28T08:52:52+00:00",
+      "summary": "Cybersecurity dominated discussions at recent meetings of the Payments Regulatory Board and the sub-committee of the Financial Stability and Development Council at the Reserve Bank of India, he said.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "3d472a3b697a",
+      "title": "Defence-tech startup UNMANND bags $5M in seed funding led by Accel, Speciale Invest",
+      "url": "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-28T08:42:51+00:00",
+      "summary": "The fresh capital will primarily support the transition of FURY, the company’s aerial interceptor system, from proof of concept to customer deployment in India and international markets.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "b994b112a77e",
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "gwgundersen",
+      "published": "2026-12-28T08:42:48+00:00",
+      "summary": "Article URL: https://www.andyrdt.com/posts/joining-thinking-machines Comments URL: https://news.ycombinator.com/item?id=51084032 Points: 123 # Comments: 47",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "d026d5f2b16f",
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "eayurt",
+      "published": "2026-12-28T07:38:47+00:00",
+      "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary…",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "270a55b0c052",
+      "title": "Axis Bank detects cyber attack, 11th financial institution to be impacted",
+      "url": "https://yourstory.com/2026/12/axis-bank-detects-cyber-attack-11th-financial-institution-to-be-impacted",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-28T06:49:04+00:00",
+      "summary": "Axis Bank said it promptly initiated necessary precautionary and remedial measures upon detecting the incident.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "ecf1f586fa5e",
+      "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+      "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Md Zakariya Khan",
+      "published": "2026-12-28T06:02:48+00:00",
+      "summary": "The Centre views companies developing generative AI applications as service providers rather than intermediaries, Union Electronics and IT Minister Ashwini…",
+      "tags": [
+        "News"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "282f265a9681",
+      "title": "Folk music as festival hero: how the Jaigarh Heritage Festival celebrates culture and community",
+      "url": "https://yourstory.com/2026/12/folk-music-jaigarh-heritage-festival-artisan-photography",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-28T05:38:08+00:00",
+      "summary": "In this photo essay series, we feature more highlights from the Jaigarh Heritage Festival in Jaipur, along with curator and artist insights.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "a5bb320af33d",
+      "title": "Agents, fintech, content: test your business creativity with Edition 263 of our weekly quiz!",
+      "url": "https://yourstory.com/2026/12/agents-fintech-content-creativity-quiz-entrepreneur-education",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-28T05:36:05+00:00",
+      "summary": "This insightful feature from YourStory tests and strengthens your business acumen! Here are 5 questions to kick off this 263rd quiz. Ready?",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "fbba19c6832d",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ircompute",
+      "published": "2026-12-28T03:45:35+00:00",
+      "summary": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 174 # Comments: 14",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "66013cdb0bb0",
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "pavel_lishin",
+      "published": "2026-12-28T02:59:06+00:00",
+      "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 611 # Comments: 144",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
     {
       "id": "5837efec41d7",
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
@@ -29,7 +507,7 @@
       "source_id": "hacker_news",
       "author": "stefan_",
       "published": "2026-12-28T02:32:15+00:00",
-      "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 364 # Comments: 105",
+      "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 2045 # Comments: 574",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -64,6 +542,19 @@
       "region": "india"
     },
     {
+      "id": "0c31ac91734c",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "kakedadaba",
+      "published": "2026-12-28T01:49:16+00:00",
+      "summary": "Article URL: https://arxiv.org/abs/2612.32252 Comments URL: https://news.ycombinator.com/item?id=51080492 Points: 143 # Comments: 61",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "9622b49c6e40",
       "title": "M4 Max on Linux: up to 2.8× the battery life",
       "url": "https://axxzywastaken.github.io/aurora-feed/",
@@ -71,9 +562,50 @@
       "source_id": "hacker_news",
       "author": "cwaffles",
       "published": "2026-12-28T00:56:44+00:00",
-      "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 254 # Comments: 113",
+      "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 647 # Comments: 328",
       "tags": [],
       "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ca62b21c918e",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "geerlingguy",
+      "published": "2026-12-28T00:46:43+00:00",
+      "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 195 # Comments: 82",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "3ad82c17e831",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "andsoitis",
+      "published": "2026-12-28T00:19:36+00:00",
+      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 166 # Comments: 117",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "e654acb34f3f",
+      "title": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️",
+      "url": "https://tldr.tech/ai/2026-12-28",
+      "source": "TLDR AI",
+      "source_id": "tldr_ai",
+      "author": "TLDR",
+      "published": "2026-12-28T00:00:00+00:00",
+      "summary": "",
+      "tags": [
+        "Tech"
+      ],
+      "tier": "ai_news",
       "region": "global"
     },
     {
@@ -167,14 +699,14 @@
       "region": "global"
     },
     {
-      "id": "21c0b61adaeb",
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "brandonb",
-      "published": "2026-12-27T18:46:34+00:00",
-      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 330 # Comments: 129",
+      "id": "e394b2ab008f",
+      "title": "Claude Cross-Project Messaging",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "Shivam👾",
+      "published": "2026-12-27T18:41:48+00:00",
+      "summary": "Let your Claude projects talk to each other Discussion | Link",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -207,7 +739,7 @@
       "source_id": "hacker_news",
       "author": "matthewmatthew",
       "published": "2026-12-27T16:51:00+00:00",
-      "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 507 # Comments: 92",
+      "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 617 # Comments: 106",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -245,19 +777,6 @@
       "region": "india"
     },
     {
-      "id": "9715a9f88bb0",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "sebastian_z",
-      "published": "2026-12-27T15:05:27+00:00",
-      "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 238 # Comments: 110",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "4d1fe06858b5",
       "title": "Pulling up the ladder, locking down the future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
@@ -265,7 +784,7 @@
       "source_id": "hacker_news",
       "author": "joshstrange",
       "published": "2026-12-27T15:02:38+00:00",
-      "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1215 # Comments: 546",
+      "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1581 # Comments: 658",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -294,20 +813,20 @@
       "source_id": "hacker_news",
       "author": "_mpn_",
       "published": "2026-12-27T13:45:12+00:00",
-      "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 351 # Comments: 74",
+      "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 411 # Comments: 86",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
     {
-      "id": "2439b5d51133",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "acossta",
-      "published": "2026-12-27T13:29:24+00:00",
-      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 378 # Comments: 300",
+      "id": "8453e2a137c5",
+      "title": "visiongrep",
+      "url": "https://www.producthunt.com/products/visiongrep",
+      "source": "Product Hunt",
+      "source_id": "product_hunt",
+      "author": "Uday",
+      "published": "2026-12-27T12:51:26+00:00",
+      "summary": "grep for images, built for AI agents Discussion | Link",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -384,32 +903,6 @@
       "region": "global"
     },
     {
-      "id": "9544241178be",
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "quantumauditlab",
-      "published": "2026-12-27T11:10:56+00:00",
-      "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 574 # Comments: 175",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "eb0e15b1f066",
-      "title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "bryanrasmussen",
-      "published": "2026-12-27T10:48:46+00:00",
-      "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 321 # Comments: 174",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "82afe1310ced",
       "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
       "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
@@ -441,19 +934,6 @@
       "tags": [],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "53fdb9ebe7e8",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "hjun1052",
-      "published": "2026-12-27T10:13:54+00:00",
-      "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 477 # Comments: 192",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "577c5aa62caf",
@@ -836,21 +1316,6 @@
       "region": "india"
     },
     {
-      "id": "84a9edc6d330",
-      "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
-      "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Md Zakariya Khan",
-      "published": "2026-12-26T08:09:38+00:00",
-      "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam…",
-      "tags": [
-        "In-Depth"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "0929173389ed",
       "title": "Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat",
       "url": "https://yourstory.com/2026/12/-several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat",
@@ -884,22 +1349,6 @@
       "region": "global"
     },
     {
-      "id": "cc880074c44a",
-      "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
-      "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Shrishti Bisht",
-      "published": "2026-12-26T03:30:11+00:00",
-      "summary": "Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7…",
-      "tags": [
-        "News",
-        "Funding Galore"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "362ee8c2f955",
       "title": "What happens behind closed doors in venture capital? Four founders and four VCs reflect on 2026",
       "url": "https://yourstory.com/2026/12/what-happens-behind-closed-doors-venture-capital-four-founders-four-vcs-reflect-2026",
@@ -908,19 +1357,6 @@
       "author": null,
       "published": "2026-12-26T03:05:00+00:00",
       "summary": "In this 2026 Roundtable of Startups & VCs, Co-founders from Mygate, Tracxn, Hitwicket and Basil questioned all four Prime partners, Sanjay Swamy, Amit Somani, Shripati Acharya and Brij Bhushan about all things investments and company building.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "f7dc465c5f28",
-      "title": "Immersion and scale: NMACC exhibition provokes visitors to re-think artistic experiences",
-      "url": "https://yourstory.com/2026/12/immersion-scale-nmacc-exhibition-art-photography",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-26T02:40:00+00:00",
-      "summary": "In this photo essay from the Nita Mukesh Ambani Cultural Centre in Mumbai, we showcase artistic highlights from the ongoing exhibition.",
       "tags": [],
       "tier": "india",
       "region": "india"
@@ -990,216 +1426,6 @@
       ],
       "tier": "authors",
       "region": "global"
-    },
-    {
-      "id": "b430cf6fb8d0",
-      "title": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
-      "url": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Md Zakariya Khan",
-      "published": "2026-12-25T14:45:51+00:00",
-      "summary": "A favourite fragrance need not stop at perfume. It can extend to the body wash or lotion a consumer reaches…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "42593736e0da",
-      "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
-      "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Palak Sharma",
-      "published": "2026-12-25T13:23:53+00:00",
-      "summary": "India’s startup IPO market produced some striking contrasts in 2026. ESDS Software Solution and Tonbo Imaging listed at substantial premiums,…",
-      "tags": [
-        "In-Depth"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "641de61ab585",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Allison Johnson",
-      "published": "2026-12-25T13:00:00+00:00",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a…",
-      "tags": [
-        "Instagram",
-        "Meta",
-        "Tech",
-        "TL;DR"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "fdf92143ae62",
-      "title": "Google Flow Agent",
-      "url": "https://www.producthunt.com/products/google-flow",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Kshitij Mishra",
-      "published": "2026-12-25T12:39:59+00:00",
-      "summary": "Make a 60-second video with voice and music in one chat Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "55db88c86261",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Elizabeth Lopatto",
-      "published": "2026-12-25T12:00:00+00:00",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at…",
-      "tags": [
-        "AI",
-        "Business",
-        "Culture",
-        "Entertainment",
-        "Internet Culture",
-        "Nvidia"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "ed83923066fc",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-25T11:31:54+00:00",
-      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is…",
-      "tags": [
-        "youtube",
-        "datasette"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "ddbaaa2beeb1",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Aakash Gautam, The Converstation",
-      "published": "2026-12-25T11:00:28+00:00",
-      "summary": "This holiday season, give the gift of repairability.",
-      "tags": [
-        "Tech",
-        "iFixit",
-        "right to repair",
-        "syndication"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "95338b1166b1",
-      "title": "Flights, payments, emails: How tech outages brought 2026 to a standstill, again and again",
-      "url": "https://yourstory.com/2026/12/flights-payments-emails-how-tech-outages-brought-2026-standstill-again-again",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-25T09:33:57+00:00",
-      "summary": "A string of outages at global technology firms and Indian lenders disrupted travel, payments and work for thousands of people across the country in 2026.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "02c64a231c5d",
-      "title": "Straive files draft papers for Rs 3,000-cr IPO",
-      "url": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-25T09:26:15+00:00",
-      "summary": "The proposed IPO is entirely an Offer for Sale (OFS) by EQT, with no fresh issue component, according to the draft red herring prospectus (DRHP) filed with Sebi.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "e1d75e375dd7",
-      "title": "datasette-sparklines 0.1",
-      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-25T08:57:27+00:00",
-      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
-      "tags": [
-        "datasette"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "7ee4ea6b0b61",
-      "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
-      "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-25T08:55:06+00:00",
-      "summary": "In a LinkedIn post, upGrad co-founder and chairman Ronnie Screwvala wrote that India's next deep-tech giant will likely be built in the industrial estates of Rajkot, Coimbatore or Ludhiana. While software made India rich, hardware will make India powerful.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "9fdebdc58948",
-      "title": "PhonePe's financials: what the numbers show beyond UPI scale",
-      "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-25T07:50:39+00:00",
-      "summary": "PhonePe posts its first net profit of Rs 201.2 crore in H1 FY27 as merchant payments and lending grow ahead of its planned IPO.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "71a714e0134f",
-      "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
-      "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Gaurav Bagur",
-      "published": "2026-12-25T06:28:57+00:00",
-      "summary": "Amazon, Microsoft, and Google parent Alphabet have announced about $81 Bn in investment plans for India over periods spanning 2026-2030.…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "ea6d0fecd0b9",
-      "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
-      "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-25T05:25:22+00:00",
-      "summary": "India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased investment in retail infrastructure.",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
     }
   ]
 }
