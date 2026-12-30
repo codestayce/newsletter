@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-29T22:59:55.870363+00:00",
-  "sources_ok": 21,
+  "generated_at": "2026-12-30T04:41:15.234465+00:00",
+  "sources_ok": 20,
   "sources_failed": [
+    {
+      "source": "Import AI — Jack Clark",
+      "error": "HTTP 403"
+    },
     {
       "source": "Ben's Bites — Ben Tossell",
       "error": "HTTP 404"
@@ -15,8 +19,121 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 105,
+  "item_count": 117,
   "items": [
+    {
+      "id": "24d7c0a798ec",
+      "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
+      "url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Team Inc42",
+      "published": "2026-12-30T02:30:51+00:00",
+      "summary": "Another Startup Bites The Dust It is the end of the road for Minus Zero. Five years after setting out…",
+      "tags": [
+        "News",
+        "Inc42 Daily Brief"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "fc18f52bc97f",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-12-30T01:28:11+00:00",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "tags": [
+        "generative-ai",
+        "openai",
+        "3d-printing",
+        "ai",
+        "llms"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "b040620bf0b0",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-12-30T01:19:23+00:00",
+      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a…",
+      "tags": [
+        "ai-assisted-programming",
+        "llms",
+        "ai",
+        "generative-ai"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "3935416eb397",
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ykgoon",
+      "published": "2026-12-30T01:09:28+00:00",
+      "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 131 # Comments: 141",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "674dbfc108e9",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Connie Loizos",
+      "published": "2026-12-30T00:02:26+00:00",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "tags": [
+        "AI"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "1c432229f396",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "notfried",
+      "published": "2026-12-29T23:33:38+00:00",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 196 # Comments: 14",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "9344b62c8f33",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Zack Whittaker",
+      "published": "2026-12-29T23:23:56+00:00",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "tags": [
+        "AI",
+        "Startups",
+        "Transportation",
+        "Venture",
+        "Exclusive"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
     {
       "id": "5290b11f2773",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -53,6 +170,32 @@
         "Audio Language Model"
       ],
       "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "48fe7c8261a1",
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "chungusman",
+      "published": "2026-12-29T22:09:08+00:00",
+      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 402 # Comments: 267",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "5f3bfd0ce70c",
+      "title": "String operations are evil",
+      "url": "https://boppreh.com/strings",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "BoppreH",
+      "published": "2026-12-29T21:29:12+00:00",
+      "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 119 # Comments: 60",
+      "tags": [],
+      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -96,7 +239,7 @@
       "source_id": "hacker_news",
       "author": "agusnicco",
       "published": "2026-12-29T20:17:47+00:00",
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 102 # Comments: 15",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 184 # Comments: 31",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -129,7 +272,7 @@
       "source_id": "hacker_news",
       "author": "MrFinch",
       "published": "2026-12-29T20:01:30+00:00",
-      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 445 # Comments: 130",
+      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 882 # Comments: 361",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -157,7 +300,20 @@
       "source_id": "hacker_news",
       "author": "layer8",
       "published": "2026-12-29T19:14:09+00:00",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 106 # Comments: 39",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 176 # Comments: 92",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "bf0067a8e875",
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "usdogu",
+      "published": "2026-12-29T19:11:52+00:00",
+      "summary": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 138 # Comments: 50",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -179,19 +335,6 @@
       "region": "india"
     },
     {
-      "id": "f676811c1bd3",
-      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-      "url": "https://github.com/kpdyer/dualcoll",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "kpdyer",
-      "published": "2026-12-29T17:38:47+00:00",
-      "summary": "Article URL: https://github.com/kpdyer/dualcoll Comments URL: https://news.ycombinator.com/item?id=51107070 Points: 119 # Comments: 12",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "2e31d8c0d496",
       "title": "PhysicsWallah to acquire digital learning platform SmartSchool",
       "url": "https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool",
@@ -205,6 +348,19 @@
       "region": "india"
     },
     {
+      "id": "afa079acf892",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "giuliomagnifico",
+      "published": "2026-12-29T17:06:32+00:00",
+      "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 227 # Comments: 28",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "43eee4a07629",
       "title": "Europe's Electricity, Live",
       "url": "https://380kv.eu/",
@@ -212,7 +368,7 @@
       "source_id": "hacker_news",
       "author": "plurby",
       "published": "2026-12-29T16:56:17+00:00",
-      "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 495 # Comments: 207",
+      "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 631 # Comments: 259",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -225,7 +381,7 @@
       "source_id": "hacker_news",
       "author": "freelaptops",
       "published": "2026-12-29T16:30:26+00:00",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 220 # Comments: 24",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 249 # Comments: 27",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -370,7 +526,7 @@
       "source_id": "hacker_news",
       "author": "CostasSarantino",
       "published": "2026-12-29T15:45:09+00:00",
-      "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 403 # Comments: 108",
+      "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 479 # Comments: 123",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -392,6 +548,32 @@
         "ai investment",
         "data centers"
       ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "cacf6fd1e1cf",
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "theanonymousone",
+      "published": "2026-12-29T15:33:56+00:00",
+      "summary": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 165 # Comments: 84",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "7b54f449db29",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "JohnLeitch",
+      "published": "2026-12-29T15:16:26+00:00",
+      "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so…",
+      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -470,7 +652,7 @@
       "source_id": "hacker_news",
       "author": "cainxinth",
       "published": "2026-12-29T14:34:50+00:00",
-      "summary": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 286 # Comments: 95",
+      "summary": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 412 # Comments: 131",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -498,7 +680,7 @@
       "source_id": "hacker_news",
       "author": "acossta",
       "published": "2026-12-29T14:16:35+00:00",
-      "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1413 # Comments: 730",
+      "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1587 # Comments: 796",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -667,7 +849,7 @@
       "source_id": "hacker_news",
       "author": "eab-",
       "published": "2026-12-29T11:58:22+00:00",
-      "summary": "https://www.scientificamerican.com/article/was-maths-grand-u... Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 273 # Comments: 190",
+      "summary": "https://www.scientificamerican.com/article/was-maths-grand-u... Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 307 # Comments: 209",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -691,8 +873,8 @@
       "id": "6f243d75f71e",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge",
-      "source_id": "the_verge",
+      "source": "The Verge — AI",
+      "source_id": "verge_ai",
       "author": "Jess Weatherbed",
       "published": "2026-12-29T11:11:29+00:00",
       "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese…",
@@ -703,7 +885,7 @@
         "Security",
         "Tech"
       ],
-      "tier": "startup_news",
+      "tier": "ai_news",
       "region": "global"
     },
     {
@@ -832,6 +1014,19 @@
       "region": "india"
     },
     {
+      "id": "0fb2b8443f32",
+      "title": "EWM – Emacs Wayland Manager",
+      "url": "https://codeberg.org/ezemtsov/ewm",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "long____cat",
+      "published": "2026-12-29T05:16:12+00:00",
+      "summary": "Article URL: https://codeberg.org/ezemtsov/ewm Comments URL: https://news.ycombinator.com/item?id=51099258 Points: 151 # Comments: 16",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "fe914f4a197b",
       "title": "NVIDIA Open Computer Agent (NOCA)",
       "url": "https://www.producthunt.com/products/nvidia",
@@ -862,6 +1057,19 @@
         "Editors Pick"
       ],
       "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "fadcb6cb324f",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "titusblair",
+      "published": "2026-12-29T03:36:59+00:00",
+      "summary": "Article URL: https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/ Comments URL: https://news.ycombinator.com/item?id=51098506 Points: 108 # Comments: 17",
+      "tags": [],
+      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -1523,43 +1731,6 @@
         "Audio Language Model"
       ],
       "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "db561d06039e",
-      "title": "Elizabeth Holmes has a new legal team",
-      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Anthony Ha",
-      "published": "2026-12-27T20:46:37+00:00",
-      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "tags": [
-        "Biotech & Health",
-        "elizabeth holmes",
-        "In Brief",
-        "Theranos"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "ee7dbe586347",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Anthony Ha",
-      "published": "2026-12-27T19:32:22+00:00",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "tags": [
-        "AI",
-        "Security",
-        "cryptography",
-        "gemini",
-        "Google"
-      ],
-      "tier": "startup_news",
       "region": "global"
     },
     {
