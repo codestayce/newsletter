@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:01:36.824541+00:00",
+  "generated_at": "2026-12-31T04:46:31.348545+00:00",
   "sources_ok": 20,
   "sources_failed": [
     {
@@ -22,6 +22,48 @@
   "item_count": 120,
   "items": [
     {
+      "id": "37b9a1a7d049",
+      "title": "Zoho hit by data breach, customer logins unaffected",
+      "url": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "author": null,
+      "published": "2026-12-31T04:00:18+00:00",
+      "summary": "Zoho has disclosed a customer data breach after two employee accounts were compromised. Customer login credentials and application data remain unaffected.",
+      "tags": [],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "1a1bbbd2aa67",
+      "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+      "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Team Inc42",
+      "published": "2026-12-31T02:30:48+00:00",
+      "summary": "Bengaluru retained its position as India’s most-funded startup hub in 2026, attracting nearly half of the capital raised during the…",
+      "tags": [
+        "News",
+        "2026 In Review"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "c6b54fbaf2c4",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "devy",
+      "published": "2026-12-31T01:14:32+00:00",
+      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 248 # Comments: 64",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "b3d738b4e099",
       "title": "NIST – Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
@@ -29,7 +71,7 @@
       "source_id": "hacker_news",
       "author": "jacobedawson",
       "published": "2026-12-30T22:47:32+00:00",
-      "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 141 # Comments: 44",
+      "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 426 # Comments: 262",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -55,27 +97,40 @@
       "region": "global"
     },
     {
-      "id": "09f65d280ed4",
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "id": "babbf24b7bcf",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "ledoge",
-      "published": "2026-12-30T22:10:02+00:00",
-      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 108 # Comments: 28",
+      "author": "nickdrozd",
+      "published": "2026-12-30T22:09:49+00:00",
+      "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 132 # Comments: 42",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
     {
       "id": "0b0c51291f08",
-      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "title": "RSS is the modern web at a more sensible pace",
       "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
       "author": "speckx",
       "published": "2026-12-30T20:12:23+00:00",
-      "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 269 # Comments: 102",
+      "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 361 # Comments: 137",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "04802117e9fd",
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "Rezo",
+      "published": "2026-12-30T19:51:05+00:00",
+      "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 135 # Comments: 67",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -118,6 +173,19 @@
       "region": "global"
     },
     {
+      "id": "49c312667cd9",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "mraniki",
+      "published": "2026-12-30T18:09:34+00:00",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 482 # Comments: 396",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
       "id": "d3709c08c067",
       "title": "Starlink, Jio, OneWeb still await spectrum allocation for satellite broadband services",
       "url": "https://yourstory.com/2026/12/starlink-jio-satellite-and-oneweb-get-licence-for-satellite-internet",
@@ -129,6 +197,19 @@
       "tags": [],
       "tier": "india",
       "region": "india"
+    },
+    {
+      "id": "4357cfbb7df1",
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "duhast",
+      "published": "2026-12-30T17:52:33+00:00",
+      "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 285 # Comments: 234",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
     },
     {
       "id": "2c9c7817add3",
@@ -144,19 +225,6 @@
       "region": "india"
     },
     {
-      "id": "ac0cc42c3238",
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "privacyishuman",
-      "published": "2026-12-30T17:30:17+00:00",
-      "summary": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 213 # Comments: 59",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "df0751f97066",
       "title": "Down the USB-C rabbit hole",
       "url": "https://chuck.is/usb-c/",
@@ -164,7 +232,7 @@
       "source_id": "hacker_news",
       "author": "speckx",
       "published": "2026-12-30T17:21:28+00:00",
-      "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 283 # Comments: 168",
+      "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 363 # Comments: 223",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -197,7 +265,20 @@
       "source_id": "hacker_news",
       "author": "frabjoused",
       "published": "2026-12-30T16:50:14+00:00",
-      "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 839 # Comments: 425",
+      "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1013 # Comments: 474",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "30ccf816b873",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "Tomte",
+      "published": "2026-12-30T16:38:42+00:00",
+      "summary": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 249 # Comments: 112",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -210,7 +291,7 @@
       "source_id": "hacker_news",
       "author": "jonathanhuang",
       "published": "2026-12-30T16:38:29+00:00",
-      "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 653 # Comments: 136",
+      "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 859 # Comments: 184",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -223,7 +304,7 @@
       "source_id": "hacker_news",
       "author": "idempotent_",
       "published": "2026-12-30T16:34:35+00:00",
-      "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 352 # Comments: 115",
+      "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 458 # Comments: 143",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -334,7 +415,7 @@
       "source_id": "hacker_news",
       "author": "pombo",
       "published": "2026-12-30T14:28:52+00:00",
-      "summary": "Article URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/ Comments URL: https://news.ycombinator.com/item?id=51119282 Points: 101 # Comments: 75",
+      "summary": "Article URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/ Comments URL: https://news.ycombinator.com/item?id=51119282 Points: 112 # Comments: 88",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -355,19 +436,6 @@
         "Security",
         "Tech"
       ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "e0bd3553971b",
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "cainxinth",
-      "published": "2026-12-30T14:15:09+00:00",
-      "summary": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 510 # Comments: 272",
-      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -398,7 +466,7 @@
       "source_id": "hacker_news",
       "author": "ryan-c",
       "published": "2026-12-30T13:37:33+00:00",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 169 # Comments: 50",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 186 # Comments: 53",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -701,19 +769,6 @@
       "region": "india"
     },
     {
-      "id": "77c32af28723",
-      "title": "A list of websites that are closed for the holidays",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "hubraumhugo",
-      "published": "2026-12-30T10:37:45+00:00",
-      "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 365 # Comments: 214",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "ad289ef76659",
       "title": "Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control",
       "url": "https://inc42.com/buzz/honasa-to-buy-additional-26-in-fang-oral-for-%e2%82%b985-cr-gain-majority-control/",
@@ -727,19 +782,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "324e74a23e1d",
-      "title": "Surging electricity investment is transforming life in the global south",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "andsoitis",
-      "published": "2026-12-30T07:44:12+00:00",
-      "summary": "https://unwall.app/www.economist.com/business/2026/12/29/sur... Comments URL: https://news.ycombinator.com/item?id=51115743 Points: 101 # Comments: 148",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "127a7c965cb5",
@@ -1869,52 +1911,6 @@
       "author": "Kumar Abhishek",
       "published": "2026-12-28T13:25:05+00:00",
       "summary": "Coding-agent harnesses, adapted to control robots Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "c31255950974",
-      "title": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "author": "Dan Goodin",
-      "published": "2026-12-28T13:00:38+00:00",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "tags": [
-        "AI",
-        "Biz & IT",
-        "Security",
-        "exploits",
-        "security",
-        "vulnerabilities"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "abc79cdddf80",
-      "title": "TinyASR by Telegram",
-      "url": "https://www.producthunt.com/products/telegram-messenger",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Shruti Tripathi",
-      "published": "2026-12-28T12:18:27+00:00",
-      "summary": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "6c3946a8cc18",
-      "title": "ClipStyles",
-      "url": "https://www.producthunt.com/products/clipstyles",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "ROHIT TIWARI",
-      "published": "2026-12-28T11:22:24+00:00",
-      "summary": "The video editor for Claude that makes finished reels Discussion | Link",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
