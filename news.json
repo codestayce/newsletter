@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:04:04.928192+00:00",
+  "generated_at": "2027-01-01T05:02:01.995913+00:00",
   "sources_ok": 20,
   "sources_failed": [
     {
@@ -19,17 +19,171 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 120,
+  "item_count": 113,
   "items": [
     {
-      "id": "ba74a8e8f408",
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "id": "c81abfddea18",
+      "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
+      "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Shrishti Bisht",
+      "published": "2027-01-01T04:31:56+00:00",
+      "summary": "India’s startup funding reached a four-year high of $11.1 Bn in 2026, rising 8% from $10.2 Bn in 2025, according…",
+      "tags": [
+        "News",
+        "Listicle"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "d0f2d87e00ed",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2027-01-01T01:39:12+00:00",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It…",
+      "tags": [
+        "ben-collins"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "cd7ee90e0945",
+      "title": "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
+      "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Team Inc42",
+      "published": "2027-01-01T01:30:00+00:00",
+      "summary": "2026 was the rebalancing year for Indian startups. 2027 will be the year they start climbing again. That’s Inc42’s thesis…",
+      "tags": [
+        "In-Depth",
+        "Indian Tech Outlook 2027"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "c57326451c25",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Connie Loizos",
+      "published": "2027-01-01T00:27:13+00:00",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "tags": [
+        "Government & Policy"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "34469059a7d0",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-12-31T23:47:39+00:00",
+      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in…",
+      "tags": [
+        "javascript",
+        "linux",
+        "python",
+        "sandboxing",
+        "rust",
+        "cloudflare"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "9cb19dde0797",
+      "title": "What do people do all day?",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
       "source": "Hacker News (100+ points)",
       "source_id": "hacker_news",
-      "author": "babelfish",
-      "published": "2026-12-31T21:12:35+00:00",
-      "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 187 # Comments: 84",
+      "author": "todsacerdoti",
+      "published": "2026-12-31T23:45:18+00:00",
+      "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 287 # Comments: 237",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "8b75178096b7",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2026-12-31T23:33:36+00:00",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 .…",
+      "tags": [
+        "ai",
+        "generative-ai",
+        "llms",
+        "training-data",
+        "grok",
+        "llm-release"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
+    {
+      "id": "0919f6cffa22",
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "whythismatters",
+      "published": "2026-12-31T22:28:34+00:00",
+      "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 119 # Comments: 39",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "6a1ecda269e9",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "EA-3167",
+      "published": "2026-12-31T22:05:10+00:00",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 154 # Comments: 116",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "a9aeabbf6af6",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "Michelangelo11",
+      "published": "2026-12-31T22:05:00+00:00",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers…",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "faa72d34b080",
+      "title": "Fil-C Forks",
+      "url": "https://fil-c.org/forks",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "pizlonator",
+      "published": "2026-12-31T21:41:33+00:00",
+      "summary": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 117 # Comments: 4",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -42,7 +196,7 @@
       "source_id": "hacker_news",
       "author": "jdoliner",
       "published": "2026-12-31T20:43:39+00:00",
-      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 455 # Comments: 329",
+      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 815 # Comments: 590",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -87,7 +241,7 @@
       "source_id": "hacker_news",
       "author": "jasondavies",
       "published": "2026-12-31T18:35:42+00:00",
-      "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 394 # Comments: 84",
+      "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 695 # Comments: 174",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -129,19 +283,6 @@
       "region": "global"
     },
     {
-      "id": "1c63bb2026f3",
-      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
-      "url": "https://packages.ubuntu.com/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "crtasm",
-      "published": "2026-12-31T18:04:40+00:00",
-      "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 120 # Comments: 60",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "253295b2eb05",
       "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
       "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
@@ -162,19 +303,6 @@
       "region": "global"
     },
     {
-      "id": "0da21465f344",
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "SJMG",
-      "published": "2026-12-31T16:39:45+00:00",
-      "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 135 # Comments: 37",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "30ad3e9051d1",
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
@@ -182,7 +310,7 @@
       "source_id": "hacker_news",
       "author": "saaaaaam",
       "published": "2026-12-31T16:22:24+00:00",
-      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890…",
+      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud…",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -214,74 +342,9 @@
       "published": "2026-12-31T16:00:00+00:00",
       "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
       "tags": [
-        "Startups",
-        "TC"
+        "TC",
+        "Startups"
       ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "4ec137916908",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "ff00rr",
-      "published": "2026-12-31T15:01:25+00:00",
-      "summary": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1235 # Comments: 436",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "e7fdec104e3c",
-      "title": "Niri 26.12 Released",
-      "url": "https://lwn.net/Articles/1117144/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "ndr",
-      "published": "2026-12-31T14:58:42+00:00",
-      "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 163 # Comments: 74",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "7d747892f22d",
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "cainxinth",
-      "published": "2026-12-31T14:48:13+00:00",
-      "summary": "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: https://news.ycombinator.com/item?id=51133483 Points: 386 # Comments: 242",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "fd82ef929fc6",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "nwcs",
-      "published": "2026-12-31T14:04:36+00:00",
-      "summary": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 234 # Comments: 141",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "32229267ad5b",
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "url": "https://ghuntley.com/quine/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "ghuntley",
-      "published": "2026-12-31T13:55:13+00:00",
-      "summary": "Article URL: https://ghuntley.com/quine/ Comments URL: https://news.ycombinator.com/item?id=51132740 Points: 149 # Comments: 100",
-      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -316,32 +379,6 @@
         "Roundup",
         "Tech"
       ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "e199cf06ca01",
-      "title": "Goodbye EC-256",
-      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "speckx",
-      "published": "2026-12-31T12:59:39+00:00",
-      "summary": "Article URL: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256 Comments URL: https://news.ycombinator.com/item?id=51132170 Points: 105 # Comments: 61",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "6813f5359c9e",
-      "title": "Performance Prompts",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "mfrw",
-      "published": "2026-12-31T12:15:39+00:00",
-      "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 287 # Comments: 50",
-      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -474,19 +511,6 @@
       "region": "india"
     },
     {
-      "id": "b261d60ae7cd",
-      "title": "Tell HN: Happy New Year",
-      "url": "https://news.ycombinator.com/item?id=51130763",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "pranshuchittora",
-      "published": "2026-12-31T10:11:24+00:00",
-      "summary": "from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 662 # Comments: 238",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "045b48120bd7",
       "title": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
       "url": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
@@ -535,19 +559,6 @@
         "Audio Language Model"
       ],
       "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "e1eae8fb4be8",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "_ZeD_",
-      "published": "2026-12-31T07:49:12+00:00",
-      "summary": "Article URL: https://f-droid.org/packages/org.chromium.chrome.fdroid/ Comments URL: https://news.ycombinator.com/item?id=51129807 Points: 255 # Comments: 79",
-      "tags": [],
-      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -745,11 +756,11 @@
       "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
       "tags": [
         "Security",
-        "AI",
-        "cybersecurity",
-        "us government",
+        "Binance",
         "cyberattack",
-        "Binance"
+        "us government",
+        "cybersecurity",
+        "AI"
       ],
       "tier": "startup_news",
       "region": "global"
@@ -807,9 +818,9 @@
       "tags": [
         "AI",
         "evergreen",
-        "Google",
         "google docs",
-        "google gemini"
+        "google gemini",
+        "Google"
       ],
       "tier": "startup_news",
       "region": "global"
@@ -1201,36 +1212,6 @@
       "region": "india"
     },
     {
-      "id": "ad289ef76659",
-      "title": "Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control",
-      "url": "https://inc42.com/buzz/honasa-to-buy-additional-26-in-fang-oral-for-%e2%82%b985-cr-gain-majority-control/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Shweta Shukla",
-      "published": "2026-12-30T08:11:19+00:00",
-      "summary": "Mamaearth parent Honasa Consumer’s board has approved the purchase of an additional 26% stake in Couch Commerce, which owns oral…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
-      "id": "127a7c965cb5",
-      "title": "Can Battery Smart’s ₹1,650 Cr IPO Clear The Path To Profits?",
-      "url": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Gaurav Bagur",
-      "published": "2026-12-30T06:22:24+00:00",
-      "summary": "Battery swapping company Battery Smart has built a business around letting commercial EV drivers use batteries without buying them. Its…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "3509d588cfe8",
       "title": "The five shifts that will define the future of learning in 2027",
       "url": "https://yourstory.com/2026/12/the-five-shifts-that-will-define-the-future-of-learning-in-2027",
@@ -1477,10 +1458,10 @@
       "tags": [
         "AI",
         "Robotics",
-        "electric vehicles",
-        "Exclusive",
         "humanoids",
-        "Xpeng"
+        "Xpeng",
+        "Exclusive",
+        "electric vehicles"
       ],
       "tier": "startup_news",
       "region": "global"
@@ -1568,12 +1549,12 @@
       "published": "2026-12-29T16:05:00+00:00",
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "tags": [
-        "AI",
         "Fundraising",
+        "AI",
         "Startups",
+        "nvidia",
         "corporate venture arms",
-        "evergreens",
-        "nvidia"
+        "evergreens"
       ],
       "tier": "startup_news",
       "region": "global"
@@ -1604,28 +1585,12 @@
       "published": "2026-12-29T15:45:00+00:00",
       "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
       "tags": [
-        "AI",
         "Enterprise",
         "Startups",
-        "AI compute",
-        "ai investment",
-        "data centers"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "f4a52deee74c",
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Julie Bort",
-      "published": "2026-12-29T15:00:00+00:00",
-      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
-      "tags": [
-        "Startups",
-        "Startup Battlefield 200"
+        "AI",
+        "open source",
+        "data centers",
+        "Enterprise AI"
       ],
       "tier": "startup_news",
       "region": "global"
@@ -1684,19 +1649,6 @@
         "Tech"
       ],
       "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "c68b4577a5c8",
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "bookofjoe",
-      "published": "2026-12-29T13:33:18+00:00",
-      "summary": "Article URL: https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/ Comments URL: https://news.ycombinator.com/item?id=51103500 Points: 124 # Comments: 90",
-      "tags": [],
-      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -1876,39 +1828,6 @@
       "summary": "Turn the AI chats you already have into a second brain Discussion | Link",
       "tags": [],
       "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "fe914f4a197b",
-      "title": "NVIDIA Open Computer Agent (NOCA)",
-      "url": "https://www.producthunt.com/products/nvidia",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Deepak 🏆",
-      "published": "2026-12-29T04:33:00+00:00",
-      "summary": "Open-source AI agent for secure computer automation Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "fd40d0ae4fa3",
-      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
-      "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
-      "source": "MarkTechPost",
-      "source_id": "marktechpost",
-      "author": "Michal Sutter",
-      "published": "2026-12-29T03:48:13+00:00",
-      "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published. The post Google DeepMind Adds…",
-      "tags": [
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications",
-        "Artificial Intelligence",
-        "Editors Pick"
-      ],
-      "tier": "ai_news",
       "region": "global"
     }
   ]
