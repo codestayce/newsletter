@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:23:55.393594+00:00",
+  "generated_at": "2027-01-01T23:10:11.839867+00:00",
   "sources_ok": 20,
   "sources_failed": [
     {
@@ -19,8 +19,202 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 120,
+  "item_count": 108,
   "items": [
+    {
+      "id": "8091b7a6b484",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Sean Hollister",
+      "published": "2027-01-01T21:08:31+00:00",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the…",
+      "tags": [
+        "AI",
+        "Gadgets",
+        "News",
+        "Privacy",
+        "Security",
+        "Tech"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "1fdbdad86271",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "author": "Jacek Krywko",
+      "published": "2027-01-01T19:01:50+00:00",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "tags": [
+        "Science",
+        "Physics",
+        "quantum mechanics",
+        "soap bubbles"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "5b8532d4e227",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Emma Roth",
+      "published": "2027-01-01T18:03:32+00:00",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has…",
+      "tags": [
+        "Google",
+        "Google Pixel",
+        "Mobile",
+        "Tech"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ade22c93c6bf",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Aisha Malik",
+      "published": "2027-01-01T18:00:00+00:00",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "tags": [
+        "AI",
+        "Apps",
+        "Social",
+        "social media",
+        "Instagram",
+        "TikTok"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "f74c9ceea52e",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "lasajar",
+      "published": "2027-01-01T17:06:58+00:00",
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 579 # Comments: 187",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "6e41c9fcf626",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "author": "Kirsten Korosec",
+      "published": "2027-01-01T17:00:00+00:00",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "tags": [
+        "Transportation",
+        "Robotics",
+        "robotics",
+        "autonomous vehicles",
+        "agility robotics"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "774bc38cec7a",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "source_id": "the_verge",
+      "author": "Emma Roth",
+      "published": "2027-01-01T16:56:47+00:00",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported…",
+      "tags": [
+        "AI",
+        "Anthropic",
+        "News",
+        "Security",
+        "Tech"
+      ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "776a445a0991",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ModelForge",
+      "published": "2027-01-01T16:38:30+00:00",
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 225 # Comments: 78",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "a3aed7191461",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "zdw",
+      "published": "2027-01-01T16:32:13+00:00",
+      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 185 # Comments: 48",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "8430610fe0ae",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "lokicik",
+      "published": "2027-01-01T15:43:02+00:00",
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 392 # Comments: 408",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "0d418c92aa20",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "tjansen",
+      "published": "2027-01-01T15:42:20+00:00",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 244 # Comments: 163",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "64877dacfa41",
+      "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+      "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Vinaykumar Rai",
+      "published": "2027-01-01T15:36:39+00:00",
+      "summary": "Quick commerce major Zepto has raised ₹444.4 Cr (about $48 Mn) from 10 investors, including Glade Brook, Goodwater Capital, Avra…",
+      "tags": [
+        "News"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
     {
       "id": "afafe1689a9a",
       "title": "Disney rings in the new year with full trailer for Ahsoka S2",
@@ -57,6 +251,52 @@
         "Music",
         "Policy"
       ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "59d0c29af104",
+      "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+      "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+      "source": "MarkTechPost",
+      "source_id": "marktechpost",
+      "author": "Michal Sutter",
+      "published": "2027-01-01T13:30:39+00:00",
+      "summary": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI's ADS1299, but the company has not published human recordings. The post Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5…",
+      "tags": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick"
+      ],
+      "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "73250d03df4e",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "mattgodbolt",
+      "published": "2027-01-01T13:29:19+00:00",
+      "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance (…",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "a4b09ac8ea2b",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "DGAP",
+      "published": "2027-01-01T13:04:49+00:00",
+      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 349 # Comments: 749",
+      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -104,7 +344,7 @@
       "source_id": "hacker_news",
       "author": "michalc",
       "published": "2027-01-01T12:46:10+00:00",
-      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 125 # Comments: 31",
+      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 817 # Comments: 185",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -127,19 +367,6 @@
         "Language Model"
       ],
       "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "21f74f94fecf",
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "azalemeth",
-      "published": "2027-01-01T12:02:37+00:00",
-      "summary": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and…",
-      "tags": [],
-      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -202,19 +429,6 @@
       "region": "india"
     },
     {
-      "id": "5149b68ba3af",
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "felineflock",
-      "published": "2027-01-01T08:13:18+00:00",
-      "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 169 # Comments: 48",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "f6248a3c82f8",
       "title": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
       "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
@@ -229,32 +443,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "32cc0a7aa8e2",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "aiunpacks",
-      "published": "2027-01-01T07:21:10+00:00",
-      "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 686 # Comments: 155",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "e147d5792052",
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "Jimmc414",
-      "published": "2027-01-01T05:54:22+00:00",
-      "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 319 # Comments: 96",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "c81abfddea18",
@@ -302,19 +490,6 @@
       ],
       "tier": "india",
       "region": "india"
-    },
-    {
-      "id": "81e0163d72d7",
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "taubek",
-      "published": "2027-01-01T01:13:03+00:00",
-      "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 169 # Comments: 75",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
     },
     {
       "id": "c57326451c25",
@@ -426,58 +601,6 @@
       "region": "global"
     },
     {
-      "id": "0919f6cffa22",
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "whythismatters",
-      "published": "2026-12-31T22:28:34+00:00",
-      "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 194 # Comments: 52",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "a9aeabbf6af6",
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "Michelangelo11",
-      "published": "2026-12-31T22:05:00+00:00",
-      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers…",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "7747e53e5297",
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "momentmaker",
-      "published": "2026-12-31T21:37:17+00:00",
-      "summary": "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 138 # Comments: 21",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "bf63ea3e0bc6",
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "jdoliner",
-      "published": "2026-12-31T20:43:39+00:00",
-      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1095 # Comments: 755",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "0ecb520d6a40",
       "title": "Xiaomi-Robotics-2",
       "url": "https://www.producthunt.com/products/xiaomi",
@@ -506,19 +629,6 @@
       "region": "global"
     },
     {
-      "id": "6377a49918f2",
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "speckx",
-      "published": "2026-12-31T19:26:24+00:00",
-      "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 129 # Comments: 181",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "6ec483ea431f",
       "title": "What made California storms bad enough to postpone the Rose Parade",
       "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
@@ -536,32 +646,6 @@
       "region": "global"
     },
     {
-      "id": "d78b14f39481",
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "rzk",
-      "published": "2026-12-31T19:19:02+00:00",
-      "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 762 # Comments: 168",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "cc0783c051bd",
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "holler",
-      "published": "2026-12-31T19:00:02+00:00",
-      "summary": "https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 203 # Comments: 275",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "27aa99d4e7d5",
       "title": "mindmirror",
       "url": "https://www.producthunt.com/products/mindmirror-4",
@@ -570,32 +654,6 @@
       "author": "Raj Parekh",
       "published": "2026-12-31T18:49:02+00:00",
       "summary": "A Mac notes app where your agent answers in the note Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "1378af0d78ea",
-      "title": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "saikatsg",
-      "published": "2026-12-31T18:36:08+00:00",
-      "summary": "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 188 # Comments: 37",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "90f724a692a3",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "jasondavies",
-      "published": "2026-12-31T18:35:42+00:00",
-      "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 938 # Comments: 239",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -690,7 +748,7 @@
       "source_id": "product_hunt",
       "author": "Nico Lumma",
       "published": "2026-12-31T16:40:49+00:00",
-      "summary": "An open source map of your codebase for your coding agents Discussion | Link",
+      "summary": "Shared context for your team and AI coding agents Discussion | Link",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -1025,19 +1083,6 @@
       "region": "india"
     },
     {
-      "id": "dcedc23b4e6c",
-      "title": "Espix: A small Unix-like operating system for the ESP32",
-      "url": "https://github.com/RoanBrand/espix",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "sohkamyung",
-      "published": "2026-12-31T05:17:39+00:00",
-      "summary": "Article URL: https://github.com/RoanBrand/espix Comments URL: https://news.ycombinator.com/item?id=51128948 Points: 107 # Comments: 24",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "de3bec50ea29",
       "title": "Unsloth Creative Studio",
       "url": "https://www.producthunt.com/products/unsloth",
@@ -1091,6 +1136,19 @@
       "tags": [
         "Tech"
       ],
+      "tier": "ai_news",
+      "region": "global"
+    },
+    {
+      "id": "5ad9c8e16bd3",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "source_id": "huggingface",
+      "author": null,
+      "published": "2026-12-31T00:00:00+00:00",
+      "summary": "",
+      "tags": [],
       "tier": "ai_news",
       "region": "global"
     },
@@ -1253,25 +1311,6 @@
         "google docs",
         "google gemini",
         "Google"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "a0bb278320b7",
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "source": "The Verge",
-      "source_id": "the_verge",
-      "author": "Emma Roth",
-      "published": "2026-12-30T15:23:46+00:00",
-      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay…",
-      "tags": [
-        "News",
-        "Policy",
-        "Snapchat",
-        "Social Media",
-        "Tech"
       ],
       "tier": "startup_news",
       "region": "global"
@@ -1470,21 +1509,6 @@
       "region": "global"
     },
     {
-      "id": "46c15da9c9dd",
-      "title": "A Look At Who Owns IPO-Bound FarEye And Who Sits On Its Board",
-      "url": "https://inc42.com/buzz/a-look-at-who-owns-ipo-bound-fareye-and-who-sits-on-its-board/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Shweta Shukla",
-      "published": "2026-12-30T11:08:52+00:00",
-      "summary": "Logistics SaaS platform FarEye joined the fray of new-age tech companies making a beeline to the bourses earlier this week…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "7c9b05258624",
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
@@ -1522,22 +1546,6 @@
       ],
       "tier": "ai_news",
       "region": "global"
-    },
-    {
-      "id": "f6f3fa38d4a8",
-      "title": "Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026",
-      "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Palak Sharma",
-      "published": "2026-12-30T10:54:46+00:00",
-      "summary": "Indian startup funding reached a four-year high of $11.1 Bn in 2026, rising 8% from $10.2 Bn in 2025, according…",
-      "tags": [
-        "News",
-        "2026 In Review"
-      ],
-      "tier": "india",
-      "region": "india"
     },
     {
       "id": "bb8e73073f32",
@@ -1625,19 +1633,6 @@
       "region": "global"
     },
     {
-      "id": "f6fdc2fed6a6",
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "1659447091",
-      "published": "2026-12-30T04:35:53+00:00",
-      "summary": "Article URL: https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91 Comments URL: https://news.ycombinator.com/item?id=51114427 Points: 113 # Comments: 40",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
       "id": "8af51cc30d1a",
       "title": "CPM-o Desktop",
       "url": "https://www.producthunt.com/products/minicpm-4-0",
@@ -1718,16 +1713,16 @@
       "region": "global"
     },
     {
-      "id": "5ad9c8e16bd3",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face Blog",
-      "source_id": "huggingface",
-      "author": null,
-      "published": "2026-12-30T00:00:00+00:00",
-      "summary": "",
+      "id": "f91ad583d549",
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "mottiden",
+      "published": "2026-12-29T23:25:45+00:00",
+      "summary": "Article URL: https://github.com/idlehandsdev/the-bell Comments URL: https://news.ycombinator.com/item?id=51111830 Points: 116 # Comments: 15",
       "tags": [],
-      "tier": "ai_news",
+      "tier": "startup_news",
       "region": "global"
     },
     {
@@ -1746,151 +1741,6 @@
         "AI",
         "Exclusive"
       ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "5290b11f2773",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge — AI",
-      "source_id": "verge_ai",
-      "author": "Richard Lawler",
-      "published": "2026-12-29T22:44:41+00:00",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper,…",
-      "tags": [
-        "AI",
-        "Meta",
-        "News",
-        "Tech"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "488b1c06f233",
-      "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
-      "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
-      "source": "MarkTechPost",
-      "source_id": "marktechpost",
-      "author": "Asif Razzaq",
-      "published": "2026-12-29T22:26:25+00:00",
-      "summary": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English. The post Telegram Releases TinyASR, a 34 MB Speech Recognition Model appeared first on…",
-      "tags": [
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications",
-        "Artificial Intelligence",
-        "Audio Language Model"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "07d4420fcd59",
-      "title": "workflou",
-      "url": "https://www.producthunt.com/products/workflou",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Krzysztof",
-      "published": "2026-12-29T21:55:23+00:00",
-      "summary": "AI wrote your app. Now see how it works. Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "7ab70eae108e",
-      "title": "Tesser",
-      "url": "https://www.producthunt.com/products/tesser-2",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Nico Lumma",
-      "published": "2026-12-29T21:38:16+00:00",
-      "summary": "A cloud machine for every coding agent and worktree Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "de08424f395a",
-      "title": "Metal",
-      "url": "https://www.producthunt.com/products/metal-3",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Tadhg",
-      "published": "2026-12-29T20:27:57+00:00",
-      "summary": "Run coding agents in parallel on your Mac Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "6dcb883e8d2b",
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-29T20:24:35+00:00",
-      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent…",
-      "tags": [
-        "video",
-        "youtube",
-        "ai",
-        "datasette",
-        "alex-garcia",
-        "generative-ai"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "3893ff1c073a",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Kate Park",
-      "published": "2026-12-29T20:15:00+00:00",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "tags": [
-        "AI",
-        "Robotics",
-        "humanoids",
-        "Xpeng",
-        "Exclusive",
-        "electric vehicles"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "78ed1d3014db",
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Connie Loizos",
-      "published": "2026-12-29T19:44:30+00:00",
-      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal…",
-      "tags": [
-        "Venture"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "8fe95be9020c",
-      "title": "Firecrawl People Search",
-      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Shivam👾",
-      "published": "2026-12-29T18:03:33+00:00",
-      "summary": "Search 250M+ people directly in ChatGPT and Claude Discussion | Link",
-      "tags": [],
       "tier": "startup_news",
       "region": "global"
     }
