@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:10:11.839867+00:00",
+  "generated_at": "2027-01-02T04:35:52.915033+00:00",
   "sources_ok": 20,
   "sources_failed": [
     {
@@ -19,8 +19,70 @@
       "error": "HTTP 404"
     }
   ],
-  "item_count": 108,
+  "item_count": 107,
   "items": [
+    {
+      "id": "e5d65d251b71",
+      "title": "From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week",
+      "url": "https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "author": "Shrishti Bisht",
+      "published": "2027-01-02T03:30:52+00:00",
+      "summary": "With the onset of the New Year and festive celebrations, the funding flow remained subdued in the Indian startup ecosystem.…",
+      "tags": [
+        "News",
+        "Funding Galore"
+      ],
+      "tier": "india",
+      "region": "india"
+    },
+    {
+      "id": "c270a114198d",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "loganfrederick",
+      "published": "2027-01-02T02:42:33+00:00",
+      "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 151 # Comments: 28",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "db6837197591",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "p-s-v",
+      "published": "2027-01-02T01:59:26+00:00",
+      "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 166 # Comments: 75",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "ca07ed9e350d",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "author": null,
+      "published": "2027-01-01T23:58:18+00:00",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your…",
+      "tags": [
+        "ai",
+        "openai",
+        "generative-ai",
+        "llms",
+        "anthropic",
+        "gemini"
+      ],
+      "tier": "authors",
+      "region": "global"
+    },
     {
       "id": "8091b7a6b484",
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -38,6 +100,32 @@
         "Security",
         "Tech"
       ],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "16424d3f7c68",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "freelaptops",
+      "published": "2027-01-01T20:54:03+00:00",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 175 # Comments: 31",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "72ae3dd8e13c",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "ChrisArchitect",
+      "published": "2027-01-01T20:14:16+00:00",
+      "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 184 # Comments: 61",
+      "tags": [],
       "tier": "startup_news",
       "region": "global"
     },
@@ -105,7 +193,7 @@
       "source_id": "hacker_news",
       "author": "lasajar",
       "published": "2027-01-01T17:06:58+00:00",
-      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 579 # Comments: 187",
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 734 # Comments: 242",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -156,7 +244,7 @@
       "source_id": "hacker_news",
       "author": "ModelForge",
       "published": "2027-01-01T16:38:30+00:00",
-      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 225 # Comments: 78",
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 279 # Comments: 100",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -169,7 +257,7 @@
       "source_id": "hacker_news",
       "author": "zdw",
       "published": "2027-01-01T16:32:13+00:00",
-      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 185 # Comments: 48",
+      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 215 # Comments: 57",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -182,7 +270,7 @@
       "source_id": "hacker_news",
       "author": "lokicik",
       "published": "2027-01-01T15:43:02+00:00",
-      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 392 # Comments: 408",
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 525 # Comments: 479",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -195,7 +283,7 @@
       "source_id": "hacker_news",
       "author": "tjansen",
       "published": "2027-01-01T15:42:20+00:00",
-      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 244 # Comments: 163",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 329 # Comments: 198",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -214,6 +302,19 @@
       ],
       "tier": "india",
       "region": "india"
+    },
+    {
+      "id": "0cd76b46ab14",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "newswangerd",
+      "published": "2027-01-01T14:12:19+00:00",
+      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a…",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
     },
     {
       "id": "afafe1689a9a",
@@ -295,7 +396,7 @@
       "source_id": "hacker_news",
       "author": "DGAP",
       "published": "2027-01-01T13:04:49+00:00",
-      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 349 # Comments: 749",
+      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 462 # Comments: 945",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -344,7 +445,7 @@
       "source_id": "hacker_news",
       "author": "michalc",
       "published": "2027-01-01T12:46:10+00:00",
-      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 817 # Comments: 185",
+      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 931 # Comments: 203",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -654,6 +755,19 @@
       "author": "Raj Parekh",
       "published": "2026-12-31T18:49:02+00:00",
       "summary": "A Mac notes app where your agent answers in the note Discussion | Link",
+      "tags": [],
+      "tier": "startup_news",
+      "region": "global"
+    },
+    {
+      "id": "90f724a692a3",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News (100+ points)",
+      "source_id": "hacker_news",
+      "author": "jasondavies",
+      "published": "2026-12-31T18:35:42+00:00",
+      "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1090 # Comments: 265",
       "tags": [],
       "tier": "startup_news",
       "region": "global"
@@ -1455,21 +1569,6 @@
       "region": "global"
     },
     {
-      "id": "559310ac8229",
-      "title": "Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers",
-      "url": "https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "author": "Shrishti Bisht",
-      "published": "2026-12-30T12:03:24+00:00",
-      "summary": "Bank of India (BoI) has lodged a police complaint alleging that cybercriminals siphoned off over ₹5.2 Cr through 175 unauthorised…",
-      "tags": [
-        "News"
-      ],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "e0942cf71a18",
       "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
       "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
@@ -1587,19 +1686,6 @@
       "region": "india"
     },
     {
-      "id": "c86e764cc853",
-      "title": "Dixon Technologies scraps JV with Chinese firm, to go solo in display manufacturing",
-      "url": "https://yourstory.com/2026/12/dixon-technologies-share-price-declines-following-jv-termination-with-chinese-firm",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "author": null,
-      "published": "2026-12-30T10:45:25+00:00",
-      "summary": "Dixon Technologies is an EMS company Dixon Technologies intends to go solo with display module manufacturing and is looking at partnering with other brands The share price of Dixon Technologies fell sharply in Wednesday morning trading on the stock markets and made a certain…",
-      "tags": [],
-      "tier": "india",
-      "region": "india"
-    },
-    {
       "id": "2e5b206e9354",
       "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
       "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
@@ -1629,118 +1715,6 @@
       "published": "2026-12-30T05:44:16+00:00",
       "summary": "Let your AI agent reboot one USB device at a time Discussion | Link",
       "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "8af51cc30d1a",
-      "title": "CPM-o Desktop",
-      "url": "https://www.producthunt.com/products/minicpm-4-0",
-      "source": "Product Hunt",
-      "source_id": "product_hunt",
-      "author": "Zac Zuo",
-      "published": "2026-12-30T02:56:05+00:00",
-      "summary": "Talk to your AI agent while it works Discussion | Link",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "fc18f52bc97f",
-      "title": "Jarvis",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-30T01:28:11+00:00",
-      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
-      "tags": [
-        "generative-ai",
-        "openai",
-        "3d-printing",
-        "ai",
-        "llms"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "b040620bf0b0",
-      "title": "Quoting Amos Wenger",
-      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "author": null,
-      "published": "2026-12-30T01:19:23+00:00",
-      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a…",
-      "tags": [
-        "ai-assisted-programming",
-        "llms",
-        "ai",
-        "generative-ai"
-      ],
-      "tier": "authors",
-      "region": "global"
-    },
-    {
-      "id": "674dbfc108e9",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Connie Loizos",
-      "published": "2026-12-30T00:02:26+00:00",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "tags": [
-        "AI"
-      ],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "35f272691b2a",
-      "title": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
-      "url": "https://tldr.tech/ai/2026-12-30",
-      "source": "TLDR AI",
-      "source_id": "tldr_ai",
-      "author": "TLDR",
-      "published": "2026-12-30T00:00:00+00:00",
-      "summary": "",
-      "tags": [
-        "Tech"
-      ],
-      "tier": "ai_news",
-      "region": "global"
-    },
-    {
-      "id": "f91ad583d549",
-      "title": "The Bell: A Muon Detecting Christmas Ornament",
-      "url": "https://github.com/idlehandsdev/the-bell",
-      "source": "Hacker News (100+ points)",
-      "source_id": "hacker_news",
-      "author": "mottiden",
-      "published": "2026-12-29T23:25:45+00:00",
-      "summary": "Article URL: https://github.com/idlehandsdev/the-bell Comments URL: https://news.ycombinator.com/item?id=51111830 Points: 116 # Comments: 15",
-      "tags": [],
-      "tier": "startup_news",
-      "region": "global"
-    },
-    {
-      "id": "9344b62c8f33",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "author": "Zack Whittaker",
-      "published": "2026-12-29T23:23:56+00:00",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "tags": [
-        "Startups",
-        "Transportation",
-        "Venture",
-        "AI",
-        "Exclusive"
-      ],
       "tier": "startup_news",
       "region": "global"
     }
